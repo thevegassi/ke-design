@@ -1,6 +1,6 @@
 ---
 name: key-entertainment-design
-description: Use this skill to generate well-branded interfaces and assets for Key Entertainment (Key Music Company / Key Records), an independent full-cycle music label, either for production or throwaway prototypes/mocks/etc. Contains essential design guidelines, colors, type, fonts, assets, and UI kit components for prototyping.
+description: Use this skill to generate well-branded interfaces and assets for Key Entertainment (Key Music Company / Key Records), an independent full-cycle music label, either for production or throwaway prototypes/mocks/etc. Contains essential design guidelines, colors, type, fonts, assets, and UI kit components for prototyping. Source repository: https://github.com/thevegassi/ke-design.
 user-invocable: true
 ---
 
