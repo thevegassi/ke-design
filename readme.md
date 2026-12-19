@@ -21,10 +21,10 @@ Pages read, within the 220 frames the user put in scope:
 
 - **`brandbook`** (26 frames, 1920×1080, Russian) — the brand guideline document itself: cover, company description, mission/values, contents, logo proportions, clear space, core colours, colour combinations, typefaces, alternate logo versions, misuse, four patterns, and brand-carrier mockups (Instagram, YouTube, VK, prints, merch, print materials, signage).
 - **`english`** (23 frames, 1920×1080) — an English-language pitch/services deck. A **second, later visual system**: Inter instead of Nunito Sans, a navy→lime gradient ground, translucent rows. Treated here as the "deck" surface, not a replacement for the brandbook.
-- **`logo`** (21 frames) — logo artwork: horizontal lockup, compact mark, colour-combination sheets.
-- **`pattern`** (8 frames) — pattern construction.
+- **`logo`** (21 frames) — logo artwork: horizontal lockup, compact mark, colour-combination sheets. **Addendum, November 2026:** also holds a second six-combo colour sheet for the full horizontal lockup (`Frame 34`), distinct from the compact-mark sheet on brandbook p.07 — largely the same six grounds, though the lime-ground card's ink reads closer to oxford blue than true black at this sheet's scale (worth a pixel-level check before treating this as a contradiction of "on lime the logo is black"). The canvas also contains **`key records` lockup variants** (blue and purple grounds) for the separate Key Records sub-brand — out of scope here, not built, flagged only.
+- **`pattern`** (4 top-level frames, not 8 as an earlier count had it) — the same four patterns redrawn at larger scale, not a separate "construction" page; `Frame 74` here is Pattern 1 again, confirmed pixel-identical in composition to the brandbook page.
 - **`instagram`** (105 frames) — post (1080×1080), story (1080×1920) and carousel artwork, plus a Tabler icon set used in contact/FAQ posts.
-- **`youtube`** (12 frames) — thumbnails (1280×720), channel banner (2560×1440), channel preview.
+- **`youtube`** (11 top-level frames, not 12) — 4 thumbnails (1280×720), a channel banner (2560×1440), a `Channel Preview` composite (1776×1000, not previously recorded) and a square channel avatar "Ава" (800×800, not previously recorded).
 - **`page4`** (17 frames) — working variants of the English deck.
 
 Pages present in the file but **out of the selected scope and therefore not built**: `vk`, `song covers`, `общая преза старая` (an earlier deck draft), `новая преза` (a later deck exploration on a lime ground with Russian copy — not adopted; `english` remains the current deck per the project owner), `key records преза`, `прайс кей рекордс`. (These are the actual page names as of a November 2026 spot-check against the live file — the placeholder names `page`/`page2`/`page3`/`page5` this list originally carried didn't match anything in the file and have been replaced.)
@@ -74,12 +74,13 @@ Grouped by concern. Every one is a direct transcription of a recurring construct
 
 **`components/social/`**
 - **`Tag`** — the lime pill (`accent`) and the outlined URL pill (`outline`).
-- **`PostFrame`** — 1080 square post and 1080×1920 story artwork frame.
-- **`MediaFrame`** — 1280×720 video-thumbnail frame.
+- **`PostFrame`** — 1080 square post and 1080×1920 story artwork frame. **Caveat, confirmed November 2026:** this transcribes one recurring post pattern (logo top-left, lime tag + title bottom-left over a full-bleed photo — e.g. the file's `AyaFunk` / `Frame 93` post). The `instagram` canvas also holds one-off campaign posts with unrelated layouts (centred logo and headline over a pattern band, photo cropped below, no tag at all — e.g. `Frame 1`, "Музыкальный Челлендж"). `PostFrame` does not — and structurally cannot — reproduce those; treat it as one template among several, not as "the" Instagram post.
+- **`MediaFrame`** — 1280×720 video-thumbnail frame. A real thumbnail (`youtube/Thumbnail`) confirms the construction: full-bleed photo at 37% black scrim (`#0000005E`, exact — matches the stated `.37` photo-scrim value), centred logo, and a lime (`#D3FF33`) caption bar (24px padding) along the bottom holding the headline. The headline itself mixes weights in one line (Nunito Sans Light + ExtraLight, one Bold span), not a single uniform weight.
 - **`IconBadgePost`** — one glyph at 640px inside a 960px ringed circle (the file's `Frame 77` variant set).
 
 **`components/channel/`**
 - **`BannerImage`** — 2560×1440 channel art with the platform's published safe-area guides overlaid.
+- **Not yet built, found November 2026 in the `youtube` canvas:** a `Channel Preview` composite (1776×1000) and a square channel avatar, "Ава" (800×800). Neither has been read in detail — flag if needed.
 
 **`components/community/`** — community-page primitives (brandbook p.17, "Оформление VK"). Geometry is transcribed literally from the platform library symbols in the source; the palette is re-pointed at Key Entertainment's `--chrome-*` tokens so the recreation carries this brand, not the platform's.
 - Left rail: **`XLeftMenuRow`**, **`XMenuSeparator`**, **`XSearchHeader`**
