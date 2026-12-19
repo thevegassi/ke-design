@@ -1,7 +1,7 @@
 Channel-art canvas at 2560×1440, with the platform's published safe areas drawn on top so you can see what survives each crop.
 
 ```jsx
-<BannerImage scale={0.25} image="../../assets/images/concert-crowd.jpg" />
+<BannerImage scale={0.25} image="../../assets/images/photo-placeholder.svg" />
 <BannerImage scale={1} guides={false} />   {/* export-ready artwork */}
 ```
 

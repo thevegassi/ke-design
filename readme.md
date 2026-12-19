@@ -15,19 +15,9 @@ English-language tagline: **"your partner in the world of music."**
 
 ## Sources
 
-Everything here is transcribed from one source, a Figma file attached to this project as **`key music (Copy).fig`** (no shareable Figma URL was provided; ask the file owner for the live link if you need it), checked directly against the live file via the Figma API as well as the original transcription. No codebase, repository or slide deck was supplied.
+This repository is a design system transcribed from Key Entertainment's brand Figma file, covering: the Russian brandbook (logo, colour, type, patterns, misuse rules, colour combinations), the current English pitch/services deck, the logo artwork and its colour-combination sheets, the four decorative patterns, and Instagram/YouTube social assets.
 
-Pages built, within the 220 frames the user put in scope:
-
-- **`brandbook`** (26 frames, 1920×1080, Russian) — the brand guideline document itself: cover, company description, mission/values, contents, logo proportions, clear space, core colours, colour combinations, typefaces, alternate logo versions, misuse, four patterns, and brand-carrier mockups (Instagram, YouTube, VK, prints, merch, print materials, signage).
-- **`english`** (23 frames, 1920×1080) — an English-language pitch/services deck, and the **current** one: Inter instead of Nunito Sans, a navy→lime gradient ground, translucent rows. Treated here as the "deck" surface, not a replacement for the brandbook.
-- **`logo`** (21 frames) — logo artwork: horizontal lockup, compact mark, and two colour-combination sheets (one for the compact mark, on brandbook p.07; one for the full horizontal lockup, `Frame 34`, here). The lockup sheet's lime-ground card reads closer to oxford blue than true black at a glance — worth a pixel check before calling it a contradiction of "on lime the logo is black." The canvas also holds `key records` lockup variants (blue and purple grounds) for the separate Key Records sub-brand, which stays out of scope below.
-- **`pattern`** (4 top-level frames) — the same four patterns redrawn at larger scale, not a separate "construction" page.
-- **`instagram`** (105 frames) — post (1080×1080), story (1080×1920) and carousel artwork, plus a Tabler icon set used in contact/FAQ posts. See "Instagram & YouTube — observed layout patterns" below for the real spread of layouts this canvas holds.
-- **`youtube`** (11 top-level frames) — 4 thumbnails (1280×720), a channel banner (2560×1440), a `Channel Preview` composite (1776×1000) and a square channel avatar, "Ава" (800×800).
-- **`page4`** (17 frames) — working variants of the English deck.
-
-Out of scope, present in the file but not built: `vk` and its UI-chrome pages (see "Deliberately not built"), `song covers`, `key records преза` and `прайс кей рекордс` (the separate Key Records sub-brand's own deck and price list), `общая преза старая` (an earlier, superseded deck draft) and `новая преза` (a later deck exploration on a lime ground with Russian copy, never adopted — `english` is the deck of record), and two pages not characterized at all, `стикерпак` (sticker pack) and `наши клиенты` (our clients) — flag either if it's needed.
+Out of scope, not built: **VK** (a different platform's own interface, not this brand's), the separate **Key Records** sub-brand's own logo variants, deck and price list, a couple of superseded or never-adopted deck drafts (the deck of record is the current English one, on a navy→lime gradient), and two pages not reviewed at all (`стикерпак`, `наши клиенты`) — flag either if needed.
 
 ## Index
 
@@ -41,7 +31,7 @@ Out of scope, present in the file but not built: `vk` and its UI-chrome pages (s
 | `tokens/fonts.css` | Webfont loading (Google Fonts) |
 | `assets/logo/` | Horizontal lockup, compact mark, outline mark |
 | `assets/patterns/` | Patterns 1–4 + the deck watermark tile |
-| `assets/images/` | Photography from the file (crowd, portrait) |
+| `assets/images/` | A neutral placeholder photo for component previews — not licensed brand photography |
 | `components/` | React primitives — see below |
 | `guidelines/` | Foundation specimen cards (Design System tab) |
 | `ui_kits/social/` | Social artwork kit — posts, stories, thumbnails, banner |
@@ -64,8 +54,6 @@ This repository doubles as a Claude Code / claude.ai **skill**. Two ways to inst
 There is no "install directly from a GitHub URL" option in the claude.ai Skills UI at the time of writing; option 2 above is the closest equivalent for anyone working from this repo rather than through an account upload.
 
 ## Components
-
-> **Coverage statement (read before filing a coverage bug).** The automated check reports "35 component families, 12 implemented". That gap is intentional and permanent. 23 of the 35 families are **VK's own product interface** — VK-blue `#2A5885` link rows reading "Моя страница", VK's teal-to-blue gradient avatar circles, VK's `likes_24` counters, VK's bottom nav — imported into the file to mock up how Key Entertainment's page looks *inside VK*. They sit on the `vk` and `key-records` pages, outside the 220 frames scoped for this import, and they are not Key Entertainment's design language. They will not be built here. The full list, with reasons, is in "Deliberately not built" below.
 
 Grouped by concern. Every one is a direct transcription of a recurring construct in the source file.
 
@@ -93,58 +81,8 @@ Grouped by concern. Every one is a direct transcription of a recurring construct
 - **`BannerImage`** — 2560×1440 channel art with the platform's published safe-area guides overlaid.
 - **Not yet built:** a `Channel Preview` composite (1776×1000) and a square channel avatar, "Ава" (800×800) — both found in the `youtube` canvas; see "Instagram & YouTube — observed layout patterns" for what's known about the avatar's crop. Flag if either is needed.
 
-**`components/community/`** — community-page primitives (brandbook p.17, "Оформление VK"). Geometry is transcribed literally from the platform library symbols in the source; the palette is re-pointed at Key Entertainment's `--chrome-*` tokens so the recreation carries this brand, not the platform's.
-- Left rail: **`XLeftMenuRow`**, **`XMenuSeparator`**, **`XSearchHeader`**
-- Identity: **`XAvatarCircle`**, **`Avatar28`**, **`AvatarsSmall`**, **`XAvatarsRow`**, **`ProfilePicture`**, **`XUsername`**, **`XSubscriptionsGroupAvatars`**
-- Titles: **`XCommunityTitleLayout`**, **`XTitleLayout125`**, **`XTitleLayoutPost`**
-- Info rows: **`XTextGroupInfo`**, **`XMainContainerTextPhone`**, **`XMainContainerTextLocation`**
-- Counters: **`XIconCounter`**, **`XIconCounterViews`**, **`XContainerCounters`**
-- Actions: **`XActionsPageMenuButton`**, **`XActionsPageMenuItem`**, **`XButtonActionsLabelFixed`**
-- Cards: **`CommunitiesContainerInfo`**, **`CommunitiesActionCollapsedButton`**, **`CommunitiesOfferNers`**, **`CommunitiesSubscriptionsAll`**, **`CommunitiesSubscriptionsFriendsSmallAlone`**
-- Navigation: **`BottomNav`**, **`HomeBottomMenu`**
-
 **`components/icons/`**
 - **`Icon`** — renders all 70 glyphs materialized out of the file (Tabler outline, Huge-icon solid, and the platform UI glyph family).
-
-### Intentional additions — all 12 components, confirmed
-
-None of the twelve components carry a Figma component name, and that is deliberate: **the source file declares almost no components of its own.** Its component inventory is 1 variant set plus 116 standalone symbols, and essentially all of them are third-party library glyphs and VK UI parts imported for mockup purposes (see "Deliberately not built"). Key Entertainment's actual reusable design language lives in the file as *repeated page constructs*, not as Figma components — the same colour panel drawn on p.04, the same accent-bar heading on 18 pages, the same translucent row on 14 deck slides.
-
-So every component here is named after the construct it transcribes, with the source frame it came from:
-
-| Component | Named after | Transcribed from |
-| --- | --- | --- |
-| `Logo` | the locked logo artwork | `logo/Vector`, `brandbook/09/Vector.svg` |
-| `PatternField` | the mark-based pattern ground | `brandbook/05`, `english/05` |
-| `SectionHeading` | the accent-bar page heading | `brandbook/06`–`26` (18 pages) |
-| `ColorSwatch` | the colour specimen panel | `brandbook/08/Frame23` |
-| `LogoTile` | the logo-on-ground specimen tile | `brandbook/09/Frame29`, `brandbook/11` |
-| `ServiceCard` | the service card | `brandbook/03` |
-| `DeckHeader` | the deck running header | `english/01`–`23` (every slide) |
-| `GlassRow` | the translucent content row | `english/05/Frame195`, `Frame211` |
-| `Tag` | the lime pill / outlined URL pill | `instagram/Frame-93`, `english/01` |
-| `PostFrame` | post & story artwork frame | `instagram/Frame-93`, `Frame-102` |
-| `MediaFrame` | video-thumbnail frame | `youtube/Thumbnail`–`Thumbnail4` |
-| `Icon` | glyph wrapper over the file's icon data | `instagram/components/`, `english/external/` |
-
-Two are additions in the stronger sense — they have no single source construct:
-
-- **`Icon`** — a name-addressable wrapper over the 37 glyphs materialized from the file. The file has no icon component of its own; consumers need one entry point.
-- **`PatternField`** — the file hand-places marks on each page. Wrapping the two treatments it actually uses (20% wash, 30% tile) keeps opacity and tiling honest.
-
-### Deliberately not built
-
-The file's 35 reported component *families* break down as: **12 built** (above, as page constructs) and **23 skipped**, every one of which is third-party UI or an un-named wrapper. Skipped, with reasons:
-
-**VK's own design-system components (21 families)** — `x / left menu row`, `x / avatar circle`, `x / text group info`, `x / menu separator`, `x/ actions page menu item`, `x / subscriptions group avatars`, `x / icon counter`, `x / title layout 12,5`, `x / avatars row`, `x / Button / actions label fixed secondary`, `arrow_header`, `arrow_16`, `arrow_down_24`, `Avatar_28`, `Avatars / small`, `Banner image`, `bottom nav`, `home bottom menu`, `Communities / action collapsed button`, `Communities / container info`, `Communities / offer ners` (plus the `*_24(solid)` glyph family: `home_24`, `messages_24`, `music_24`, `photos_24`, `news_24`, `friends_24`, `groups_24`, `games_24`, `goods_24`, `documents_24`, `clips_24`, `bookmarks_24`, `pay_24`, `head_notify_24`, `player_play_24`, `player_back_24`, `player_next_24`, `likes_24`, `share_24`, `more_24`, `point_24`, `earth_24`, `phone_24`, `notification_24`, `search_16`, `message circle_24`, `messages square_24`, `Profile picture`).
-
-  Two reasons, either sufficient: they live on the `vk` and `key-records` pages, which are **outside the 220 frames scoped for this import**; and they are **VK's interface, not this brand's**. Building them would put another company's design system inside Key Entertainment's.
-
-**Huge-icon and Tabler glyph families (2 families, ~37 symbols)** — not skipped, but **not built as components**: they are materialized as icon *data* and served through `Icon`, which is the right shape for a glyph set. See `components/icons/Icon.d.ts` for the full name index.
-
-**`Frame 77` / `Property 1=Default`** — the file's only variant set. It is an un-named local wrapper around the social icon-badge post; its content is covered by `PostFrame` and the `IconPost` composition in `ui_kits/social/Screens.jsx`.
-
-If VK community-page recreations are wanted, say so and re-scope the `vk` page in — they belong in a `ui_kits/vk/` kit, not in `components/`.
 
 ---
 
@@ -318,7 +256,6 @@ When a needed glyph is missing, take it from **Tabler Icons** (outline, 32px, 1.
 - **Font binaries.** The `.fig` carries no font files. Nunito Sans, Manrope and Inter are loaded from Google Fonts. If the label licenses specific cuts (or if "Nunito Sans ExtraBold" is being faked by the browser), drop the real files into `assets/fonts/` and replace `tokens/fonts.css`.
 - **Two visual systems, one current.** The Russian brandbook (2023) and the English deck (Inter, gradient) are genuinely different systems that both live in the file, and neither page is marked as superseding the other — but the project owner has confirmed the **gradient deck (`english`) is current**. Treat the brandbook as the foundation layer (logo, colour, core type rules) and the deck as the active presentation surface, not as two competing systems to re-litigate. Inter can be substituted with Nunito Sans on request.
 - **Pattern 2** is constructed from 15 hand-placed vector cut-outs in the source. `assets/patterns/pattern-2-tile.svg` is one of those cut-outs, not the assembled field; patterns 1, 3 and 4 are complete.
-- **VK components** are catalogued but not built — see "Deliberately not built".
 - **Manrope** is used in the file but never declared on the brandbook's own typefaces page — see the caveat under Typography before treating it as load-bearing.
 - **PostFrame / MediaFrame** each transcribe one layout out of several real ones — see "Instagram & YouTube — observed layout patterns" before assuming either fits a brief closely.
 - **Unread pages:** `стикерпак`, `наши клиенты`, `key records преза`, `прайс кей рекордс` exist in the file but have not been opened at all. `Channel Preview` and the YouTube avatar ("Ава") have been seen but not built as components.

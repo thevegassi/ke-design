@@ -1,7 +1,7 @@
 Post and story artwork for the label's social feed — full-bleed photo, logo, lime tag, big Nunito Sans Bold display line.
 
 ```jsx
-<PostFrame scale={0.3} image="../../assets/images/concert-crowd.jpg" tag="snippet" title={"AyaFunk\nENBEK"} format="story" />
+<PostFrame scale={0.3} image="../../assets/images/photo-placeholder.svg" tag="snippet" title={"AyaFunk\nENBEK"} format="story" />
 <PostFrame scale={0.3} background="var(--ke-lime)" ink="var(--ke-black)" title="new release" />
 ```
 

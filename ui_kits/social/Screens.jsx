@@ -1,8 +1,8 @@
 const { useState } = React;
 const { Logo, PostFrame, MediaFrame, Tag, Icon } = window.KeyEntertainmentDesignSystem_27049e;
 
-const IMG = '../../assets/images/concert-crowd.jpg';
-const PORTRAIT = '../../assets/images/mission-portrait.png';
+const IMG = '../../assets/images/photo-placeholder.svg';
+const PORTRAIT = '../../assets/images/photo-placeholder.svg';
 
 // The nine post designs the brand file ships, in feed order.
 const POSTS = [

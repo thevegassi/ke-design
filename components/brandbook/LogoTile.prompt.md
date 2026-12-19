@@ -3,7 +3,7 @@ One approved logo-on-ground specimen — the unit the brandbook's colour-combina
 ```jsx
 <LogoTile background="#000000" ink="#FFFFFF" />
 <LogoTile background="var(--ke-lime)" ink="#000000" />
-<LogoTile image="../../assets/images/concert-crowd.jpg" ink="#FFFFFF" />
+<LogoTile image="../../assets/images/photo-placeholder.svg" ink="#FFFFFF" />
 <LogoTile outlined ink="#000000" logoHeight={150} height={250} />
 ```
 

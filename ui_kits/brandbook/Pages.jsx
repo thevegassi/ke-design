@@ -122,7 +122,7 @@ function Combinations() {
         <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 30 }}>
           <LogoTile background="var(--ke-black)" ink="var(--ke-white)" />
           <LogoTile background="var(--ke-oxford-blue)" ink="var(--ke-white)" />
-          <LogoTile image="../../assets/images/concert-crowd.jpg" ink="var(--ke-white)" />
+          <LogoTile image="../../assets/images/photo-placeholder.svg" ink="var(--ke-white)" />
         </div>
       </div>
     </Page>
