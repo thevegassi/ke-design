@@ -1,5 +1,5 @@
 const { useState, useEffect } = React;
-const { Logo, Icon, Photo, TaglineLockup, ReleaseCover, StreamingCard, ServiceCard, PackageCard, StatTile, ListChip, GlassRow, HandlePill, Button } = window.KeyEntertainmentDesignSystem_27049e;
+const { Logo, Icon, Photo, TaglineLockup, ReleaseCover, StreamingCard, GlassRow, GlassPanel, HandlePill, Button } = window.KeyEntertainmentDesignSystem_27049e;
 
 const PHOTO = '../../assets/images/photo-placeholder.svg';
 
@@ -14,6 +14,12 @@ function useWidth() {
 }
 
 const NAV = [['#about', 'О нас'], ['#lines', 'Направления'], ['#packages', 'Пакеты'], ['#releases', 'Релизы'], ['#contacts', 'Контакты']];
+
+/* web scale for glass components: 1920-px deck sizes → page sizes */
+function useGlass() {
+  const w = useWidth();
+  return w < 768 ? 0.5 : w < 1280 ? 0.55 : 0.62;
+}
 
 function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -35,20 +41,30 @@ function SiteHeader() {
   );
 }
 
+/* Cover: the English deck title slide on the web grid — white ground,
+   KEY / ENTERTAINMENT in oxford blue over the Pattern 3 band, tagline. */
 function Hero() {
   return (
-    <section id="top" className="ke-section ke-hero">
-      <div className="ke-wrap ke-stack">
-        <h1 className="ke-display">Key Entertainment</h1>
-        <p className="ke-hero-sub">Ваш партнер в мире музыки</p>
-        <div className="ke-hero-actions">
-          <Button variant="dark" href="#packages">Выбрать пакет</Button>
-          <Button variant="outline" href="#lines" style={{ color: 'var(--ke-oxford-blue)' }}>Направления</Button>
+    <section id="top" className="ke-hero">
+      <div className="ke-wrap">
+        <div className="ke-hero-band" aria-hidden="true" />
+        <h1 className="ke-display"><span>Key</span><span>Entertainment</span></h1>
+        <div className="ke-hero-foot">
+          <p className="ke-hero-sub">ваш партнер в мире музыки</p>
+          <div className="ke-hero-actions">
+            <Button variant="dark" href="#packages">Выбрать пакет</Button>
+            <Button variant="outline" href="#lines" style={{ color: 'var(--ke-oxford-blue)' }}>Направления</Button>
+          </div>
         </div>
       </div>
-      <div className="ke-wrap"><div className="ke-hero-pattern" aria-hidden="true" /></div>
     </section>
   );
+}
+
+/* Running label of a dark section: uppercase section name + folio, as in
+   the English deck header. */
+function Label({ children, folio }) {
+  return <div className="ke-label"><span>{children}</span><b>{folio}</b></div>;
 }
 
 function WhoWeAre() {
@@ -56,6 +72,7 @@ function WhoWeAre() {
     <section id="about" className="ke-band ke-dark">
       <Photo src={PHOTO} treatment="duotone" blur={7} fade style={{ position: 'absolute', inset: 0 }} />
       <div className="ke-wrap">
+        <Label folio="01">Кто мы</Label>
         <p className="ke-band-quote">Музыка — это только начало.<br />Сегодня карьера артиста = бизнес.</p>
         <div className="ke-stack" style={{ gap: 20 }}>
           <p className="ke-lead"><b style={{ fontWeight: 800 }}>Key Entertainment</b> — управляющая компания для артистов. Мы сопровождаем от первого релиза до рекламных контрактов и международных туров.</p>
@@ -66,38 +83,21 @@ function WhoWeAre() {
   );
 }
 
-function Mission() {
-  const s = useWidth() < 768 ? 0.5 : 0.55;
-  return (
-    <section className="ke-split">
-      <div className="ke-split-text">
-        <h2 className="ke-h1">Наша миссия</h2>
-        <p className="ke-lead">Мы создаём не просто артистов — мы создаём бренды.</p>
-        <p className="ke-lead">Key Entertainment открывает новые возможности для:</p>
-        <div className="ke-chips">
-          <ListChip scale={s} title="начинающих артистов" subtitle="старт и быстрый рост" background="var(--ke-blue-600)" ink="var(--ke-lavender)" />
-          <ListChip scale={s} title="состоявшихся артистов" subtitle="масштабирование и новые рынки" background="var(--ke-navy-deep)" ink="var(--ke-lavender)" />
-          <ListChip scale={s} title="инвесторов и партнёров" subtitle="прозрачные и прогнозируемые вложения" background="var(--ke-oxford-blue)" ink="var(--ke-lavender)" />
-        </div>
-      </div>
-      <Photo className="ke-split-photo" src={PHOTO} treatment="duotone" />
-    </section>
-  );
-}
-
 const LINES = [
-  { icon: 'TablerIconMusic', label: 'Music Label', bg: 'var(--ke-blue-50)', ink: 'var(--ke-navy-deep)', text: 'A&R и развитие артистов под руководством опытных кураторов индустрии.' },
-  { icon: 'TablerIconPlaylist', label: 'Distribution', bg: 'var(--ke-lavender)', ink: 'var(--ke-violet-ink)', text: 'Дистрибуция релизов на все площадки с комиссией 0%.' },
-  { icon: 'TablerIconFlame', label: 'Booking Agency', bg: 'var(--ke-lime-50)', ink: 'var(--ke-olive)', text: 'Организация концертов, подбор площадок и продвижение.' },
-  { icon: 'TablerIconMicrophone', label: 'Records', bg: 'var(--ke-off-white)', ink: 'var(--ke-grey-600)', text: 'Студия: запись, сведение и мастеринг.' },
+  { icon: 'HugeIconMultimediaAndAudio', label: 'Music Label', text: 'A&R и развитие артистов под руководством опытных кураторов индустрии.' },
+  { icon: 'HugeIconInterfaceSolidGlobe', label: 'Distribution', text: 'Дистрибуция релизов на все площадки с комиссией 0%.' },
+  { icon: 'HugeIconInterfaceSolidTicket', label: 'Booking Agency', text: 'Организация концертов, подбор площадок и продвижение.' },
+  { icon: 'HugeIconBusinessSolidChart', label: 'Records', text: 'Студия: запись, сведение и мастеринг.' },
 ];
 function BusinessLines() {
+  const g = useGlass();
   return (
     <section id="lines" className="ke-section">
       <div className="ke-wrap">
-        <div className="ke-section-head"><h2 className="ke-h2">Четыре направления</h2><p className="ke-body">Независимый музыкальный лейбл полного цикла: всё, что нужно артисту, в одной команде.</p></div>
-        <div className="ke-lines">
-          {LINES.map((l) => <ServiceCard key={l.label} scale={0.667} icon={l.icon} label={l.label} background={l.bg} labelInk={l.ink} ink="var(--ke-ink)">{l.text}</ServiceCard>)}
+        <Label folio="02">Направления</Label>
+        <div className="ke-section-head"><h2 className="ke-h1">Четыре направления</h2><p className="ke-lead">Независимый музыкальный лейбл полного цикла: всё, что нужно артисту, в одной команде.</p></div>
+        <div className="ke-grid-4">
+          {LINES.map((l) => <GlassPanel key={l.label} scale={g} icon={l.icon} title={l.label}>{l.text}</GlassPanel>)}
         </div>
       </div>
     </section>
@@ -105,22 +105,20 @@ function BusinessLines() {
 }
 
 function Stats() {
-  const w = useWidth();
-  const s = w < 768 ? 0.45 : w < 1280 ? 0.5 : 0.6;
+  const g = useGlass();
+  const stats = [['30M+', 'прослушиваний'], ['туры', 'в 4 странах'], ['1 000+', 'треков'], ['20+', 'надежных партнеров']];
   return (
-    <section className="ke-section ke-stats">
+    <section className="ke-section">
       <div className="ke-wrap">
+        <Label folio="03">Цифры</Label>
         <div className="ke-section-head"><h2 className="ke-h1">Key Entertainment в цифрах</h2></div>
-        <div className="ke-bento">
-          <StatTile scale={s} value="30 000 000+" label="прослушиваний" />
-          <StatTile scale={s} value="туры" label="в 4 странах" radius="0 30px 0 0" />
-          <StatTile scale={s} value="1 000+" label="треков" />
-          <StatTile scale={s} value="20+" label="надежных партнеров" />
-          <div className="ke-side">
-            <div style={{ display: 'flex', gap: 16, alignItems: 'center' }}><Icon name="HugeIconUserSolidUser" size={40} /><span className="ke-h3">Что это значит для артиста</span></div>
-            <div className="ke-chips">
-              {['миллионы слушателей', 'доход от музыки', 'выход на международные сцены', 'поддержка брендов'].map((t) => <ListChip key={t} scale={0.5} title={t} />)}
-            </div>
+        <div className="ke-stats">
+          <div className="ke-stats-grid">
+            {stats.map(([v, l]) => <GlassPanel key={v} scale={g} value={v} style={{ justifyContent: 'flex-end' }}>{l}</GlassPanel>)}
+          </div>
+          <div className="ke-rows">
+            <div className="ke-rows-head"><Icon name="HugeIconUserSolidUser" size={40} style={{ color: 'var(--ke-lime)', flexShrink: 0 }} /><span className="ke-h3">Что это значит для артиста</span></div>
+            {['миллионы слушателей', 'доход от музыки', 'выход на международные сцены', 'поддержка брендов'].map((t) => <GlassRow key={t} scale={g}>{t}</GlassRow>)}
           </div>
         </div>
       </div>
@@ -128,19 +126,44 @@ function Stats() {
   );
 }
 
-function Packages() {
-  const s = 0.667;
+function Mission() {
+  const g = useGlass();
   return (
-    <section id="packages" className="ke-section" style={{ background: 'var(--ke-white)' }}>
-      <div className="ke-wrap">
-        <div className="ke-section-head"><h2 className="ke-h2" style={{ color: 'var(--ke-navy-deep)', fontFamily: 'var(--font-body)' }}>Независимые музыканты и группы</h2><p className="ke-body">Для тех, кто хочет распространять свою музыку шире, получить профессиональное сведение и мастеринг, выступать и развивать карьеру.</p></div>
-        <div className="ke-packages">
-          <PackageCard scale={s} tone="blue" name="Старт" items={['Распространение музыки через различные платформы', 'Базовый мастеринг и сведение треков', 'Создание и поддержка профилей на популярных платформах']} />
-          <PackageCard scale={s} tone="violet" name="Профессионал" items={['Полный цикл сведения и мастеринга', 'Распространение музыки и организация промо-кампаний', 'Букинг выступлений и организация туров']} />
-          <PackageCard scale={s} tone="grey" name="Управление карьерой" items={['Персональный менеджер', 'Консультации по стратегии карьеры', 'Поддержка в переговорах о контрактах']} />
-          <PackageCard scale={s} tone="lime" name="Полный цикл" items={['Управление артистом, включая брендинг и стратегию развития', 'Сведение, мастеринг и производство музыки', 'PR и маркетинг, организация туров']} />
+    <section className="ke-split">
+      <div className="ke-split-text">
+        <Label folio="04">Миссия</Label>
+        <h2 className="ke-h1">Наша миссия</h2>
+        <p className="ke-lead">Мы создаём не просто артистов — мы создаём бренды. Key Entertainment открывает новые возможности для:</p>
+        <div className="ke-rows">
+          <GlassRow scale={g} caption="старт и быстрый рост">начинающих артистов</GlassRow>
+          <GlassRow scale={g} caption="масштабирование и новые рынки">состоявшихся артистов</GlassRow>
+          <GlassRow scale={g} caption="прозрачные и прогнозируемые вложения">инвесторов и партнёров</GlassRow>
         </div>
-        <PackageCard scale={s} tone="custom" name="Кастом" style={{ marginTop: 16 }}>Пакет услуг, полностью адаптированный под ваши задачи. Может включать любую комбинацию услуг из пакетов выше.</PackageCard>
+      </div>
+      <Photo className="ke-split-photo" src={PHOTO} treatment="duotone" />
+    </section>
+  );
+}
+
+function Packages() {
+  const g = useGlass();
+  const tiers = [
+    ['Старт', ['Дистрибуция на все площадки', 'Базовый мастеринг и сведение', 'Профили на популярных платформах']],
+    ['Профессионал', ['Полный цикл сведения и мастеринга', 'Промо-кампании', 'Букинг выступлений и туров']],
+    ['Управление карьерой', ['Персональный менеджер', 'Стратегия карьеры', 'Переговоры о контрактах']],
+    ['Полный цикл', ['Управление артистом и брендинг', 'Производство музыки', 'PR, маркетинг и туры']],
+  ];
+  return (
+    <section id="packages" className="ke-section">
+      <div className="ke-wrap">
+        <Label folio="05">Пакеты</Label>
+        <div className="ke-section-head"><h2 className="ke-h1">Независимые музыканты и группы</h2><p className="ke-lead">Для тех, кто хочет распространять свою музыку шире, получить профессиональное сведение и мастеринг, выступать и развивать карьеру.</p></div>
+        <div className="ke-rows">
+          <div className="ke-grid-4">
+            {tiers.map(([n, items]) => <GlassPanel key={n} scale={g} title={n} titleInk="var(--ke-lime)" items={items} />)}
+          </div>
+          <GlassRow scale={g}><b style={{ fontWeight: 700, color: 'var(--ke-lime)' }}>Кастом</b> — пакет под ваши задачи: любая комбинация услуг из пакетов выше.</GlassRow>
+        </div>
       </div>
     </section>
   );
@@ -150,9 +173,9 @@ function Releases() {
   const w = useWidth();
   const items = [['Sol tüni', 'R-ONE', 'top'], ['Bilemin', 'AZEQE feat. Diana Ismail', 'corner'], ['Puerto-Rico', 'Kalifarniya', 'top'], ['Enbek', 'AyaFunk', 'corner']];
   return (
-    <section id="releases" className="ke-section">
+    <section id="releases" className="ke-section ke-light">
       <div className="ke-wrap">
-        <div className="ke-section-head"><h2 className="ke-h2">Новые релизы</h2></div>
+        <div className="ke-section-head"><h2 className="ke-h1">Новые релизы</h2></div>
         <div className="ke-releases">
           {items.map(([t, a, m]) => (
             <a key={t} className="ke-release" href="#releases">
@@ -174,13 +197,14 @@ const CONTACTS = [
   ['TablerIconMail', 'name@company.com'],
 ];
 function Contacts() {
+  const g = useGlass();
   return (
-    <section id="contacts" className="ke-section ke-contacts ke-dark">
+    <section id="contacts" className="ke-section">
       <div className="ke-wrap">
-        <h2 className="ke-h1" style={{ color: 'var(--ke-lime)' }}>Давайте работать вместе</h2>
+        <h2 className="ke-h1" style={{ color: 'var(--ke-white)' }}>Давайте работать вместе</h2>
         <div className="ke-contact-grid">
           {CONTACTS.map(([i, l]) => (
-            <GlassRow key={l} size={20} style={{ alignItems: 'center' }}>
+            <GlassRow key={l} scale={g}>
               <span style={{ display: 'flex', gap: 16, alignItems: 'center' }}><Icon name={i} size={28} style={{ color: 'var(--ke-lime)', flexShrink: 0 }} />{l}</span>
             </GlassRow>
           ))}
@@ -188,6 +212,18 @@ function Contacts() {
         <a className="ke-contact-url" href="#top">www.site.kz</a>
       </div>
     </section>
+  );
+}
+
+/* The English deck ground behind consecutive dark sections: navy gradient,
+   soft lime glow, tiled-mark watermark at 12%. */
+function Deck({ children }) {
+  return (
+    <div className="ke-deck ke-dark">
+      <div className="ke-deck-glow" aria-hidden="true" />
+      <div className="ke-deck-mark" aria-hidden="true" />
+      {children}
+    </div>
   );
 }
 
@@ -217,16 +253,18 @@ function Site() {
       <main>
         <Hero />
         <WhoWeAre />
-        <Mission />
-        <BusinessLines />
-        <Stats />
-        <Packages />
+        <Deck>
+          <BusinessLines />
+          <Stats />
+          <Mission />
+          <Packages />
+        </Deck>
         <Releases />
-        <Contacts />
+        <Deck><Contacts /></Deck>
       </main>
       <SiteFooter />
     </div>
   );
 }
 
-Object.assign(window, { Site, SiteHeader, Hero, WhoWeAre, Mission, BusinessLines, Stats, Packages, Releases, Contacts, SiteFooter });
+Object.assign(window, { Site, SiteHeader, Hero, Label, WhoWeAre, BusinessLines, Stats, Mission, Packages, Releases, Contacts, Deck, SiteFooter });

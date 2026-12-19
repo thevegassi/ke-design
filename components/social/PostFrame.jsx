@@ -15,8 +15,8 @@ export function PostFrame({ image, tag, title, subtitle, format = 'square', back
         <div style={{ position: 'absolute', left: 65, top: format === 'story' ? 485 : 65 }}><Logo height={82.718} color={ink} /></div>
         <div style={{ position: 'absolute', left: 65, bottom: format === 'story' ? 485 : 65, display: 'flex', flexDirection: 'column', gap: 40, alignItems: 'flex-start', maxWidth: 950 }}>
           {tag ? <Tag>{tag}</Tag> : null}
-          {title ? <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: ts, lineHeight: 1.0402272939682007, color: ink, whiteSpace: 'pre-line' }}>{title}</span> : null}
-          {subtitle ? <span style={{ fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 40, lineHeight: 1.1, color: ink, opacity: 0.7 }}>{subtitle}</span> : null}
+          {title ? <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: ts, lineHeight: 1.0402272939682007, color: ink, whiteSpace: 'pre-line' }}>{title}</span> : null}
+          {subtitle ? <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 40, lineHeight: 1.1, color: ink, opacity: 0.7 }}>{subtitle}</span> : null}
         </div>
         {children}
       </div>

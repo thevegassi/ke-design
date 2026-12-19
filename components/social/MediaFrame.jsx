@@ -13,7 +13,7 @@ export function MediaFrame({ image, title, tag, width = 1280, height = 720, back
       {tag ? <div style={{ position: 'absolute', right: 72, top: 84 }}><Tag size={41.46931076049805}>{tag}</Tag></div> : null}
       {title ? (
         <div style={{ position: 'absolute', left: 72, right: 0, bottom: 73, display: 'flex', alignItems: 'center', padding: 24, boxSizing: 'border-box' }}>
-          <span style={{ fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: titleSize, lineHeight: 1.0402272939682007, color: 'var(--ke-white)', textWrap: 'balance' }}>{title}</span>
+          <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: titleSize, lineHeight: 1.0402272939682007, color: 'var(--ke-white)', textWrap: 'balance' }}>{title}</span>
         </div>
       ) : null}
       {children}

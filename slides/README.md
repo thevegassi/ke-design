@@ -1,42 +1,39 @@
 # Slide templates
 
-One deck system for every Key Entertainment presentation, reconciled from the brand's English deck and its 2025 Russian deck, plus one document style for proposals. All templates are authored at true 1920×1080 and scaled for preview; render with `scale={1}` for export.
+One deck system for every Key Entertainment presentation, built on the brand's English deck with two additions from its 2025 Russian deck. All templates are authored at true 1920×1080 and scaled for preview; render with `scale={1}` for export.
 
-## The deck (`Slides.jsx` dark slides · `DeckSlides.jsx` light, indigo and photo slides)
+## The deck (`Slides.jsx` navy slides · `DeckSlides.jsx` photo slides)
 
 | File | Ground | Type |
 | --- | --- | --- |
 | `TitleSlide.html` | White | Cover — KEY / ENTERTAINMENT at 233px, tagline, Pattern 3 band |
 | `ChapterSlide.html` | Navy gradient | Chapter divider — lime number, white title, inventory line |
 | `ListSlide.html` | Navy gradient | Content page — lime title over glass rows |
-| `ServicesSlide.html` | Navy gradient | Four business lines, one Huge-icons glyph each |
-| `StatSlide.html` | Navy gradient | Lime figures on glass |
+| `ServicesSlide.html` | Navy gradient | Four business lines — glass panels with a lime Huge-icons glyph |
+| `StatSlide.html` | Navy gradient | Lime figures on glass panels + optional side list of glass rows |
+| `CompareSlide.html` | Navy gradient | Two columns of glass rows under lime icons and white headings |
+| `PackagesSlide.html` | Navy gradient | Four glass panels with lime package names + a full-width custom row |
 | `StatementSlide.html` | Navy gradient | One lime statement |
-| `ContactSlide.html` | Navy gradient | Handles and closing URL |
-| `MissionSlide.html` | White + photo | Text half + duotone photo half, audience chips on the blue ramp |
+| `ContactSlide.html` | Navy gradient | Handles on glass rows and the closing URL |
+| `MissionSlide.html` | Navy + photo | Navy text half with glass rows (with captions) + duotone photo half |
 | `PhotoBandSlide.html` | White + photo | Title over a full-width duotone band with a lime headline |
-| `BentoStatsSlide.html` | Tropical indigo | Periwinkle bento of figures + side card with chips |
-| `CompareSlide.html` | White | Two 30px-radius cards (blue-50 / blue-100) with list chips |
 
-**How the two source decks were reconciled:**
+**Where each decision comes from.** The English deck is the base of the style. The 2025 Russian deck ("новая преза") is the same generation and contributes two things; the older general deck and the Key Records decks are a previous generation and are not used.
 
-| Decision | Rule |
+| From the English deck (the base) | From the 2025 deck |
 | --- | --- |
-| Typeface | **Nunito Sans** everywhere (the only face the brandbook declares), tracked `-0.03em`; replaces the English deck's Inter. |
-| Grid | 60px margins, 1800px live width — shared by both decks. |
-| Header | `DeckHeader`: 60px logo left in the approved pair for the ground; optional section label + folio; outlined `HandlePill` right. |
-| Title | ExtraBold 80px uppercase at y=200 — lime on navy, oxford blue on white, white on tropical indigo. |
-| Body / lists | Body 40px / 1.1; list rows 36px at 16px radius, 10px apart — `GlassRow` (white 5%) on navy, `ListChip` (lavender / blue tints) on light grounds. |
-| Grounds | White, navy gradient, tropical indigo, lime (covers only), duotone photo. Max two per slide. |
-| Logo | Lime mark + white wordmark on navy; navy mark + ink wordmark on white, lime and indigo. |
-| Figures | Lime on navy (glass), oxford blue on periwinkle bento on indigo. |
-| Icons | Huge-icons solid in cards and headings. |
-| Photos | Navy duotone only. |
+| Navy gradient (`--surface-deck`) as the working ground, tiled-mark watermark at 12%, soft lime glow | Navy-duotone photography in half-frame splits and full-width bands, lime headline over the photo |
+| Every list, figure and table on glass: `GlassRow` rows, `GlassPanel` tiles, 16px radius, 10px apart | Outlined handle pill in the header (replaces the faint URL line) |
+| Lime uppercase titles, lime figures and lime icons on navy | |
+| Cover: KEY / ENTERTAINMENT at 233px with the Pattern 3 band | |
+| Section label + zero-padded folio in the header | |
 
-## Document style (`DeckSlides.jsx`)
+**Not taken from the 2025 deck:** pastel package cards, the periwinkle bento on tropical indigo, list chips on light grounds and the blue audience ramp, pastel comparison cards. Its content (mission, figures, PR comparison, packages) is re-set in the English language above.
 
-| File | Type |
+| Where they disagreed | Resolution |
 | --- | --- |
-| `PackagesSlide.html` | Client segment: Manrope title, intro, four tier cards + custom card |
-
-The brandbook grid (108px margins, title at 108/108), Manrope for long proposal copy, square-cornered tint cards, no shadows. Use it for proposals and commercial offers; use the deck for everything presented on screen.
+| Typeface: Inter vs Nunito Sans | **Nunito Sans** — the only face the brandbook declares, tracked `-0.03em`. |
+| Title: 48px sentence case vs 80px uppercase | **ExtraBold 80px uppercase** at y=200 — lime on navy, oxford blue on white. |
+| Lists: glass rows vs pastel chips | **Glass rows** on navy, 32px in 30px padding. |
+| Figures and packages: glass vs pastel bento / tint cards | **Glass panels** on navy with lime figures and names. |
+| Header: faint URL above label + folio vs handle pill | Label + folio (optional) followed by the handle pill, logo in the approved pair for the ground. |

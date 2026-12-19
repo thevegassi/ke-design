@@ -1,4 +1,4 @@
-<!-- @dsCard group="Slides" viewport="1280x720" name="Numbers" subtitle="Big lime figures on glass rows" -->
+<!-- @dsCard group="Slides" viewport="1280x720" name="Numbers" subtitle="Lime figures on glass panels + side list of glass rows" -->
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Key Entertainment — Numbers</title>
 <link rel="stylesheet" href="../styles.css">
 <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
@@ -9,10 +9,11 @@
 <script type="text/babel" src="Slides.jsx"></script>
 <script type="text/babel">
 ReactDOM.createRoot(document.getElementById('root')).render(
-  <StatSlide scale={0.6667} stats={[
-  {value:'0%',label:'commission on distribution'},
-  {value:'41',label:'artists on the roster'},
-  {value:'12',label:'DSPs delivered to'},
-]} />
+  <StatSlide scale={0.6667} title="Key Entertainment в цифрах" stats={[
+  {value:'30M+',label:'прослушиваний'},
+  {value:'туры',label:'в 4 странах'},
+  {value:'1 000+',label:'треков'},
+  {value:'20+',label:'надежных партнеров'},
+]} side={{title:'Что это значит для артиста', items:['миллионы слушателей','доход от музыки','выход на международные сцены','поддержка брендов']}} />
 );
 </script></body></html>

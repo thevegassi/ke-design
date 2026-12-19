@@ -77,9 +77,6 @@ The claude.ai Skills UI has no install-from-URL option; option 2 is the equivale
 **`components/content/`** — shared by decks, documents and the website
 - **`Button`** — lime, outline and oxford-blue pill buttons with the house hover/press states.
 - **`HandlePill`** — outlined handle pill for running headers.
-- **`ListChip`** — rounded list row with optional subtitle; the list style on light grounds.
-- **`StatTile`** — bento figure tile.
-- **`PackageCard`** — service-package tier card (blue / violet / grey / lime / custom).
 
 **`components/release/`**
 - **`ReleaseCover`** — square cover signed with the compact mark (top or corner).
@@ -87,7 +84,8 @@ The claude.ai Skills UI has no install-from-URL option; option 2 is the equivale
 
 **`components/deck/`**
 - **`DeckHeader`** — slide running header: logo in the pair for the ground, optional section label + folio, handle pill.
-- **`GlassRow`** — translucent `rgba(255,255,255,.05)` list row on dark slides, 16px radius.
+- **`GlassRow`** — translucent `rgba(255,255,255,.05)` list row on navy, 16px radius, optional caption line; the only list style.
+- **`GlassPanel`** — glass tile on navy: lime icon, lime figure, title, copy or dotted items; used for figures, business lines and packages.
 
 **`components/social/`**
 - **`Tag`** — the lime content pill (`accent`) and an outlined pill (`outline`).
@@ -148,19 +146,9 @@ Three core colours (brandbook p.04):
 
 (The brandbook swatch prints oxford blue's RGB as `0 34 51`; `12 35 80` is the correct conversion of the hex.)
 
-**Extended set:** `#000000` / `#0D0D0D` inverted grounds · `#07132C` midnight (dark chapter pages) · `#010814` deck gradient end · `#143A85` navy-deep (headlines, chip ramp) · `#D0CCFF` periwinkle (chapter grounds, bento tiles) · `#E8E5FF` lavender (chips, table headers) · `#080066` type on periwinkle · `#F2F2F2` / `#FFFFFF` light grounds · `#1A1A1A` body copy · `#030A16` logo wordmark ink · `#506600` type in a lime pill · `#A0CC00` / `#CEFF1A` lime press / hover · `#FEC90C` one YouTube thumbnail ground · greys `#666666` `#4D4D4D`.
+**Extended set:** `#000000` / `#0D0D0D` inverted grounds · `#07132C` midnight (dark chapter pages) · `#010814` deck gradient end · `#143A85` navy-deep (headlines) · `#D0CCFF` periwinkle (chapter grounds) · `#E8E5FF` lavender (Pattern 2 on light) · `#080066` type on periwinkle · `#F2F2F2` / `#FFFFFF` light grounds · `#1A1A1A` body copy · `#030A16` logo wordmark ink · `#506600` type in a lime pill · `#A0CC00` / `#CEFF1A` lime press / hover · `#FEC90C` one YouTube thumbnail ground · greys `#666666` `#4D4D4D`.
 
-**Business-line tints** — cards, packages and service tiles:
-
-| Tint | Ground | Heading / accent | Used for |
-| --- | --- | --- | --- |
-| Blue | `#E9EFFC` (inner chips and second card `#D3DFF8`) | `#143A85` | Music Label · entry package · comparison cards |
-| Violet | `#E8E5FF` | `#0D0099` | Distribution · second package |
-| Lime | `#F9FFE5` (packages `#F4FFCC`) | `#789900` (packages `#506600`) | Booking Agency · full-service package |
-| Grey | `#F2F2F2` | `#666666` (packages `#4D4D4D`) | Records · career-management package |
-| Royal | `#4E80E4` | `#D3FF33` heading, white copy | The full-width "custom" package |
-
-**Blue ramp** for stacked audience chips, light to dark: `#1B4DB1` → `#143A85` → `#0C2350`, lavender text.
+**Business-line tints** — only for the brandbook's printed company page (`ServiceCard`): Music Label `#E9EFFC` / `#143A85`, Distribution `#E8E5FF` / `#0D0099`, Booking Agency `#F9FFE5` / `#789900`, Records `#F2F2F2` / `#666666`. Slides and the website do not use pastel cards, tinted tables or coloured chip ramps — figures, lists and packages are glass on navy (see Presentations).
 
 **Gradients — only these:**
 - English deck: `linear-gradient(165.679deg, #0C2350 15.61%, #010814 152.16%)`.
@@ -223,7 +211,7 @@ Four families, each with a fixed role. Pick the system for the artefact and do n
 | Family | Role |
 | --- | --- |
 | **Nunito Sans** | The brand face — the only one the brandbook declares (p.06: Bold, Semibold, Regular, Extralight). Brandbook, social, decks, stationery, the website. ExtraBold is used for deck titles and figures. |
-| **Manrope** | Long-form proposal copy: client-package documents (titles Bold, everything else Regular) and the brandbook's intro paragraph. |
+| **Manrope** | Long-form reading copy: the brandbook's intro paragraph and web body text. |
 | **IBM Plex Sans** | The Kazakh tagline lockup only: Regular, with "key" in SemiBold Italic. |
 
 The first English deck was set in Inter; new decks use Nunito Sans (see "Presentations").
@@ -235,7 +223,6 @@ The first English deck was set in Inter; new decks use Nunito Sans (see "Present
 | Brandbook | 96 cover · 72 page title · 48 section · 36 lead/folio · 32 body · 28 card label. Headings set solid (line-height 1). |
 | Social (1080) | Display 110–162 at 1.04; tags 28.8 SemiBold. |
 | Deck | 233 cover words Bold (0.9) · 100 figures Bold (0.7; 130 lime on navy) · 80 titles ExtraBold uppercase · 60 tagline · 48 card headings SemiBold · 40 body (1.1) · 36 list rows and handle pill · 24 section label and folio; all `-0.03em` (cover words `-0.05em`). |
-| Documents (packages) | Manrope: 96 cover Bold · 72 title Bold `#143A85` · 32 package heading · 24 body and bullets. |
 | Stationery | Nunito Sans: name Regular (business card) or Bold (badge), role Regular grey, contacts Regular with Tabler glyphs; letterhead body 11 pt / 1.55. |
 | Tagline lockup | Size scales with the artefact; line-height 1.25: 116.7 on the 1088 poster, 114.6 on the 1000 sticker, 88.5 on the 1920 banner. |
 | Web | `--web-display` 30–96 · `--web-h1` 34–64 · `--web-h2` 28–48 · `--web-h3` 21–32 · `--web-lead` 18–26 · body 17 (Manrope, 1.5) · small 14. Roughly the slide scale at 2/3, clamped for phones. |
@@ -335,27 +322,26 @@ The brandbook's "Носители бренда" chapter (pp.18–22) defines how
 
 ## Presentations
 
-One deck system for every presentation, reconciled from the brand's English deck and its 2025 Russian deck, plus a document style for written proposals. Templates and the full reconciliation table are in `slides/README.md`.
+One deck system for every presentation. The English deck is the base; the 2025 Russian deck contributes only its photo treatment and the handle pill. Templates and the full reconciliation table are in `slides/README.md`.
 
 - **Typeface:** Nunito Sans, tracked `-0.03em` (replaces the English deck's Inter — the brandbook declares Nunito Sans only).
 - **Grid:** 1920×1080, 60px margins.
 - **Header:** `DeckHeader` — 60px logo in the approved pair for the ground, optional section label + folio, outlined handle pill.
-- **Titles:** ExtraBold 80px uppercase at y=200 — lime on navy, oxford blue on white, white on tropical indigo.
-- **Lists:** 36px rows, 16px radius, 10px apart — `GlassRow` on navy, `ListChip` on light grounds.
-- **Grounds:** white, navy gradient, tropical indigo, lime (covers), navy-duotone photo; max two per slide.
+- **Titles:** ExtraBold 80px uppercase at y=200 — lime on navy, oxford blue on white.
+- **Lists, figures, tables:** always on the navy gradient — `GlassRow` (32px, 30px padding) for lists, `GlassPanel` (40px padding, lime icon / figure / name) for tiles, 16px radius, 10px apart. No pastel cards, bento grids or coloured chips.
+- **Grounds:** navy gradient (default, with the 12% mark watermark and soft lime glow), white (cover, photo band), navy-duotone photo; max two per slide.
 - **Cover:** white with KEY / ENTERTAINMENT at 233px Bold and the tagline, or lime with the title top-left and Pattern 3 in lime-deep over the lower two-thirds.
-- **Documents** (proposals, commercial offers): the brandbook grid (108px), Manrope copy, square-cornered tint cards (`PackageCard`).
 
 ## Website
 
 There is no website in the brand file; `ui_kits/website/` assembles one from the slide layouts above. Rules:
 
 - **Header:** white, sticky, `--web-header-h` tall; navy/ink logo 36px left; Nunito Sans SemiBold 16px nav; handle pill + one lime `Button` right. Below 1024px the nav becomes a burger menu.
-- **Hero:** lime ground, `--web-display` Bold uppercase oxford blue, Russian tagline as subtitle, one `dark` + one `outline` button, Pattern 3 (lime-deep at 55%) below.
+- **Hero:** the deck cover — white, Pattern 3 navy band at 20%, KEY / ENTERTAINMENT Bold uppercase oxford blue at hero tracking, tagline, one `dark` + one `outline` button.
 - **Bands:** a duotone photo band with a lime headline; split sections (text + duotone half) that stack photo-first below 768px.
-- **Content sections** map one-to-one to slide layouts: business lines (`ServiceCard` tints), figures (`StatTile` bento on tropical indigo), packages (`PackageCard` row + custom), releases (`ReleaseCover` + `StreamingCard`), contacts (navy gradient, `GlassRow`s, lime URL).
+- **Content sections** sit on one continuous navy deck ground (gradient, mark watermark, lime glow) and map to dark slides: a section label + folio, lime uppercase title, then business lines (`GlassPanel` + Huge icon), figures (`GlassPanel` lime figures + `GlassRow` list), mission (`GlassRow`s with captions + duotone half), packages (`GlassPanel` row + custom `GlassRow`), contacts (`GlassRow`s, lime URL). Releases (`ReleaseCover` + `StreamingCard`) sit on white.
 - **Footer:** oxford blue + Pattern 2, lime/white logo, Kazakh tagline, monochrome lime platform glyphs.
-- One lime primary button per view. Section grounds alternate white / off-white / one brand colour; never two brand-colour sections back to back.
+- One lime primary button per view. White appears only for the cover and releases; everything else is navy.
 - Text never sits on an untreated photo; body copy never below 16px.
 
 ## Backgrounds & patterns
@@ -367,7 +353,7 @@ Four patterns, each a distinct motif:
 3. **Pattern 3** (`pattern-3*.svg`) — a grid of music notes. Lime-deep on lime covers, off-white on white video frames, indigo on brandbook pages.
 4. **Pattern 4** (`pattern-4*.svg`) — tiled chevrons, tropical indigo and white.
 
-The English deck tiles the mark (`pattern-deck-tile*.svg`) at 30% in `mix-blend-mode: overlay`, with one 754px lime circle blurred into a soft glow (≈260px blur, 55%) in the bottom-right corner — a light source, never a shape behind text. Brandbook chapter pages bleed one oversized mark off the left edge at 20% (`PatternField`).
+Dark deck slides tile the mark (`pattern-deck-tile*.svg`) at 12% in `mix-blend-mode: overlay` — barely visible, with one 754px lime circle blurred into a soft glow (≈260px blur, 55%) in the bottom-right corner — a light source, never a shape behind text. Brandbook chapter pages bleed one oversized mark off the left edge at 20% (`PatternField`).
 
 No illustrations, and icons are never used as decoration.
 
@@ -388,9 +374,9 @@ Lime outline strokes may be drawn over a duotone photo; nothing else is drawn on
 ## Radii, borders, cards, shadows
 
 Radii are specific — copy them, don't normalise:
-`0` package cards, bento tiles · `5px` social crop frame · `10px` deck content block · `12px` brandbook service card · `16px` list chips, deck rows, streaming card · `30px` bento/side cards, outlined logo specimen · `40px` logo colour tile · `54px` colour swatch · `999px` pills and buttons · `50%` number badge, lime blob · 10% of the edge for covers inside frames.
+`5px` social crop frame · `10px` deck content block · `12px` brandbook service card · `16px` glass rows and panels, streaming card · `30px` outlined logo specimen · `40px` logo colour tile · `54px` colour swatch · `999px` pills and buttons · `50%` number badge, lime blob · 10% of the edge for covers inside frames.
 
-**No shadows** anywhere except the device-mockup stack (`--shadow-device`), used solely to float a phone render. Borders appear only as the 2px pill outline, the 1px outlined logo specimen and the clear-space diagram rules. Cards are separated by air and tint, never by lines.
+**No shadows** anywhere except the device-mockup stack (`--shadow-device`), used solely to float a phone render. Borders appear only as the 2px pill outline, the 1px outlined logo specimen and the clear-space diagram rules. Cards are separated by air (10px), never by lines.
 
 Transparency at stated values only: `.05` glass rows, `.2` pattern wash, `.3` deck watermark and meta text, `.37` / `.5` scrims, `.5` chip subtitles, `.8` contact labels. Blur only on photos (7–8px) — never frosted glass behind UI.
 
@@ -421,7 +407,7 @@ When a glyph is missing, take it from **Tabler Icons** outline (the official `@t
 # Caveats
 
 - **Font binaries.** The Figma file carries no font files; all four families load from Google Fonts. If the label licenses specific cuts, drop them into `assets/fonts/` and replace `tokens/fonts.css`.
-- **One deck from two.** The English and 2025 Russian decks disagree on typeface, title size and list style; the reconciliation in `slides/README.md` follows the brandbook wherever they conflict. The 2025 deck also puts a white logo on tropical indigo, which is not an approved pair; the templates use the navy mark + ink wordmark.
+- **One deck from two.** The English deck is the base. From the 2025 Russian deck only the navy-duotone photography and the handle pill are kept; its pastel package cards, indigo bento figures and coloured chip lists are not used. Typeface follows the brandbook (Nunito Sans).
 - **Not references.** The older general deck and the Key Records decks and price list are not used as references (only their Tabler icons were adopted).
 - **Contacts.** Templates carry placeholders (`@account`, `name@company.com`, `www.site.kz`) — fill in the current ones per artefact.
 - **Photography.** No licensed brand photography ships with this repo — `assets/images/photo-placeholder.svg` stands in. Use the label's own artist, studio and concert photos.

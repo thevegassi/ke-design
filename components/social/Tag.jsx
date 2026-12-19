@@ -14,7 +14,7 @@ export function Tag({ children, variant = 'accent', size = 28.766735076904297, s
       background: accent ? 'var(--ke-lime)' : 'transparent',
       boxShadow: accent ? 'none' : 'inset 0 0 0 2px currentColor',
       color: accent ? 'var(--ke-lime-ink)' : 'var(--ke-oxford-blue)',
-      fontFamily: accent ? 'var(--font-display)' : 'var(--font-deck)',
+      textBox: 'trim-both cap alphabetic', fontFamily: accent ? 'var(--font-display)' : 'var(--font-deck)',
       fontWeight: accent ? 600 : 300,
       fontSize: accent ? size : 32,
       letterSpacing: accent ? 0 : '-0.05em',

@@ -11,7 +11,7 @@ function Board({ w, h, show = 640, background = 'var(--ke-white)', children, lab
       <div style={{ width: w * s, height: h * s, overflow: 'hidden', flexShrink: 0, boxShadow: '0 0 0 1px rgba(12,35,80,.12)' }}>
         <div style={{ width: w, height: h, transform: `scale(${s})`, transformOrigin: 'top left', position: 'relative', overflow: 'hidden', background }}>{children}</div>
       </div>
-      {label ? <figcaption style={{ fontFamily: 'var(--font-display)', fontSize: 12, color: 'var(--text-muted)' }}>{label}</figcaption> : null}
+      {label ? <figcaption style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontSize: 12, color: 'var(--text-muted)' }}>{label}</figcaption> : null}
     </figure>
   );
 }
@@ -35,7 +35,7 @@ function VerticalPoster({ show }) {
       <TaglineLockup size={116.747} style={{ position: 'absolute', left: 136.6, top: 600 }} />
       <div style={{ position: 'absolute', left: 0, right: 0, top: 1547.53, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 24, color: 'var(--ke-white)' }}>
         <Icon name="TablerIconBrandInstagram" size={65.907} style={{ color: 'var(--ke-lime)' }} />
-        <span style={{ fontFamily: 'var(--font-display)', fontSize: 48.484, lineHeight: 1.25 }}>account</span>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontSize: 48.484, lineHeight: 1.25 }}>account</span>
       </div>
     </Board>
   );
@@ -109,7 +109,7 @@ function EndCard({ show }) {
 }
 
 /* ── Print (brandbook pp.20–21), authored at 12 px/mm except A4 ── */
-const printText = { fontFamily: 'var(--font-display)', color: 'var(--ke-oxford-blue)' };
+const printText = { textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', color: 'var(--ke-oxford-blue)' };
 const IconLine = ({ icon, children, size = 30 }) => (
   <div style={{ display: 'flex', gap: size * 0.5, alignItems: 'center', ...printText, fontSize: size }}><Icon name={icon} size={size * 1.15} style={{ flexShrink: 0 }} />{children}</div>
 );

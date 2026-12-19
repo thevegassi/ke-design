@@ -11,7 +11,7 @@ export function StreamingCard({ icons = ['TablerIconBrandSpotify', 'TablerIconBr
       <div style={{ display: 'flex', gap: u(13.333), color: 'var(--ke-oxford-blue)' }}>
         {icons.map((n) => <Icon key={n} name={n} size={u(64)} />)}
       </div>
-      <div style={{ display: 'flex', flexDirection: 'column', gap: u(10.967), fontFamily: 'var(--font-display)', lineHeight: 1.04, whiteSpace: 'nowrap' }}>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: u(10.967), textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', lineHeight: 1.04, whiteSpace: 'nowrap' }}>
         <span style={{ fontWeight: 400, fontSize: u(21.935), color: 'var(--ke-grey-700)' }}>{kicker}</span>
         <span style={{ fontWeight: 800, fontSize: u(32.902), color: 'var(--ke-ink)' }}>{title}</span>
       </div>

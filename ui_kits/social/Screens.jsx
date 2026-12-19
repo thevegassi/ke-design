@@ -51,14 +51,14 @@ function ProfileHeader({ onOpenStories }) {
       </button>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
         <div style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
-          <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 22, color: 'var(--ke-oxford-blue)' }}>account</span>
+          <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 22, color: 'var(--ke-oxford-blue)' }}>account</span>
           <Tag size={11}>label</Tag>
         </div>
-        <span style={{ fontFamily: 'var(--font-body)', fontSize: 14, color: 'var(--ke-ink)', maxWidth: 380, lineHeight: 1.4 }}>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-body)', fontSize: 14, color: 'var(--ke-ink)', maxWidth: 380, lineHeight: 1.4 }}>
           Key Entertainment — full-cycle independent music label. Distribution at 0%. Booking. Records.
         </span>
-        <a href="#top" style={{ fontFamily: 'var(--font-body)', fontSize: 14 }}>www.site.kz</a>
-        <div style={{ display: 'flex', gap: 24, marginTop: 4, fontFamily: 'var(--font-display)', fontSize: 13, color: 'var(--text-muted)' }}>
+        <a href="#top" style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-body)', fontSize: 14 }}>www.site.kz</a>
+        <div style={{ display: 'flex', gap: 24, marginTop: 4, textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontSize: 13, color: 'var(--text-muted)' }}>
           <span><b style={{ color: 'var(--ke-oxford-blue)' }}>132</b> posts</span>
           <span><b style={{ color: 'var(--ke-oxford-blue)' }}>18.4k</b> followers</span>
           <span><b style={{ color: 'var(--ke-oxford-blue)' }}>41</b> artists</span>
@@ -90,8 +90,8 @@ function PostDetail({ index, onBack }) {
     <div style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
       <button onClick={onBack} style={btn}>← back to feed</button>
       <Post p={p} scale={0.62} />
-      <div style={{ maxWidth: 670, fontFamily: 'var(--font-body)', fontSize: 15, lineHeight: 1.45, color: 'var(--ke-ink)' }}>
-        <b style={{ fontFamily: 'var(--font-display)' }}>account</b> {p.tag ? `#${p.tag} ` : ''}Out now on all platforms. Distribution by Key Entertainment.
+      <div style={{ maxWidth: 670, textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-body)', fontSize: 15, lineHeight: 1.45, color: 'var(--ke-ink)' }}>
+        <b style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)' }}>account</b> {p.tag ? `#${p.tag} ` : ''}Out now on all platforms. Distribution by Key Entertainment.
       </div>
     </div>
   );
@@ -111,7 +111,7 @@ function StoryPlayer({ onBack }) {
         <button onClick={() => setI(Math.max(0, i - 1))} style={{ ...tapZone, left: 0 }} aria-label="Previous" />
         <button onClick={() => setI(Math.min(STORIES.length - 1, i + 1))} style={{ ...tapZone, right: 0 }} aria-label="Next" />
       </div>
-      <span style={{ fontFamily: 'var(--font-display)', fontSize: 12, color: 'var(--text-muted)' }}>Tap the left / right half to move through the set · {i + 1} of {STORIES.length}</span>
+      <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontSize: 12, color: 'var(--text-muted)' }}>Tap the left / right half to move through the set · {i + 1} of {STORIES.length}</span>
     </div>
   );
 }
@@ -130,8 +130,8 @@ function ThumbnailSet() {
             <div style={{ transform: 'scale(0.3)', transformOrigin: 'top left' }}><MediaFrame {...t} /></div>
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 6, paddingTop: 4 }}>
-            <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 16, color: 'var(--ke-oxford-blue)' }}>{t.title}</span>
-            <span style={{ fontFamily: 'var(--font-display)', fontSize: 13, color: 'var(--text-muted)' }}>Key Entertainment · 1280 × 720</span>
+            <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 16, color: 'var(--ke-oxford-blue)' }}>{t.title}</span>
+            <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontSize: 13, color: 'var(--text-muted)' }}>Key Entertainment · 1280 × 720</span>
           </div>
         </div>
       ))}
@@ -147,16 +147,16 @@ function Banner() {
           <img src="../../assets/patterns/pattern-deck-tile-lime.svg" alt="" style={{ position: 'absolute', left: 0, top: 0, width: '100%', opacity: 0.18 }} />
           <div style={{ position: 'relative', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 60 }}>
             <Logo height={230} color="var(--ke-white)" />
-            <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 300, fontSize: 96, letterSpacing: '-0.05em', color: 'var(--ke-lime)' }}>your partner in the world of music</span>
+            <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 300, fontSize: 96, letterSpacing: '-0.05em', color: 'var(--ke-lime)' }}>your partner in the world of music</span>
           </div>
         </div>
       </div>
-      <span style={{ fontFamily: 'var(--font-display)', fontSize: 12, color: 'var(--text-muted)' }}>Channel banner · 2560 × 1440 · safe area centred</span>
+      <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontSize: 12, color: 'var(--text-muted)' }}>Channel banner · 2560 × 1440 · safe area centred</span>
     </div>
   );
 }
 
-const btn = { fontFamily: 'var(--font-display)', fontSize: 13, fontWeight: 600, color: 'var(--ke-oxford-blue)', background: 'none', border: 'none', padding: 0, cursor: 'pointer', alignSelf: 'flex-start' };
+const btn = { textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontSize: 13, fontWeight: 600, color: 'var(--ke-oxford-blue)', background: 'none', border: 'none', padding: 0, cursor: 'pointer', alignSelf: 'flex-start' };
 const tapZone = { position: 'absolute', top: 0, bottom: 0, width: '50%', background: 'transparent', border: 'none', cursor: 'pointer' };
 
 Object.assign(window, { POSTS, STORIES, Post, IconPost, FeedGrid, PostDetail, StoryPlayer, ThumbnailSet, Banner });

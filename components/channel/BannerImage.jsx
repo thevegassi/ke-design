@@ -20,11 +20,11 @@ export function BannerImage({ image, headline = 'your partner in the world of mu
         <img aria-hidden="true" src="../../assets/patterns/pattern-deck-tile-lime.svg" alt="" style={{ position: 'absolute', left: 0, top: 0, width: 2808, opacity: 0.18 }} />
         <div style={{ position: 'absolute', left: 0, right: 0, top: 508, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 60 }}>
           <Logo height={230} color="var(--ke-white)" />
-          <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 300, fontSize: 96, letterSpacing: '-0.05em', color: 'var(--ke-lime)' }}>{headline}</span>
+          <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 300, fontSize: 96, letterSpacing: '-0.05em', color: 'var(--ke-lime)' }}>{headline}</span>
         </div>
         {guides ? AREAS.map((a, i) => (
           <div key={i} aria-hidden="true" style={{ position: 'absolute', left: (2560 - a.w) / 2, top: (1440 - a.h) / 2, width: a.w, height: a.h, boxShadow: 'inset 0 0 0 4px rgba(211,255,51,.55)', display: 'flex', alignItems: 'flex-start', justifyContent: 'center', pointerEvents: 'none' }}>
-            <span style={{ marginTop: 12, padding: '6px 16px', background: 'rgba(12,35,80,.75)', fontFamily: 'var(--font-ui)', fontWeight: 500, fontSize: 28, color: 'var(--ke-lime)', whiteSpace: 'nowrap' }}>{a.label}</span>
+            <span style={{ marginTop: 12, padding: '6px 16px', background: 'rgba(12,35,80,.75)', textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-ui)', fontWeight: 500, fontSize: 28, color: 'var(--ke-lime)', whiteSpace: 'nowrap' }}>{a.label}</span>
           </div>
         )) : null}
       </div>

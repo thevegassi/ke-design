@@ -98,24 +98,16 @@
         "message": "<HandlePill> doesn't accept that prop. Declared props: color, scale."
       },
       {
-        "selector": "JSXOpeningElement[name.name='ListChip'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|subtitle|background|ink|scale|key|ref|className|style|children)$/]",
-        "message": "<ListChip> doesn't accept that prop. Declared props: title, subtitle, background, ink, scale."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='PackageCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:name|kicker|items|tone|scale|key|ref|className|style|children)$/]",
-        "message": "<PackageCard> doesn't accept that prop. Declared props: name, kicker, items, tone, scale."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='StatTile'] > JSXAttribute > JSXIdentifier[name!=/^(?:value|label|background|ink|radius|scale|key|ref|className|style|children)$/]",
-        "message": "<StatTile> doesn't accept that prop. Declared props: value, label, background, ink, radius, scale."
-      },
-      {
         "selector": "JSXOpeningElement[name.name='DeckHeader'] > JSXAttribute > JSXIdentifier[name!=/^(?:section|folio|handle|ground|key|ref|className|style|children)$/]",
         "message": "<DeckHeader> doesn't accept that prop. Declared props: section, folio, handle, ground."
       },
       {
-        "selector": "JSXOpeningElement[name.name='GlassRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:size|ink|key|ref|className|style|children)$/]",
-        "message": "<GlassRow> doesn't accept that prop. Declared props: size, ink."
+        "selector": "JSXOpeningElement[name.name='GlassPanel'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|value|title|titleInk|items|scale|key|ref|className|style|children)$/]",
+        "message": "<GlassPanel> doesn't accept that prop. Declared props: icon, value, title, titleInk, items, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='GlassRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:caption|size|ink|scale|key|ref|className|style|children)$/]",
+        "message": "<GlassRow> doesn't accept that prop. Declared props: caption, size, ink, scale."
       },
       {
         "selector": "JSXOpeningElement[name.name='ReleaseCover'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|size|mark|markColor|radius|key|ref|className|style|children)$/]",
@@ -167,6 +159,9 @@
       "DeckHeader": {
         "replaces": []
       },
+      "GlassPanel": {
+        "replaces": []
+      },
       "GlassRow": {
         "replaces": []
       },
@@ -179,9 +174,6 @@
       "IconBadgePost": {
         "replaces": []
       },
-      "ListChip": {
-        "replaces": []
-      },
       "Logo": {
         "replaces": []
       },
@@ -189,9 +181,6 @@
         "replaces": []
       },
       "MediaFrame": {
-        "replaces": []
-      },
-      "PackageCard": {
         "replaces": []
       },
       "PatternField": {
@@ -210,9 +199,6 @@
         "replaces": []
       },
       "ServiceCard": {
-        "replaces": []
-      },
-      "StatTile": {
         "replaces": []
       },
       "StreamingCard": {
