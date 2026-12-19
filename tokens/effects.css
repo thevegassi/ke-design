@@ -36,3 +36,7 @@
   --dur-base:180ms; /* @kind other */
   --dur-slow:280ms; /* @kind other */
 }
+
+@media (prefers-reduced-motion: reduce){
+  :root{--dur-fast:0ms;--dur-base:0ms;--dur-slow:0ms}
+}

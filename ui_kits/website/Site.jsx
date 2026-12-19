@@ -23,6 +23,16 @@ function useGlass() {
 
 function SiteHeader() {
   const [open, setOpen] = useState(false);
+  useEffect(() => {
+    if (!open) return undefined;
+    const onKey = (e) => { if (e.key === 'Escape') setOpen(false); };
+    const onResize = () => { if (window.innerWidth > 1024) setOpen(false); };
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', onKey);
+    window.addEventListener('resize', onResize);
+    return () => { document.body.style.overflow = prev; window.removeEventListener('keydown', onKey); window.removeEventListener('resize', onResize); };
+  }, [open]);
   return (
     <header className="ke-header">
       <div className="ke-wrap">
@@ -31,12 +41,12 @@ function SiteHeader() {
         <div className="ke-header-actions">
           <HandlePill className="ke-handle" scale={0.5} />
           <Button className="ke-cta" size={16} href="#contacts">Отправить демо</Button>
-          <button className="ke-burger" aria-label="Меню" aria-expanded={open} onClick={() => setOpen(!open)}>
+          <button type="button" className="ke-burger" aria-label={open ? 'Закрыть меню' : 'Меню'} aria-expanded={open} aria-controls="ke-mobile-nav" onClick={() => setOpen(!open)}>
             <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">{open ? <path d="M7 7l14 14M21 7L7 21" /> : <path d="M4 8h20M4 14h20M4 20h20" />}</svg>
           </button>
         </div>
       </div>
-      <nav className={`ke-mobile-nav${open ? ' open' : ''}`} aria-label="Мобильная навигация">{NAV.map(([h, l]) => <a key={h} href={h} onClick={() => setOpen(false)}>{l}</a>)}</nav>
+      <nav id="ke-mobile-nav" className={`ke-mobile-nav${open ? ' open' : ''}`} aria-label="Мобильная навигация" hidden={!open}>{NAV.map(([h, l]) => <a key={h} href={h} onClick={() => setOpen(false)}>{l}</a>)}</nav>
     </header>
   );
 }
@@ -209,10 +219,10 @@ function Releases() {
 }
 
 const CONTACTS = [
-  ['TablerIconBrandInstagram', '@account'],
-  ['TablerIconBrandYoutube', '@channel'],
-  ['TablerIconBrandTelegram', 't.me/channel'],
-  ['TablerIconMail', 'name@company.com'],
+  ['TablerIconBrandInstagram', '@account', 'https://instagram.com/'],
+  ['TablerIconBrandYoutube', '@channel', 'https://youtube.com/'],
+  ['TablerIconBrandTelegram', 't.me/channel', 'https://t.me/'],
+  ['TablerIconMail', 'name@company.com', 'mailto:name@company.com'],
 ];
 function Contacts() {
   const g = useGlass();
@@ -221,10 +231,12 @@ function Contacts() {
       <div className="ke-wrap">
         <h2 className="ke-h1" style={{ color: 'var(--ke-white)' }}>Давайте работать вместе</h2>
         <div className="ke-contact-grid">
-          {CONTACTS.map(([i, l]) => (
-            <GlassRow key={l} scale={g}>
-              <span style={{ display: 'flex', gap: 16, alignItems: 'center' }}><Icon name={i} size={28} style={{ color: 'var(--ke-lime)', flexShrink: 0 }} />{l}</span>
-            </GlassRow>
+          {CONTACTS.map(([i, l, href]) => (
+            <a key={l} className="ke-contact-link" href={href}>
+              <GlassRow scale={g}>
+                <span style={{ display: 'flex', gap: 16, alignItems: 'center' }}><Icon name={i} size={28} style={{ color: 'var(--ke-lime)', flexShrink: 0 }} />{l}</span>
+              </GlassRow>
+            </a>
           ))}
         </div>
         <a className="ke-contact-url" href="#top">www.site.kz</a>

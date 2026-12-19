@@ -404,6 +404,10 @@ Transparency at stated values only: `.05` glass rows, `.07` patterns on navy-dee
 - **Press:** darken — lime → `#A0CC00`, oxford blue → `#07132C`.
 - **Transitions:** `180ms cubic-bezier(.2,0,.2,1)` on colour and opacity only. Fades, never slides. No parallax.
 - **Focus:** 2px outline at 2px offset — lime on dark grounds, oxford blue on light.
+- **Respond on press:** the press state appears on pointer-down for mouse, touch and pen; hover is mouse-only so it never sticks after a tap; no browser tap highlight.
+- **Hit areas:** at least 44×44px for every link and button — extend small targets (icons, text links) with padding plus a matching negative margin or a transparent `::after`, never by enlarging the drawing.
+- **Anything that looks clickable is clickable:** contact rows are links; menus close on Escape, on a link, and when the layout returns to desktop; the page behind an open full-screen menu does not scroll.
+- **User preferences:** `prefers-reduced-motion` drops transitions and smooth scrolling; `prefers-reduced-transparency` makes glass rows solid (`#1C3260`); `prefers-contrast: more` raises secondary text to full strength. The default rendering does not change.
 
 ---
 

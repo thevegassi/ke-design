@@ -65,5 +65,11 @@
   --link:var(--ke-navy-deep);
   --link-hover:var(--ke-oxford-blue);
 }
+@media (prefers-reduced-transparency: reduce){
+  :root{--surface-row-glass:#1C3260}
+}
+@media (prefers-contrast: more){
+  :root{--surface-row-glass:rgba(255,255,255,.14);--text-muted:rgba(12,35,80,.8)}
+}
 a{color:var(--link);text-decoration:none}
 a:hover{color:var(--link-hover);text-decoration:underline}

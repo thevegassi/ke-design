@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassPanel","sourcePath":"components/deck/GlassPanel.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"NavyCard","sourcePath":"components/deck/NavyCard.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"HighlightTitle","sourcePath":"components/social/HighlightTitle.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"OutlineText","sourcePath":"components/social/OutlineText.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"},{"name":"Sticker","sourcePath":"components/social/Sticker.jsx"},{"name":"Swash","sourcePath":"components/social/Swash.jsx"},{"name":"Ticker","sourcePath":"components/social/Ticker.jsx"},{"name":"VinylMockup","sourcePath":"components/social/VinylMockup.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"dd7fab0c0047","components/brand/Photo.jsx":"0cbcaf0a6920","components/brand/TaglineLockup.jsx":"71e3b4233a24","components/brandbook/ColorSwatch.jsx":"d3d5cafe53f7","components/brandbook/LogoTile.jsx":"25ae1ca73765","components/brandbook/SectionHeading.jsx":"9b663e126174","components/icons/icon-data.js":"576975c8d187","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"2a9a8befdbcc","components/channel/BannerImage.jsx":"d6eb7390ca62","components/content/Button.jsx":"7addd4ed1418","components/content/HandlePill.jsx":"75cb5d63a09f","components/deck/DeckHeader.jsx":"6ea579794cbc","components/deck/GlassPanel.jsx":"32a8d1d2f7fd","components/deck/GlassRow.jsx":"d34e491a5dc9","components/deck/NavyCard.jsx":"3b8e42283ef9","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"e53a78b3b3cf","components/social/HighlightTitle.jsx":"734732998355","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/MediaFrame.jsx":"d5640e4dde6a","components/social/OutlineText.jsx":"dded096629c2","components/social/Tag.jsx":"5e51cda33fd9","components/social/PostFrame.jsx":"b942bf404e86","components/social/Sticker.jsx":"1deee41fea28","components/social/Swash.jsx":"e1c3043a3dd5","components/social/Ticker.jsx":"a0762bbe813b","components/social/VinylMockup.jsx":"d5adac0a1101","slides/DeckSlides.jsx":"f076d48a7403","slides/Slides.jsx":"91880e8ccca5","ui_kits/brandbook/Pages.jsx":"4f036dd22574","ui_kits/formats/Formats.jsx":"57d9b2a90e8c","ui_kits/social/Posts.jsx":"18966a494f63","ui_kits/social/Screens.jsx":"697cfe1562c1","ui_kits/website/Site.jsx":"a7ce56714466"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassPanel","sourcePath":"components/deck/GlassPanel.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"NavyCard","sourcePath":"components/deck/NavyCard.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"HighlightTitle","sourcePath":"components/social/HighlightTitle.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"OutlineText","sourcePath":"components/social/OutlineText.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"},{"name":"Sticker","sourcePath":"components/social/Sticker.jsx"},{"name":"Swash","sourcePath":"components/social/Swash.jsx"},{"name":"Ticker","sourcePath":"components/social/Ticker.jsx"},{"name":"VinylMockup","sourcePath":"components/social/VinylMockup.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"dd7fab0c0047","components/brand/Photo.jsx":"0cbcaf0a6920","components/brand/TaglineLockup.jsx":"71e3b4233a24","components/brandbook/ColorSwatch.jsx":"d3d5cafe53f7","components/brandbook/LogoTile.jsx":"25ae1ca73765","components/brandbook/SectionHeading.jsx":"9b663e126174","components/icons/icon-data.js":"576975c8d187","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"2a9a8befdbcc","components/channel/BannerImage.jsx":"d6eb7390ca62","components/content/Button.jsx":"65f8ce81388e","components/content/HandlePill.jsx":"75cb5d63a09f","components/deck/DeckHeader.jsx":"6ea579794cbc","components/deck/GlassPanel.jsx":"32a8d1d2f7fd","components/deck/GlassRow.jsx":"d34e491a5dc9","components/deck/NavyCard.jsx":"3b8e42283ef9","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"e53a78b3b3cf","components/social/HighlightTitle.jsx":"734732998355","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/MediaFrame.jsx":"d5640e4dde6a","components/social/OutlineText.jsx":"dded096629c2","components/social/Tag.jsx":"5e51cda33fd9","components/social/PostFrame.jsx":"b942bf404e86","components/social/Sticker.jsx":"1deee41fea28","components/social/Swash.jsx":"e1c3043a3dd5","components/social/Ticker.jsx":"a0762bbe813b","components/social/VinylMockup.jsx":"d5adac0a1101","slides/DeckSlides.jsx":"f076d48a7403","slides/Slides.jsx":"91880e8ccca5","ui_kits/brandbook/Pages.jsx":"4f036dd22574","ui_kits/formats/Formats.jsx":"57d9b2a90e8c","ui_kits/social/Posts.jsx":"18966a494f63","ui_kits/social/Screens.jsx":"697cfe1562c1","ui_kits/website/Site.jsx":"b3df0d959e55"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -888,7 +888,8 @@ try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /* Pill button. `primary` = lime ground, near-black SemiBold ink; `outline` =
    2px inset border in currentColor; `dark` = oxford-blue ground, white ink. Hover shifts the
-   ground one step, press darkens it; colour transitions only. */
+   ground one step (mouse only, so it never sticks after a tap), press darkens it
+   on pointer-down for mouse, touch and pen; colour transitions only. */
 const V = {
   primary: {
     bg: 'var(--ke-lime)',
@@ -925,10 +926,11 @@ function Button({
   const Tag = href ? 'a' : 'button';
   return /*#__PURE__*/React.createElement(Tag, _extends({
     href: href,
-    onMouseEnter: () => setState('hover'),
-    onMouseLeave: () => setState('rest'),
-    onMouseDown: () => setState('press'),
-    onMouseUp: () => setState('hover'),
+    onPointerEnter: e => e.pointerType === 'mouse' && setState('hover'),
+    onPointerLeave: () => setState('rest'),
+    onPointerDown: () => setState('press'),
+    onPointerUp: e => setState(e.pointerType === 'mouse' ? 'hover' : 'rest'),
+    onPointerCancel: () => setState('rest'),
     style: {
       display: 'inline-flex',
       alignItems: 'center',
@@ -950,7 +952,9 @@ function Button({
       fontSize: size,
       lineHeight: 1,
       whiteSpace: 'nowrap',
-      transition: 'background var(--dur-base) var(--ease-standard)',
+      transition: state === 'press' ? 'none' : 'background var(--dur-base) var(--ease-standard)',
+      WebkitTapHighlightColor: 'transparent',
+      touchAction: 'manipulation',
       ...style
     }
   }, rest), children);
@@ -6395,6 +6399,24 @@ function useGlass() {
 }
 function SiteHeader() {
   const [open, setOpen] = useState(false);
+  useEffect(() => {
+    if (!open) return undefined;
+    const onKey = e => {
+      if (e.key === 'Escape') setOpen(false);
+    };
+    const onResize = () => {
+      if (window.innerWidth > 1024) setOpen(false);
+    };
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', onKey);
+    window.addEventListener('resize', onResize);
+    return () => {
+      document.body.style.overflow = prev;
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('resize', onResize);
+    };
+  }, [open]);
   return /*#__PURE__*/React.createElement("header", {
     className: "ke-header"
   }, /*#__PURE__*/React.createElement("div", {
@@ -6422,9 +6444,11 @@ function SiteHeader() {
     size: 16,
     href: "#contacts"
   }, "\u041E\u0442\u043F\u0440\u0430\u0432\u0438\u0442\u044C \u0434\u0435\u043C\u043E"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
     className: "ke-burger",
-    "aria-label": "\u041C\u0435\u043D\u044E",
+    "aria-label": open ? 'Закрыть меню' : 'Меню',
     "aria-expanded": open,
+    "aria-controls": "ke-mobile-nav",
     onClick: () => setOpen(!open)
   }, /*#__PURE__*/React.createElement("svg", {
     width: "28",
@@ -6439,8 +6463,10 @@ function SiteHeader() {
   }) : /*#__PURE__*/React.createElement("path", {
     d: "M4 8h20M4 14h20M4 20h20"
   }))))), /*#__PURE__*/React.createElement("nav", {
+    id: "ke-mobile-nav",
     className: `ke-mobile-nav${open ? ' open' : ''}`,
-    "aria-label": "\u041C\u043E\u0431\u0438\u043B\u044C\u043D\u0430\u044F \u043D\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u044F"
+    "aria-label": "\u041C\u043E\u0431\u0438\u043B\u044C\u043D\u0430\u044F \u043D\u0430\u0432\u0438\u0433\u0430\u0446\u0438\u044F",
+    hidden: !open
   }, NAV.map(([h, l]) => /*#__PURE__*/React.createElement("a", {
     key: h,
     href: h,
@@ -6739,7 +6765,7 @@ function Releases() {
     }
   }))));
 }
-const CONTACTS = [['TablerIconBrandInstagram', '@account'], ['TablerIconBrandYoutube', '@channel'], ['TablerIconBrandTelegram', 't.me/channel'], ['TablerIconMail', 'name@company.com']];
+const CONTACTS = [['TablerIconBrandInstagram', '@account', 'https://instagram.com/'], ['TablerIconBrandYoutube', '@channel', 'https://youtube.com/'], ['TablerIconBrandTelegram', 't.me/channel', 'https://t.me/'], ['TablerIconMail', 'name@company.com', 'mailto:name@company.com']];
 function Contacts() {
   const g = useGlass();
   return /*#__PURE__*/React.createElement("section", {
@@ -6754,8 +6780,11 @@ function Contacts() {
     }
   }, "\u0414\u0430\u0432\u0430\u0439\u0442\u0435 \u0440\u0430\u0431\u043E\u0442\u0430\u0442\u044C \u0432\u043C\u0435\u0441\u0442\u0435"), /*#__PURE__*/React.createElement("div", {
     className: "ke-contact-grid"
-  }, CONTACTS.map(([i, l]) => /*#__PURE__*/React.createElement(GlassRow, {
+  }, CONTACTS.map(([i, l, href]) => /*#__PURE__*/React.createElement("a", {
     key: l,
+    className: "ke-contact-link",
+    href: href
+  }, /*#__PURE__*/React.createElement(GlassRow, {
     scale: g
   }, /*#__PURE__*/React.createElement("span", {
     style: {
@@ -6770,7 +6799,7 @@ function Contacts() {
       color: 'var(--ke-lime)',
       flexShrink: 0
     }
-  }), l)))), /*#__PURE__*/React.createElement("a", {
+  }), l))))), /*#__PURE__*/React.createElement("a", {
     className: "ke-contact-url",
     href: "#top"
   }, "www.site.kz")));
