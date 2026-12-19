@@ -1,0 +1,75 @@
+/* Key Entertainment — colour tokens. Values transcribed from the .fig. */
+:root{
+  /* ── Core brand (brandbook slide 04 "Основные цвета") ── */
+  --ke-lime:#D3FF33;            /* lime            — CMYK 17 0 80 0  / RGB 211 255 51 */
+  --ke-tropical-indigo:#9F96FF; /* tropical indigo — CMYK 38 41 0 0  / RGB 159 150 255 */
+  --ke-oxford-blue:#0C2350;     /* oxford blue     — CMYK 100 33 0 80 / RGB 12 35 80 */
+
+  /* ── Extended brand neutrals & tints found in the file ── */
+  --ke-black:#000000;
+  --ke-near-black:#0D0D0D;      /* logo lockup card ground */
+  --ke-logo-ink:#030A16;        /* wordmark colour in the navy-mark lockups */
+  --ke-midnight:#07132C;        /* brandbook section-divider ground */
+  --ke-abyss:#010814;           /* deck gradient end stop */
+  --ke-navy-deep:#143A85;       /* brandbook headline blue */
+  --ke-periwinkle:#D0CCFF;      /* brandbook chapter ground */
+  --ke-lavender:#E8E5FF;        /* clear-space diagram ground */
+  --ke-indigo-ink:#080066;      /* type on periwinkle grounds */
+  --ke-blue-rule:#1100CC;       /* diagram rules */
+  --ke-white:#FFFFFF;
+  --ke-off-white:#F2F2F2;       /* brandbook light ground */
+  --ke-ink:#1A1A1A;             /* body copy on light */
+  --ke-lime-ink:#506600;        /* type inside a lime pill */
+  --ke-lime-deep:#A0CC00;       /* pattern shadow lime */
+  --ke-lime-bright:#CEFF1A;     /* pattern highlight lime */
+  --ke-thumb-yellow:#FEC90C;    /* YouTube thumbnail ground */
+
+  /* ── Business-line tints: service, package and list cards ── */
+  --ke-blue-50:#E9EFFC;         /* Music Label card ground */
+  --ke-blue-100:#D3DFF8;        /* card header strip · chip on a blue-50 card */
+  --ke-blue-500:#4E80E4;        /* "custom" package card ground */
+  --ke-blue-600:#1B4DB1;        /* first step of the blue chip ramp */
+  --ke-indigo-600:#7366FF;      /* gradient mid-stop */
+  --ke-violet-ink:#0D0099;      /* Distribution card heading */
+  --ke-lime-50:#F9FFE5;         /* Booking card ground */
+  --ke-lime-100:#F4FFCC;        /* full-service package card ground */
+  --ke-olive:#789900;           /* Booking card heading */
+  --ke-grey-600:#666666;        /* Records card heading */
+  --ke-grey-700:#4D4D4D;        /* grey package heading · end-card kicker */
+
+  /* ── Semantic aliases ── */
+  --surface-page:var(--ke-white);
+  --surface-page-alt:var(--ke-off-white);
+  --surface-chapter:var(--ke-periwinkle);
+  --surface-chapter-dark:var(--ke-midnight);
+  --surface-invert:var(--ke-black);
+  --surface-card:var(--ke-white);
+  --surface-card-invert:var(--ke-near-black);
+  --surface-diagram:var(--ke-lavender);
+  --surface-accent:var(--ke-lime);
+  --surface-deck:linear-gradient(165.679deg,#0C2350 15.61%,#010814 152.16%);
+  --surface-sticker:linear-gradient(180deg,#D3FF33 0%,#7366FF 33%,#143A85 66%,#0C2350 100%);
+  --surface-row-glass:rgba(255,255,255,.05);
+  --surface-scrim:rgba(0,0,0,.5);
+  --surface-scrim-soft:rgba(0,0,0,.37);
+
+  --text-display:var(--ke-oxford-blue);
+  --text-heading:var(--ke-navy-deep);
+  --text-body:var(--ke-ink);
+  --text-muted:rgba(12,35,80,.5);
+  --text-on-dark:var(--ke-white);
+  --text-on-dark-muted:rgba(255,255,255,.3);
+  --text-on-chapter:var(--ke-indigo-ink);
+  --text-accent:var(--ke-lime);
+  --text-on-accent:var(--ke-lime-ink);
+
+  --border-hairline:rgba(0,0,0,1);
+  --border-diagram:var(--ke-blue-rule);
+  --border-on-dark:rgba(255,255,255,.12);
+  --accent-rule:var(--ke-tropical-indigo);
+
+  --link:var(--ke-navy-deep);
+  --link-hover:var(--ke-oxford-blue);
+}
+a{color:var(--link);text-decoration:none}
+a:hover{color:var(--link-hover);text-decoration:underline}
