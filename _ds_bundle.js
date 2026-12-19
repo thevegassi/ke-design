@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassPanel","sourcePath":"components/deck/GlassPanel.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"NavyCard","sourcePath":"components/deck/NavyCard.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"HighlightTitle","sourcePath":"components/social/HighlightTitle.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"OutlineText","sourcePath":"components/social/OutlineText.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"},{"name":"Sticker","sourcePath":"components/social/Sticker.jsx"},{"name":"Swash","sourcePath":"components/social/Swash.jsx"},{"name":"Ticker","sourcePath":"components/social/Ticker.jsx"},{"name":"VinylMockup","sourcePath":"components/social/VinylMockup.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"c81f5f053ab5","components/brand/Photo.jsx":"0cbcaf0a6920","components/brand/TaglineLockup.jsx":"71e3b4233a24","components/brandbook/ColorSwatch.jsx":"d3d5cafe53f7","components/brandbook/LogoTile.jsx":"25ae1ca73765","components/brandbook/SectionHeading.jsx":"9b663e126174","components/icons/icon-data.js":"491bc4f9b757","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"2a9a8befdbcc","components/channel/BannerImage.jsx":"74e246956bb2","components/content/Button.jsx":"7addd4ed1418","components/content/HandlePill.jsx":"75cb5d63a09f","components/deck/DeckHeader.jsx":"6ea579794cbc","components/deck/GlassPanel.jsx":"32a8d1d2f7fd","components/deck/GlassRow.jsx":"d34e491a5dc9","components/deck/NavyCard.jsx":"3b8e42283ef9","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"e53a78b3b3cf","components/social/HighlightTitle.jsx":"734732998355","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/Tag.jsx":"5e51cda33fd9","components/social/MediaFrame.jsx":"8cdd389ae5f3","components/social/OutlineText.jsx":"dded096629c2","components/social/PostFrame.jsx":"b942bf404e86","components/social/Sticker.jsx":"1deee41fea28","components/social/Swash.jsx":"e1c3043a3dd5","components/social/Ticker.jsx":"a0762bbe813b","components/social/VinylMockup.jsx":"d5adac0a1101","slides/DeckSlides.jsx":"f076d48a7403","slides/Slides.jsx":"91880e8ccca5","ui_kits/brandbook/Pages.jsx":"4f036dd22574","ui_kits/formats/Formats.jsx":"57d9b2a90e8c","ui_kits/social/Posts.jsx":"18966a494f63","ui_kits/social/Screens.jsx":"922ecdf7e74c","ui_kits/website/Site.jsx":"a7ce56714466"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassPanel","sourcePath":"components/deck/GlassPanel.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"NavyCard","sourcePath":"components/deck/NavyCard.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"HighlightTitle","sourcePath":"components/social/HighlightTitle.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"OutlineText","sourcePath":"components/social/OutlineText.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"},{"name":"Sticker","sourcePath":"components/social/Sticker.jsx"},{"name":"Swash","sourcePath":"components/social/Swash.jsx"},{"name":"Ticker","sourcePath":"components/social/Ticker.jsx"},{"name":"VinylMockup","sourcePath":"components/social/VinylMockup.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"dd7fab0c0047","components/brand/Photo.jsx":"0cbcaf0a6920","components/brand/TaglineLockup.jsx":"71e3b4233a24","components/brandbook/ColorSwatch.jsx":"d3d5cafe53f7","components/brandbook/LogoTile.jsx":"25ae1ca73765","components/brandbook/SectionHeading.jsx":"9b663e126174","components/icons/icon-data.js":"576975c8d187","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"2a9a8befdbcc","components/channel/BannerImage.jsx":"d6eb7390ca62","components/content/Button.jsx":"7addd4ed1418","components/content/HandlePill.jsx":"75cb5d63a09f","components/deck/DeckHeader.jsx":"6ea579794cbc","components/deck/GlassPanel.jsx":"32a8d1d2f7fd","components/deck/GlassRow.jsx":"d34e491a5dc9","components/deck/NavyCard.jsx":"3b8e42283ef9","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"e53a78b3b3cf","components/social/HighlightTitle.jsx":"734732998355","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/MediaFrame.jsx":"d5640e4dde6a","components/social/OutlineText.jsx":"dded096629c2","components/social/Tag.jsx":"5e51cda33fd9","components/social/PostFrame.jsx":"b942bf404e86","components/social/Sticker.jsx":"1deee41fea28","components/social/Swash.jsx":"e1c3043a3dd5","components/social/Ticker.jsx":"a0762bbe813b","components/social/VinylMockup.jsx":"d5adac0a1101","slides/DeckSlides.jsx":"f076d48a7403","slides/Slides.jsx":"91880e8ccca5","ui_kits/brandbook/Pages.jsx":"4f036dd22574","ui_kits/formats/Formats.jsx":"57d9b2a90e8c","ui_kits/social/Posts.jsx":"18966a494f63","ui_kits/social/Screens.jsx":"697cfe1562c1","ui_kits/website/Site.jsx":"a7ce56714466"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -77,7 +77,7 @@ const {
   Logo
 } = __ds_scope;
 /* Mark-based pattern: the compact mark, tiled or oversized, dropped to 20%
-   (brandbook chapter pages) or 30% overlay (deck pages). The other three
+   (brandbook chapter pages) or 12% (slide watermark). The other three
    brand patterns are artwork files in assets/patterns/.
    `mode="wash"` = one oversized mark bleeding off the left edge.
    `mode="tile"` = repeated mark grid.  */
@@ -90,7 +90,7 @@ function PatternField({
   style,
   ...rest
 }) {
-  const op = opacity ?? (mode === 'tile' ? 0.3 : 0.2);
+  const op = opacity ?? (mode === 'tile' ? 0.12 : 0.2);
   return /*#__PURE__*/React.createElement("div", _extends({
     style: {
       position: 'relative',
@@ -470,62 +470,10 @@ Object.assign(__ds_scope, { SectionHeading, __ds_default_components_brandbook_Se
 
 // components/icons/icon-data.js
 try { (() => {
-// Icon set — 80 glyphs as { viewBox, body } SVG-markup entries: Tabler outline, Huge-icons solid
-// and platform glyphs; the stroked Tabler entries come from @tabler/icons 3.31.0 (MIT). Render via Icon.jsx
-// (<Icon name="Arrow16" />), or consume the path data directly.
+// Icon set — 47 glyphs as { viewBox, body } SVG-markup entries: Tabler outline (30) and Huge-icons
+// solid (17). Tabler glyphs © Paweł Kuna, MIT; Hugeicons Pro under licence — see THIRD_PARTY_NOTICES.md. Render via Icon.jsx
+// (<Icon name="TablerIconMusic" />), or consume the path data directly.
 const __default = {
-  "Arrow16": {
-    viewBox: "0 0 13 5",
-    body: "<path d=\"M 3 3 L 2.646 3.354 L 3 3.707 L 3.354 3.354 L 3 3 Z M -0.354 0.354 L 2.646 3.354 L 3.354 2.646 L 0.354 -0.354 L -0.354 0.354 Z M 3.354 3.354 L 6.354 0.354 L 5.646 -0.354 L 2.646 2.646 L 3.354 3.354 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 3.500 1.500)\"/>"
-  },
-  "ArrowDown24": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 0.594 -0.726 C 0.193 -1.053 -0.398 -0.994 -0.726 -0.594 C -1.053 -0.193 -0.994 0.398 -0.594 0.726 L 0.594 -0.726 Z M 5.5 4.5 L 4.906 5.226 C 5.252 5.508 5.748 5.508 6.094 5.226 L 5.5 4.5 Z M 11.594 0.726 C 11.994 0.398 12.053 -0.193 11.726 -0.594 C 11.398 -0.994 10.807 -1.053 10.406 -0.726 L 11.594 0.726 Z M -0.594 0.726 L 4.906 5.226 L 6.094 3.774 L 0.594 -0.726 L -0.594 0.726 Z M 6.094 5.226 L 11.594 0.726 L 10.406 -0.726 L 4.906 3.774 L 6.094 5.226 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 6.500 10)\"/>"
-  },
-  "ArrowHeader": {
-    viewBox: "0 0 8 4",
-    body: "<path d=\"M 0.473 -0.582 C 0.151 -0.843 -0.321 -0.794 -0.582 -0.473 C -0.843 -0.151 -0.794 0.321 -0.473 0.582 L 0.473 -0.582 Z M 3.2 2.6 L 2.727 3.182 C 3.003 3.406 3.397 3.406 3.673 3.182 L 3.2 2.6 Z M 6.873 0.582 C 7.194 0.321 7.243 -0.151 6.982 -0.473 C 6.721 -0.794 6.249 -0.843 5.927 -0.582 L 6.873 0.582 Z M -0.473 0.582 L 2.727 3.182 L 3.673 2.018 L 0.473 -0.582 L -0.473 0.582 Z M 3.673 3.182 L 6.873 0.582 L 5.927 -0.582 L 2.727 2.018 L 3.673 3.182 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 0.800 0.700)\"/>"
-  },
-  "Bookmarks24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 8.88 4.819 L 7.322 0.433 C 7.257 0.248 7.112 0.103 6.927 0.038 C 6.589 -0.082 6.217 0.094 6.097 0.433 L 4.539 4.819 L 0.65 4.819 C 0.446 4.819 0.254 4.915 0.131 5.077 C -0.085 5.364 -0.028 5.772 0.258 5.988 L 3.466 8.408 L 2.265 12.861 C 2.212 13.056 2.253 13.264 2.376 13.425 C 2.594 13.71 3.002 13.764 3.287 13.547 L 6.71 10.932 L 10.133 13.547 C 10.294 13.669 10.502 13.71 10.697 13.658 C 11.044 13.564 11.249 13.207 11.155 12.861 L 9.954 8.408 L 13.161 5.988 C 13.324 5.865 13.419 5.673 13.419 5.469 C 13.419 5.11 13.128 4.819 12.769 4.819 L 8.88 4.819 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 5 5)\"/>"
-  },
-  "Clips24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 5.197 5.294 C 5.274 5.599 5.71 5.595 5.781 5.288 L 6.761 1.039 C 6.835 0.711 7.031 0.422 7.31 0.232 C 7.589 0.042 7.929 -0.036 8.262 0.015 C 8.596 0.066 8.898 0.241 9.107 0.506 C 9.316 0.77 9.417 1.104 9.39 1.44 L 9 6.503 L 9.129 6.503 C 9.588 6.503 10.042 6.597 10.464 6.778 C 10.886 6.959 11.266 7.225 11.581 7.558 C 11.897 7.892 12.14 8.286 12.298 8.717 C 12.455 9.148 12.523 9.607 12.497 10.065 L 11.254 9.342 C 9.58 8.37 7.5 9.586 7.5 11.506 L 7.5 14.996 C 7.5 15.306 7.554 15.598 7.653 15.866 C 7.231 15.956 6.801 16 6.37 16 L 5.5 16 C 1.795 16 0 13.001 0 11.002 L 0 10.814 C 0 10.002 0.323 9.224 0.897 8.65 C 1.471 8.076 2.25 7.753 3.062 7.753 L 3.486 7.753 C 3.732 7.753 3.971 7.84 4.158 8 C 4.346 8.159 4.471 8.38 4.51 8.624 C 4.55 8.867 4.501 9.116 4.374 9.327 C 4.246 9.537 4.048 9.696 3.814 9.773 L 3.763 9.79 C 3.668 9.82 3.581 9.869 3.505 9.933 C 3.429 9.998 3.367 10.076 3.322 10.165 C 3.277 10.253 3.25 10.35 3.243 10.449 C 3.235 10.548 3.248 10.647 3.279 10.742 C 3.31 10.836 3.36 10.923 3.426 10.998 C 3.491 11.072 3.57 11.134 3.659 11.177 C 3.749 11.221 3.846 11.247 3.945 11.253 C 4.044 11.259 4.143 11.245 4.237 11.213 L 4.288 11.196 C 4.86 11.005 5.345 10.618 5.657 10.103 C 5.969 9.587 6.087 8.978 5.991 8.384 C 5.894 7.789 5.589 7.248 5.13 6.858 C 4.671 6.468 4.088 6.254 3.486 6.254 L 3.062 6.254 C 2.68 6.254 2.308 6.301 1.952 6.39 L 1.612 1.951 C 1.589 1.617 1.692 1.287 1.9 1.025 C 2.109 0.762 2.407 0.587 2.738 0.534 C 3.069 0.48 3.407 0.552 3.688 0.735 C 3.968 0.918 4.17 1.199 4.254 1.523 L 5.197 5.294 Z M 12.239 11.65 C 11.994 12.454 11.587 13.2 11.042 13.84 C 10.497 14.481 9.827 15.003 9.072 15.374 C 9.024 15.254 8.999 15.126 9 14.996 L 9 11.506 C 9 11.33 9.045 11.157 9.133 11.005 C 9.221 10.853 9.347 10.726 9.499 10.638 C 9.651 10.55 9.824 10.504 10 10.504 C 10.175 10.504 10.348 10.551 10.5 10.639 L 12.239 11.65 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 5 4)\"/><path d=\"M 13.502 12.384 C 13.653 12.473 13.779 12.599 13.866 12.751 C 13.954 12.903 14 13.076 14 13.251 C 14 13.426 13.954 13.599 13.866 13.751 C 13.779 13.903 13.653 14.029 13.502 14.118 L 10.5 15.863 C 10.348 15.951 10.175 15.998 10 15.998 C 9.824 15.998 9.651 15.952 9.499 15.864 C 9.347 15.776 9.221 15.649 9.133 15.497 C 9.045 15.345 9 15.172 9 14.996 L 9 11.506 C 9 11.33 9.045 11.157 9.133 11.005 C 9.221 10.853 9.347 10.726 9.499 10.638 C 9.651 10.55 9.824 10.504 10 10.504 C 10.175 10.504 10.348 10.551 10.5 10.639 L 13.502 12.384 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 5 4)\"/>"
-  },
-  "Documents24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 7 0 L 7 4.502 C 7 4.777 7.215 5 7.498 5 L 12 5 L 7 0 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 6 5)\"/><path d=\"M 6 0 L 1.282 0 C 0.836 0 0.675 0.046 0.512 0.134 C 0.349 0.221 0.221 0.349 0.134 0.512 C 0.046 0.675 0 0.836 0 1.282 L 0 12.718 C 0 13.164 0.046 13.325 0.134 13.488 C 0.221 13.651 0.349 13.779 0.512 13.866 C 0.675 13.954 0.836 14 1.282 14 L 10.718 14 C 11.164 14 11.325 13.954 11.488 13.866 C 11.651 13.779 11.779 13.651 11.866 13.488 C 11.954 13.325 12 13.164 12 12.718 L 12 6 L 7.282 6 C 6.836 6 6.675 5.954 6.512 5.866 C 6.349 5.779 6.221 5.651 6.134 5.488 C 6.046 5.325 6 5.164 6 4.718 L 6 0 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 6 5)\"/>"
-  },
-  "Earth24": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 0 0 L 16 0 L 16 2 L 0 2 L 0 0 Z M 0 5.8 L 16 5.8 L 16 7.8 L 0 7.8 L 0 5.8 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 4 8.200)\"/><path d=\"M 8.1 16.1 L 7.407 16.674 C 7.578 16.881 7.832 17 8.1 17 C 8.368 17 8.622 16.881 8.793 16.674 L 8.1 16.1 Z M 8.1 0.1 L 8.793 -0.474 C 8.622 -0.681 8.368 -0.8 8.1 -0.8 C 7.832 -0.8 7.578 -0.681 7.407 -0.474 L 8.1 0.1 Z M 8.1 0.9 C 12.076 0.9 15.3 4.124 15.3 8.1 L 17.1 8.1 C 17.1 3.129 13.071 -0.9 8.1 -0.9 L 8.1 0.9 Z M 15.3 8.1 C 15.3 12.076 12.076 15.3 8.1 15.3 L 8.1 17.1 C 13.071 17.1 17.1 13.071 17.1 8.1 L 15.3 8.1 Z M 8.1 15.3 C 4.124 15.3 0.9 12.076 0.9 8.1 L -0.9 8.1 C -0.9 13.071 3.129 17.1 8.1 17.1 L 8.1 15.3 Z M 0.9 8.1 C 0.9 4.124 4.124 0.9 8.1 0.9 L 8.1 -0.9 C 3.129 -0.9 -0.9 3.129 -0.9 8.1 L 0.9 8.1 Z M 8.793 15.526 C 6.992 13.352 6.1 10.888 6.1 8.1 L 4.3 8.1 C 4.3 11.312 5.342 14.182 7.407 16.674 L 8.793 15.526 Z M 6.1 8.1 C 6.1 5.312 6.992 2.848 8.793 0.674 L 7.407 -0.474 C 5.342 2.018 4.3 4.888 4.3 8.1 L 6.1 8.1 Z M 7.407 0.674 C 9.208 2.848 10.1 5.312 10.1 8.1 L 11.9 8.1 C 11.9 4.888 10.858 2.018 8.793 -0.474 L 7.407 0.674 Z M 10.1 8.1 C 10.1 10.888 9.208 13.352 7.407 15.526 L 8.793 16.674 C 10.858 14.182 11.9 11.312 11.9 8.1 L 10.1 8.1 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 3.900 3.900)\"/>"
-  },
-  "Friends24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 12 12.1 C 12 10.7 11.4 8 6 8 C 0.6 8 0 10.6 0 12.1 C 0 12.8 0.36 13 1.8 13 L 10.32 13 C 11.76 13 12 12.8 12 12.1 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 6 5)\"/><path d=\"M 3 3.5 C 3 5.833 4.343 7 6 7 C 7.657 7 9 5.833 9 3.5 C 9 1.167 7.657 0 6 0 C 4.343 0 3 1.167 3 3.5 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 6 5)\"/>"
-  },
-  "Games24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 15.77 6.254 C 15.87 6.658 16.766 10.794 14.177 10.996 C 13.319 11.075 12.399 10.039 11.611 9.15 C 11.393 8.905 11.185 8.67 10.991 8.474 C 10.194 7.465 9.298 6.961 7.904 6.961 C 6.511 6.961 5.714 7.465 4.818 8.474 C 4.614 8.68 4.394 8.929 4.165 9.188 C 3.388 10.068 2.5 11.074 1.731 10.996 C -0.758 10.895 0.138 6.658 0.238 6.254 C 0.636 4.035 2.03 0 4.818 0 C 4.818 0 5.714 0.101 6.411 0.504 C 7.606 1.009 8.203 1.009 9.497 0.504 C 10.294 0.101 11.091 0 11.091 0 C 13.978 0 15.272 3.934 15.77 6.254 Z M 5 3.5 L 5 4 L 5.5 4 C 5.776 4 6 4.224 6 4.5 C 6 4.776 5.776 5 5.5 5 L 5 5 L 5 5.5 C 5 5.776 4.776 6 4.5 6 C 4.224 6 4 5.776 4 5.5 L 4 5 L 3.5 5 C 3.224 5 3 4.776 3 4.5 C 3 4.224 3.224 4 3.5 4 L 4 4 L 4 3.5 C 4 3.224 4.224 3 4.5 3 C 4.776 3 5 3.224 5 3.5 Z M 12 4.5 C 12 4.768 12.224 5 12.5 5 C 12.768 5 13 4.776 13 4.5 C 13 4.232 12.776 4 12.5 4 C 12.232 4 12 4.224 12 4.5 Z M 10.5 5 C 10.224 5 10 4.768 10 4.5 C 10 4.224 10.232 4 10.5 4 C 10.776 4 11 4.232 11 4.5 C 11 4.776 10.768 5 10.5 5 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 4 6)\"/>"
-  },
-  "Goods24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 11.83 4.64 C 11.72 4.44 11.56 4.28 11.36 4.17 C 11.16 4.06 10.95 4 10.4 4 L 10 4 C 10 1.79 8.21 0 6 0 C 3.79 0 2 1.79 2 4 L 1.6 4 C 1.05 4 0.84 4.06 0.64 4.17 C 0.44 4.28 0.28 4.44 0.17 4.64 C 0.06 4.84 0 5.05 0 5.6 L 0 13.38 C 0 14.27 0.73 15 1.62 15 L 10.38 15 C 11.28 15 12 14.27 12 13.38 L 12 5.6 C 12 5.05 11.94 4.84 11.83 4.64 Z M 6 1.5 C 7.38 1.5 8.5 2.62 8.5 4 L 3.5 4 C 3.5 2.62 4.62 1.5 6 1.5 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 6 4)\"/>"
-  },
-  "Groups24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 5 6 C 0 6 0 8.6 0 10.1 C 0 10.8 0.3 11 1.5 11 L 8.6 11 C 9.8 11 10 10.8 10 10.1 C 10 8.7 10 6 5 6 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 4 6)\"/><path d=\"M 11.6 10.718 C 11.6 10.819 11.596 10.913 11.589 11 L 14.6 11 C 15.8 11 16 10.8 16 10.1 C 16 8.7 15.5 6 11 6 C 10.69 6 10.399 6.01 10.126 6.029 C 11.564 7.383 11.6 9.352 11.6 10.718 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 4 6)\"/><path d=\"M 3 2.5 C 3 4.167 3.895 5 5 5 C 6.105 5 7 4.167 7 2.5 C 7 0.833 6.105 0 5 0 C 3.895 0 3 0.833 3 2.5 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 4 6)\"/><path d=\"M 9 2.5 C 9 4.167 9.895 5 11 5 C 12.105 5 13 4.167 13 2.5 C 13 0.833 12.105 0 11 0 C 9.895 0 9 0.833 9 2.5 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 4 6)\"/>"
-  },
-  "HeadNotify24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 8 18 C 6.646 18 5.5 17.3 5.5 16 L 10.5 16 C 10.5 17.3 9.354 18 8 18 Z M 13.996 11 C 13.996 12.5 16 12.5 16 13.5 C 16 14 16 15 13.896 15 L 1.984 15 C 0 15 0 14 0 13.5 C 0 12.5 1.984 12.5 2 11 L 2 8 C 2 4 4.097 1.5 7 1.1 L 7 1 C 7 0.4 7.5 0 8 0 C 8.5 0 9 0.4 9 1 L 9 1.1 C 11.903 1.5 13.996 4 13.996 8 L 13.996 11 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 4 3)\"/>"
-  },
-  "Home24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 7.345 0.298 C 7.646 -0.099 8.248 -0.099 8.65 0.298 L 15.781 7.248 C 16.183 7.546 15.982 7.844 15.58 7.943 L 14 8 L 14 13 C 14 14 14 14 13 14 L 10.495 14 C 10.216 14 10 13.78 10 13.509 L 10 9.998 C 10 8.898 9.105 8 8 8 C 6.888 8 6 8.894 6 9.998 L 6 13.509 C 6 13.772 5.778 14 5.505 14 L 3 14 C 2 14 2 14 2 13 L 2 8 L 0.515 7.943 C 0.013 7.943 -0.188 7.645 0.214 7.248 L 7.345 0.298 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 4 5)\"/>"
-  },
   "HugeIconBusinessSolidBriefcase": {
     viewBox: "0 0 24 24",
     body: "<path d=\"M 3.75 1.5 C 2.507 1.5 1.5 2.507 1.5 3.75 L 1.5 4.75 C 1.5 5.164 1.164 5.5 0.75 5.5 C 0.336 5.5 0 5.164 0 4.75 L 0 3.75 C 0 1.679 1.679 0 3.75 0 L 5.75 0 C 7.821 0 9.5 1.679 9.5 3.75 L 9.5 4.75 C 9.5 5.164 9.164 5.5 8.75 5.5 C 8.336 5.5 8 5.164 8 4.75 L 8 3.75 C 8 2.507 6.993 1.5 5.75 1.5 L 3.75 1.5 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 2 1.625) matrix(1 0 0 1 5.250 0)\"/><path d=\"M 4 0 L 16 0 C 18.209 0 20 1.791 20 4 C 20 4 17.648 6.302 11.685 6.55 C 11.579 6.554 11.488 6.474 11.465 6.371 C 11.316 5.698 10.717 5.195 10 5.195 C 9.304 5.195 8.719 5.669 8.55 6.311 C 8.523 6.413 8.429 6.49 8.323 6.481 C 2.348 6.022 0 4 0 4 C 0 1.791 1.791 0 4 0 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 2 1.625) matrix(1 0 0 1 0 4.750)\"/><path d=\"M 8.5 7.883 C 8.5 7.778 8.417 7.691 8.313 7.683 C 3.623 7.327 1.001 6.094 0 5.513 L 0 12 C 0 14.209 1.791 16 4 16 L 16 16 C 18.209 16 20 14.209 20 12 L 20 5.554 C 18.997 6.212 16.369 7.586 11.694 7.789 C 11.587 7.794 11.5 7.882 11.5 7.99 L 11.5 8.095 C 11.5 8.924 10.828 9.595 10 9.595 C 9.172 9.595 8.5 8.924 8.5 8.095 L 8.5 7.883 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 2 1.625) matrix(1 0 0 1 0 4.750)\"/><path d=\"M 0 0.75 C 0 0.336 0.336 0 0.75 0 C 1.164 0 1.5 0.336 1.5 0.75 L 1.5 2.044 C 1.5 2.458 1.164 2.794 0.75 2.794 C 0.336 2.794 0 2.458 0 2.044 L 0 0.75 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 2 1.625) matrix(1 0 0 1 9.250 10.750)\"/>"
@@ -593,74 +541,6 @@ const __default = {
   "HugeIconUserSolidUser": {
     viewBox: "0 0 24 24",
     body: "<path d=\"M 20 10 C 20 13.013 18.667 15.715 16.559 17.549 C 14.803 19.076 12.509 20 10 20 C 7.491 20 5.197 19.076 3.441 17.549 C 1.333 15.715 0 13.013 0 10 C 0 4.477 4.477 0 10 0 C 15.523 0 20 4.477 20 10 Z M 13 7 C 13 5.343 11.657 4 10 4 C 8.343 4 7 5.343 7 7 C 7 8.657 8.343 10 10 10 C 11.657 10 13 8.657 13 7 Z M 10 12 C 11.713 12 12.839 12.917 13.633 13.935 C 14.226 14.696 14.022 15.811 13.162 16.247 C 12.212 16.728 11.138 17 10 17 C 8.862 17 7.788 16.728 6.838 16.247 C 5.978 15.811 5.774 14.696 6.367 13.935 C 7.161 12.917 8.287 12 10 12 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 2 2)\"/>"
-  },
-  "Likes24": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 0 0 L 24 0 L 24 24 L 0 24 L 0 0 Z\" fill=\"currentColor\" fill-rule=\"evenodd\"/><path d=\"M 16.4 0 C 18.1 0.008 19.728 0.689 20.927 1.894 C 22.127 3.099 22.8 4.73 22.8 6.43 C 22.8 10 21.37 11.79 15.35 16.43 L 12.57 18.59 C 12.237 18.849 11.827 18.989 11.405 18.989 C 10.983 18.989 10.573 18.849 10.24 18.59 L 7.45 16.47 C 1.4 11.79 0 10 0 6.43 C 0 4.73 0.673 3.099 1.873 1.894 C 3.072 0.689 4.7 0.008 6.4 0 C 7.371 0.02 8.324 0.259 9.19 0.699 C 10.056 1.139 10.811 1.768 11.4 2.54 C 11.989 1.768 12.744 1.139 13.61 0.699 C 14.476 0.259 15.429 0.02 16.4 0 L 16.4 0 Z M 6.4 1.8 C 5.177 1.808 4.007 2.299 3.145 3.167 C 2.284 4.034 1.8 5.207 1.8 6.43 C 1.8 9.25 2.95 10.69 8.56 15.06 L 11.34 17.22 C 11.357 17.233 11.378 17.24 11.4 17.24 C 11.422 17.24 11.443 17.233 11.46 17.22 L 14.24 15.1 C 19.85 10.74 21 9.3 21 6.47 C 21.005 5.861 20.89 5.257 20.662 4.693 C 20.434 4.128 20.096 3.615 19.669 3.181 C 19.241 2.747 18.733 2.402 18.172 2.165 C 17.611 1.928 17.009 1.804 16.4 1.8 C 14.84 1.8 13.4 2.68 12.17 4.53 L 11.4 5.6 L 10.66 4.53 C 9.4 2.68 7.98 1.8 6.4 1.8 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 0.600 2.900)\"/>"
-  },
-  "MessageCircle24": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 0 0 L 24 0 L 24 24 L 0 24 L 0 0 Z\" fill=\"currentColor\" fill-rule=\"nonzero\"/><path d=\"M 0 0 L 24 0 L 24 24 L 0 24 L 0 0 Z\" fill=\"currentColor\" fill-rule=\"nonzero\"/><path d=\"M 6.454 14.972 L 6.954 14.972 C 6.954 14.779 6.843 14.603 6.668 14.52 C 6.493 14.437 6.286 14.463 6.137 14.586 L 6.454 14.972 Z M 1.697 17.024 L 1.817 17.51 L 1.817 17.51 L 1.697 17.024 Z M 0.82 15.882 L 0.383 15.639 L 0.383 15.64 L 0.82 15.882 Z M 2.195 12.693 L 2.682 12.806 C 2.722 12.637 2.67 12.46 2.547 12.337 L 2.195 12.693 Z M 8.5 15.194 L 8.5 14.694 L 8.5 14.694 L 8.5 15.194 Z M 6.454 14.972 L 5.954 14.972 C 5.954 15.207 6.118 15.41 6.347 15.46 L 6.454 14.972 Z M 6.137 14.586 C 5.199 15.356 3.699 16.011 1.576 16.539 L 1.817 17.51 C 3.996 16.968 5.665 16.267 6.772 15.358 L 6.137 14.586 Z M 1.576 16.539 C 1.522 16.552 1.466 16.55 1.413 16.531 L 1.083 17.475 C 1.319 17.558 1.574 17.57 1.817 17.51 L 1.576 16.539 Z M 1.413 16.531 C 1.361 16.513 1.315 16.48 1.281 16.436 L 0.488 17.044 C 0.64 17.243 0.847 17.393 1.083 17.475 L 1.413 16.531 Z M 1.281 16.436 C 1.247 16.392 1.227 16.339 1.223 16.283 L 0.226 16.358 C 0.244 16.607 0.335 16.846 0.488 17.044 L 1.281 16.436 Z M 1.223 16.283 C 1.219 16.228 1.231 16.173 1.258 16.124 L 0.383 15.64 C 0.262 15.858 0.207 16.108 0.226 16.358 L 1.223 16.283 Z M 1.258 16.124 C 1.997 14.791 2.481 13.676 2.682 12.806 L 1.708 12.58 C 1.538 13.315 1.106 14.334 0.383 15.639 L 1.258 16.124 Z M 2.547 12.337 C 1.235 11.042 0.5 9.368 0.5 7.597 L -0.5 7.597 C -0.5 9.654 0.356 11.58 1.844 13.049 L 2.547 12.337 Z M 0.5 7.597 C 0.5 3.715 4.039 0.5 8.5 0.5 L 8.5 -0.5 C 3.597 -0.5 -0.5 3.059 -0.5 7.597 L 0.5 7.597 Z M 8.5 0.5 C 12.961 0.5 16.5 3.715 16.5 7.597 L 17.5 7.597 C 17.5 3.059 13.403 -0.5 8.5 -0.5 L 8.5 0.5 Z M 16.5 7.597 C 16.5 11.478 12.961 14.694 8.5 14.694 L 8.5 15.694 C 13.403 15.694 17.5 12.135 17.5 7.597 L 16.5 7.597 Z M 8.5 14.694 C 7.848 14.694 7.198 14.624 6.562 14.484 L 6.347 15.46 C 7.054 15.616 7.776 15.694 8.5 15.694 L 8.5 14.694 Z M 6.954 14.972 L 6.954 14.972 L 5.954 14.972 L 5.954 14.972 L 6.954 14.972 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 3.500 3.500)\"/><path d=\"M 0.713 15.409 L 1.062 15.604 L 1.083 15.567 L 1.095 15.527 L 0.713 15.409 Z M 0.708 15.418 L 0.358 15.224 L 1.057 15.613 L 0.708 15.418 Z M 0.719 15.389 L 1.108 15.483 L 0.337 15.271 L 0.719 15.389 Z M 0.835 15.186 L 0.835 15.586 L 0.886 15.586 L 0.936 15.573 L 0.835 15.186 Z M 5.151 13.231 L 5.421 13.527 L 5.421 13.527 L 5.151 13.231 Z M 5.31 13.087 L 5.407 12.699 L 5.198 12.647 L 5.04 12.791 L 5.31 13.087 Z M 5.518 13.139 L 5.421 13.527 L 5.421 13.527 L 5.518 13.139 Z M 7.6 13.394 L 7.6 12.994 L 7.6 12.994 L 7.6 13.394 Z M 2.111 11.327 L 2.382 11.033 L 2.382 11.033 L 2.111 11.327 Z M 2.271 11.475 L 2.665 11.542 L 2.701 11.327 L 2.542 11.18 L 2.271 11.475 Z M 2.234 11.689 L 1.84 11.622 L 1.84 11.622 L 2.234 11.689 Z M 0.835 15.186 L 0.483 14.995 L 0.163 15.586 L 0.835 15.586 L 0.835 15.186 Z M 0.364 15.213 C 0.362 15.217 0.36 15.22 0.359 15.223 L 1.057 15.613 C 1.059 15.61 1.06 15.607 1.062 15.604 L 0.364 15.213 Z M 1.058 15.612 C 1.08 15.572 1.097 15.528 1.108 15.483 L 0.33 15.295 C 0.336 15.27 0.346 15.246 0.358 15.224 L 1.058 15.612 Z M 0.337 15.271 L 0.331 15.29 L 1.095 15.527 L 1.101 15.507 L 0.337 15.271 Z M 0.936 15.573 C 2.987 15.04 4.503 14.363 5.421 13.527 L 4.881 12.936 C 4.11 13.64 2.746 14.276 0.734 14.799 L 0.936 15.573 Z M 5.421 13.527 L 5.579 13.382 L 5.04 12.791 L 4.881 12.936 L 5.421 13.527 Z M 5.212 13.475 L 5.421 13.527 L 5.615 12.751 L 5.407 12.699 L 5.212 13.475 Z M 5.421 13.527 C 6.134 13.705 6.866 13.794 7.6 13.794 L 7.6 12.994 C 6.93 12.994 6.264 12.913 5.615 12.751 L 5.421 13.527 Z M 7.6 13.794 C 11.98 13.794 15.6 10.65 15.6 6.697 L 14.8 6.697 C 14.8 10.118 11.635 12.994 7.6 12.994 L 7.6 13.794 Z M 15.6 6.697 C 15.6 2.743 11.98 -0.4 7.6 -0.4 L 7.6 0.4 C 11.635 0.4 14.8 3.276 14.8 6.697 L 15.6 6.697 Z M 7.6 -0.4 C 3.22 -0.4 -0.4 2.743 -0.4 6.697 L 0.4 6.697 C 0.4 3.276 3.565 0.4 7.6 0.4 L 7.6 -0.4 Z M -0.4 6.697 C -0.4 8.565 0.417 10.312 1.84 11.622 L 2.382 11.033 C 1.109 9.862 0.4 8.323 0.4 6.697 L -0.4 6.697 Z M 1.84 11.622 L 2 11.769 L 2.542 11.18 L 2.382 11.033 L 1.84 11.622 Z M 1.876 11.407 L 1.84 11.622 L 2.629 11.756 L 2.665 11.542 L 1.876 11.407 Z M 1.84 11.622 C 1.699 12.454 1.257 13.569 0.483 14.995 L 1.187 15.377 C 1.973 13.926 2.465 12.718 2.629 11.756 L 1.84 11.622 Z M 0.835 15.586 L 0.835 15.586 L 0.835 14.786 L 0.835 14.786 L 0.835 15.586 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 3.500 3.500) matrix(1 0 0 1 0.900 0.900)\"/><path d=\"M 5.821 13.927 L 6.157 14.296 C 6.261 14.202 6.321 14.068 6.321 13.927 L 5.821 13.927 Z M 1.076 16.039 L 1.197 16.524 L 1.197 16.524 L 1.076 16.039 Z M 0.758 15.624 L 1.258 15.624 C 1.258 15.396 1.104 15.197 0.883 15.14 C 0.662 15.083 0.431 15.182 0.321 15.382 L 0.758 15.624 Z M 0.758 15.624 L 0.258 15.624 C 0.258 15.852 0.412 16.051 0.633 16.108 C 0.853 16.165 1.085 16.066 1.195 15.866 L 0.758 15.624 Z M 2.24 12.022 L 2.733 12.105 C 2.761 11.938 2.703 11.768 2.578 11.654 L 2.24 12.022 Z M 8 14.194 L 8 13.694 L 7.999 13.694 L 8 14.194 Z M 5.821 13.927 L 5.942 13.442 C 5.792 13.405 5.634 13.438 5.513 13.533 C 5.391 13.628 5.321 13.773 5.321 13.927 L 5.821 13.927 Z M 5.484 13.558 C 4.639 14.328 3.156 15.007 0.956 15.554 L 1.197 16.524 C 3.447 15.965 5.127 15.236 6.157 14.296 L 5.484 13.558 Z M 0.956 15.554 C 0.996 15.544 1.039 15.546 1.078 15.559 L 0.748 16.503 C 0.892 16.554 1.048 16.561 1.197 16.524 L 0.956 15.554 Z M 1.078 15.559 C 1.118 15.573 1.152 15.598 1.178 15.632 L 0.384 16.24 C 0.477 16.361 0.604 16.453 0.748 16.503 L 1.078 15.559 Z M 1.178 15.632 C 1.203 15.665 1.218 15.705 1.222 15.746 L 0.224 15.82 C 0.236 15.973 0.291 16.119 0.384 16.24 L 1.178 15.632 Z M 1.222 15.746 C 1.225 15.788 1.216 15.83 1.195 15.866 L 0.321 15.382 C 0.246 15.515 0.213 15.668 0.224 15.82 L 1.222 15.746 Z M 0.258 15.624 L 0.258 15.624 L 1.258 15.624 L 1.258 15.624 L 0.258 15.624 Z M 1.195 15.866 C 2.039 14.343 2.567 13.083 2.733 12.105 L 1.747 11.938 C 1.61 12.744 1.15 13.885 0.321 15.382 L 1.195 15.866 Z M 2.578 11.654 C 1.283 10.462 0.5 8.855 0.5 7.097 L -0.5 7.097 C -0.5 9.164 0.423 11.029 1.901 12.39 L 2.578 11.654 Z M 0.5 7.097 C 0.5 3.508 3.8 0.5 8 0.5 L 8 -0.5 C 3.364 -0.5 -0.5 2.847 -0.5 7.097 L 0.5 7.097 Z M 8 0.5 C 12.2 0.5 15.5 3.508 15.5 7.097 L 16.5 7.097 C 16.5 2.847 12.636 -0.5 8 -0.5 L 8 0.5 Z M 15.5 7.097 C 15.5 10.685 12.2 13.694 8 13.694 L 8 14.694 C 12.636 14.694 16.5 11.347 16.5 7.097 L 15.5 7.097 Z M 7.999 13.694 C 7.306 13.694 6.615 13.61 5.942 13.442 L 5.699 14.412 C 6.452 14.6 7.225 14.694 8.001 14.694 L 7.999 13.694 Z M 5.321 13.927 L 5.321 13.927 L 6.321 13.927 L 6.321 13.927 L 5.321 13.927 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 3.500 3.500) matrix(1 0 0 1 0.500 0.500)\"/>"
-  },
-  "Messages24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 16 6 C 16 3.895 14.438 2.093 12.228 1.356 C 13.029 2.385 13.5 3.632 13.5 5 C 13.5 7.705 11.657 9.941 9.063 10.939 C 9.368 10.979 9.681 11 10 11 C 10.384 11 10.76 10.97 11.124 10.912 C 11.587 11.596 12.43 12.016 14.013 12.016 C 13.575 11.37 13.273 10.722 13.187 10.237 C 14.877 9.353 16 7.786 16 6 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 4 6)\"/><path d=\"M 1.98 11 C 3.568 11 4.413 10.586 4.876 9.912 C 5.24 9.97 5.616 10 6 10 C 9.314 10 12 7.761 12 5 C 12 2.239 9.314 0 6 0 C 2.686 0 0 2.239 0 5 C 0 6.785 1.122 8.351 2.811 9.236 C 2.732 9.712 2.426 10.357 1.98 11 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 4 6)\"/>"
-  },
-  "MessagesSquare24": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 0 0 L 24 0 L 24 24 L 0 24 L 0 0 Z\" fill=\"currentColor\" fill-rule=\"evenodd\"/><path d=\"M 5.743 19.433 C 5.515 19.248 5.33 19.015 5.203 18.751 C 5.075 18.486 5.007 18.197 5.003 17.903 L 5.003 15.803 L 3.403 15.803 C 2.951 15.823 2.5 15.749 2.079 15.585 C 1.657 15.421 1.275 15.171 0.955 14.851 C 0.635 14.532 0.385 14.149 0.221 13.727 C 0.058 13.306 -0.017 12.855 0.003 12.403 L 0.003 3.403 C -0.017 2.951 0.058 2.5 0.221 2.079 C 0.385 1.657 0.635 1.275 0.955 0.955 C 1.275 0.635 1.657 0.385 2.079 0.221 C 2.5 0.058 2.951 -0.017 3.403 0.003 L 16.403 0.003 C 16.855 -0.017 17.306 0.058 17.727 0.221 C 18.149 0.385 18.532 0.635 18.851 0.955 C 19.171 1.275 19.421 1.657 19.585 2.079 C 19.749 2.5 19.823 2.951 19.803 3.403 L 19.803 12.403 C 19.823 12.855 19.749 13.306 19.585 13.727 C 19.421 14.149 19.171 14.532 18.851 14.851 C 18.532 15.171 18.149 15.421 17.727 15.585 C 17.306 15.749 16.855 15.823 16.403 15.803 L 11.743 15.803 L 8.023 19.063 C 7.761 19.403 7.38 19.63 6.956 19.698 C 6.533 19.767 6.099 19.672 5.743 19.433 L 5.743 19.433 Z M 10.673 14.343 C 10.927 14.119 11.254 13.995 11.593 13.993 L 16.403 13.993 C 16.618 14.013 16.835 13.986 17.038 13.912 C 17.242 13.839 17.426 13.722 17.579 13.569 C 17.732 13.416 17.849 13.232 17.922 13.028 C 17.996 12.825 18.023 12.608 18.003 12.393 L 18.003 3.393 C 18.023 3.178 17.996 2.961 17.922 2.758 C 17.849 2.555 17.732 2.37 17.579 2.217 C 17.426 2.065 17.242 1.947 17.038 1.874 C 16.835 1.801 16.618 1.773 16.403 1.793 L 3.403 1.793 C 3.187 1.773 2.969 1.801 2.765 1.875 C 2.561 1.948 2.376 2.067 2.223 2.221 C 2.07 2.374 1.953 2.56 1.881 2.765 C 1.808 2.969 1.782 3.187 1.803 3.403 L 1.803 12.403 C 1.783 12.618 1.811 12.835 1.884 13.038 C 1.957 13.242 2.075 13.426 2.227 13.579 C 2.38 13.732 2.565 13.849 2.768 13.922 C 2.971 13.996 3.188 14.023 3.403 14.003 L 5.903 14.003 C 6.603 14.203 6.603 14.203 6.803 14.903 L 6.803 17.733 L 10.673 14.343 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 2.097 3.097)\"/>"
-  },
-  "More24": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 0 0 L 24 0 L 24 24 L 0 24 L 0 0 Z\" fill=\"currentColor\" fill-rule=\"nonzero\"/><path d=\"M 2 12 C 3.1 12 4 12.9 4 14 C 4 15.1 3.1 16 2 16 C 0.9 16 0 15.1 0 14 C 0 12.9 0.9 12 2 12 Z M 2 10 C 0.9 10 0 9.1 0 8 C 0 6.9 0.9 6 2 6 C 3.1 6 4 6.9 4 8 C 4 9.1 3.1 10 2 10 Z M 2 4 C 0.9 4 0 3.1 0 2 C 0 0.9 0.9 0 2 0 C 3.1 0 4 0.9 4 2 C 4 3.1 3.1 4 2 4 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(0 1 -1 0 20 10)\"/>"
-  },
-  "Music24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 10.938 4 L 10.938 9.822 C 10.539 9.818 10.112 9.9 9.696 10.077 C 8.425 10.616 7.727 11.837 8.137 12.803 C 8.547 13.769 9.91 14.114 11.18 13.575 C 12.181 13.15 12.827 12.303 12.856 11.49 C 12.908 11.507 12.938 11.512 12.938 11.5 L 12.938 0 L 2.944 2.956 L 2.944 12 C 2.944 12.021 2.945 12.041 2.946 12.062 C 2.575 12.051 2.18 12.113 1.788 12.255 C 0.491 12.727 -0.27 13.909 0.089 14.896 C 0.448 15.882 1.79 16.298 3.088 15.826 C 4.259 15.4 4.993 14.396 4.861 13.479 C 4.91 13.493 4.938 13.5 4.938 13.5 L 4.938 6 L 10.938 4 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 6 4)\"/>"
-  },
-  "News24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 4.002 14 L 0.991 14 C 0.45 14 0 13.554 0 13.005 L 0 4 L 2 4 L 2 10.497 C 2 10.767 2.223 11 2.499 11 L 3 11 L 3 1.007 C 3 0.451 3.456 0 4.002 0 L 13.998 0 C 14.551 0 15 0.45 15 1.007 L 15 12.502 C 15 13.329 14.32 14 13.504 14 L 4.002 14 Z M 6 6.51 L 6 3.49 C 6 3.22 6.228 3 6.491 3 L 11.509 3 C 11.78 3 12 3.215 12 3.49 L 12 6.51 C 12 6.78 11.772 7 11.509 7 L 6.491 7 C 6.22 7 6 6.785 6 6.51 Z M 6 8.5 C 6 8.768 6.22 9 6.491 9 L 11.509 9 C 11.772 9 12 8.776 12 8.5 C 12 8.232 11.78 8 11.509 8 L 6.491 8 C 6.228 8 6 8.224 6 8.5 Z M 6.49 11 C 6.22 11 6 10.768 6 10.5 C 6 10.224 6.215 10 6.49 10 L 9.51 10 C 9.78 10 10 10.232 10 10.5 C 10 10.776 9.785 11 9.51 11 L 6.49 11 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 4 5)\"/>"
-  },
-  "Notification24": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 0 0 L 24 0 L 24 24 L 0 24 L 0 0 Z\" fill=\"currentColor\" fill-rule=\"nonzero\"/><path d=\"M 13.592 9.498 L 13.592 7.272 C 13.592 3.799 11.905 1.8 9 1.8 C 6.094 1.8 4.408 3.799 4.408 7.272 L 4.408 9.498 C 4.408 10.333 4.003 10.931 3.138 11.782 C 3.058 11.861 2.985 11.93 2.836 12.074 C 1.977 12.902 1.751 13.253 1.832 13.559 C 1.931 13.931 2.11 14.007 2.904 13.998 C 2.969 13.998 3.019 13.997 3.14 13.994 C 3.326 13.99 3.406 13.989 3.51 13.989 L 14.49 13.989 C 14.597 13.989 14.678 13.99 14.869 13.995 C 14.983 13.997 15.031 13.998 15.092 13.999 C 15.891 14.01 16.067 13.936 16.167 13.558 C 16.248 13.253 16.023 12.903 15.163 12.074 C 15.015 11.932 14.944 11.863 14.864 11.784 C 13.996 10.931 13.592 10.333 13.592 9.498 L 13.592 9.498 Z M 12.807 15.789 C 12.452 17.678 10.962 18.9 8.996 18.9 C 7.026 18.9 5.537 17.683 5.185 15.789 L 3.51 15.789 C 3.423 15.789 3.351 15.79 3.178 15.794 C 3.055 15.796 2.997 15.798 2.925 15.798 C 1.404 15.816 0.466 15.417 0.096 14.02 C -0.224 12.808 0.25 12.069 1.592 10.776 C 1.74 10.634 1.806 10.569 1.88 10.497 C 2.41 9.976 2.612 9.678 2.612 9.498 L 2.612 7.272 C 2.612 2.865 5.03 0 9 0 C 12.97 0 15.388 2.865 15.388 7.272 L 15.388 9.498 C 15.388 9.678 15.59 9.976 16.121 10.499 C 16.195 10.571 16.261 10.635 16.408 10.777 C 17.751 12.071 18.225 12.809 17.903 14.022 C 17.529 15.424 16.594 15.82 15.067 15.799 C 14.999 15.798 14.945 15.797 14.828 15.794 C 14.651 15.79 14.578 15.789 14.49 15.789 L 12.807 15.789 Z M 8.996 17.1 C 9.962 17.1 10.668 16.632 10.953 15.8 L 7.038 15.8 C 7.321 16.634 8.026 17.1 8.996 17.1 L 8.996 17.1 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 3 3.100)\"/>"
-  },
-  "Pay24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 8 16 C 3.582 16 0 12.418 0 8 C 0 3.582 3.582 0 8 0 C 12.418 0 16 3.582 16 8 C 16 12.418 12.418 16 8 16 Z M 9 10.5 C 9 10.776 8.776 11 8.5 11 L 7 11 L 7 11.487 C 7 11.765 6.777 11.99 6.5 11.994 C 6.227 11.997 6.003 11.779 6 11.506 L 6 11.5 L 6 11.012 L 5.5 11.006 C 5.223 11.003 5 10.777 5 10.5 C 5 10.227 5.221 10.006 5.494 10.006 L 5.5 10.006 L 6 10.012 L 6 9 L 5.5 8.994 C 5.223 8.99 5 8.765 5 8.488 C 5 8.215 5.221 7.994 5.494 7.994 L 5.5 7.994 L 6 8 L 6 4.512 C 6 4.236 6.224 4.012 6.5 4.012 L 8.5 4.012 C 10.231 4.012 11.5 5 11.5 6.5 C 11.5 8 10.25 9 8.5 9 L 7 9 L 7 10 L 8.5 10 C 8.776 10 9 10.224 9 10.5 Z M 7 5 L 8.5 5 C 10 5 10.5 5.75 10.5 6.499 C 10.5 7.248 10 7.998 8.5 7.998 L 7 7.998 L 7 5 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 4 4)\"/>"
-  },
-  "Phone24": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 4.707 6.495 L 4.071 5.858 L 3.645 6.283 L 3.875 6.838 L 4.707 6.495 Z M 6.017 8.189 L 6.653 7.553 L 6.653 7.552 L 6.017 8.189 Z M 7.709 9.499 L 7.362 10.33 L 7.919 10.562 L 8.346 10.135 L 7.709 9.499 Z M 8.192 9.015 L 7.555 8.379 L 7.555 8.379 L 8.192 9.015 Z M 12.555 8.773 L 13.135 8.085 L 13.134 8.084 L 12.555 8.773 Z M 13.293 9.395 L 12.713 10.083 L 12.713 10.084 L 13.293 9.395 Z M 13.551 13.121 L 14.233 13.708 L 14.236 13.705 L 13.551 13.121 Z M 11.599 14.142 L 11.506 13.247 L 11.492 13.248 L 11.478 13.25 L 11.599 14.142 Z M 3.647 10.558 L 4.283 9.922 L 4.283 9.922 L 3.647 10.558 Z M 0.057 2.655 L 0.949 2.776 L 0.951 2.756 L 0.953 2.736 L 0.057 2.655 Z M 0.203 1.958 L -0.649 1.667 L -0.65 1.67 L 0.203 1.958 Z M 1.09 0.648 L 0.506 -0.037 L 0.503 -0.035 L 1.09 0.648 Z M 4.81 0.911 L 5.499 0.332 L 5.498 0.332 L 4.81 0.911 Z M 5.43 1.649 L 4.741 2.228 L 4.742 2.229 L 5.43 1.649 Z M 5.19 6.013 L 5.825 6.65 L 5.826 6.649 L 5.19 6.013 Z M 3.875 6.838 C 4.118 7.428 4.658 8.104 5.381 8.826 L 6.653 7.552 C 5.963 6.864 5.639 6.396 5.539 6.152 L 3.875 6.838 Z M 5.38 8.825 C 6.1 9.545 6.775 10.085 7.362 10.33 L 8.055 8.668 C 7.808 8.565 7.339 8.239 6.653 7.553 L 5.38 8.825 Z M 8.346 10.135 L 8.829 9.651 L 7.555 8.379 L 7.072 8.863 L 8.346 10.135 Z M 8.828 9.651 C 9.711 8.769 11.08 8.709 11.975 9.462 L 13.134 8.084 C 11.49 6.702 9.067 6.867 7.555 8.379 L 8.828 9.651 Z M 11.975 9.461 L 12.713 10.083 L 13.873 8.707 L 13.135 8.085 L 11.975 9.461 Z M 12.713 10.084 C 13.421 10.679 13.518 11.772 12.865 12.537 L 14.236 13.705 C 15.502 12.218 15.383 9.977 13.872 8.706 L 12.713 10.084 Z M 12.868 12.534 C 12.522 12.937 12.034 13.192 11.506 13.247 L 11.691 15.037 C 12.677 14.935 13.587 14.459 14.233 13.708 L 12.868 12.534 Z M 11.478 13.25 C 9.283 13.546 6.898 12.537 4.283 9.922 L 3.01 11.194 C 5.814 13.999 8.729 15.438 11.719 15.034 L 11.478 13.25 Z M 4.283 9.922 C 1.667 7.305 0.659 4.92 0.949 2.776 L -0.835 2.534 C -1.233 5.48 0.211 8.395 3.01 11.194 L 4.283 9.922 Z M 0.953 2.736 C 0.969 2.562 1.003 2.402 1.055 2.246 L -0.65 1.67 C -0.749 1.964 -0.811 2.262 -0.84 2.574 L 0.953 2.736 Z M 1.054 2.249 C 1.176 1.893 1.391 1.576 1.676 1.331 L 0.503 -0.035 C -0.026 0.42 -0.424 1.007 -0.649 1.667 L 1.054 2.249 Z M 1.673 1.333 C 2.431 0.687 3.526 0.783 4.121 1.49 L 5.498 0.332 C 4.23 -1.177 1.988 -1.299 0.506 -0.037 L 1.673 1.333 Z M 4.121 1.49 L 4.741 2.228 L 6.119 1.07 L 5.499 0.332 L 4.121 1.49 Z M 4.742 2.229 C 5.496 3.124 5.437 4.493 4.553 5.377 L 5.826 6.649 C 7.339 5.137 7.503 2.712 6.118 1.069 L 4.742 2.229 Z M 4.554 5.376 L 4.071 5.858 L 5.342 7.132 L 5.825 6.65 L 4.554 5.376 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 4.896 4.900)\"/>"
-  },
-  "Photos24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 14.497 2.076 C 15.35 2.076 16.096 2.84 15.99 3.714 L 15.99 11.361 C 15.99 12.235 15.244 13 14.391 13 L 1.599 13 C 0.746 13 0 12.235 0 11.361 L 0 3.933 C 0 3.059 0.746 2.076 1.599 2.076 L 2.985 2.076 C 3.305 2.076 3.518 1.857 3.624 1.639 L 4.157 0.437 C 4.264 0.218 4.584 0 4.797 0 L 11.299 0 C 11.619 0 11.832 0.218 11.939 0.437 L 12.472 1.639 C 12.579 1.857 12.898 2.076 13.112 2.076 L 14.497 2.076 Z M 12 7 C 12 9.171 10.171 11 8 11 C 5.829 11 4 9.171 4 7 C 4 4.829 5.829 3 8 3 C 10.171 3 12 4.829 12 7 Z M 8 4.5 C 9.413 4.5 10.5 5.587 10.5 7 C 10.5 8.413 9.413 9.5 8 9.5 C 6.587 9.5 5.5 8.413 5.5 7 C 5.5 5.587 6.587 4.5 8 4.5 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 4 5)\"/>"
-  },
-  "PlayerBack24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 2 5.625 L 2 9.49 C 2 9.772 1.774 10 1.495 10 L 0.505 10 C 0.214 10 0 9.772 0 9.49 L 0 0.51 C 0 0.228 0.226 0 0.505 0 L 1.495 0 C 1.786 0 2 0.228 2 0.51 L 2 4.375 L 8.57 0.269 C 8.807 0.12 9 0.228 9 0.51 L 9 9.49 C 9 9.772 8.802 9.876 8.57 9.731 L 2 5.625 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 9 7)\"/>"
-  },
-  "PlayerNext24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 0 0 L 24 0 L 24 24 L 0 24 L 0 0 Z\" fill=\"currentColor\" fill-rule=\"nonzero\"/><path d=\"M 7 5.625 L 7 9.49 C 7 9.772 7.226 10 7.505 10 L 8.495 10 C 8.786 10 9 9.772 9 9.49 L 9 0.51 C 9 0.228 8.774 0 8.495 0 L 7.505 0 C 7.214 0 7 0.228 7 0.51 L 7 4.375 L 0.43 0.269 C 0.193 0.12 0 0.228 0 0.51 L 0 9.49 C 0 9.772 0.198 9.876 0.43 9.731 L 7 5.625 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 6 7)\"/>"
-  },
-  "PlayerPlay24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 0 14.591 C 0 15.144 0.372 15.344 0.825 15.042 L 11.175 8.142 C 11.631 7.838 11.628 7.344 11.175 7.042 L 0.825 0.142 C 0.369 -0.162 0 0.037 0 0.593 L 0 14.591 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 7 4.408)\"/>"
-  },
-  "Point24": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 8.545 17.006 L 9.25 17.565 L 9.25 17.565 L 8.545 17.006 Z M 5.255 17.006 L 4.55 17.565 L 4.55 17.565 L 5.255 17.006 Z M 4.85 4.849 L 5.486 5.486 L 5.486 5.486 L 4.85 4.849 Z M 9.801 6.901 L 10.701 6.901 L 9.801 6.901 Z M 0.9 6.634 C 0.9 3.381 3.412 0.9 6.9 0.9 L 6.9 -0.9 C 2.482 -0.9 -0.9 2.325 -0.9 6.634 L 0.9 6.634 Z M 6.9 0.9 C 10.388 0.9 12.9 3.381 12.9 6.634 L 14.7 6.634 C 14.7 2.325 11.318 -0.9 6.9 -0.9 L 6.9 0.9 Z M 12.9 6.634 C 12.9 7.712 12.524 9.059 11.68 10.718 C 10.839 12.37 9.564 14.273 7.84 16.447 L 9.25 17.565 C 11.017 15.339 12.369 13.332 13.284 11.535 C 14.194 9.746 14.7 8.107 14.7 6.634 L 12.9 6.634 Z M 7.84 16.447 C 7.728 16.588 7.585 16.703 7.422 16.781 L 8.205 18.402 C 8.612 18.205 8.969 17.919 9.25 17.565 L 7.84 16.447 Z M 7.422 16.781 C 7.259 16.86 7.081 16.901 6.9 16.901 L 6.9 18.701 C 7.352 18.701 7.798 18.599 8.205 18.402 L 7.422 16.781 Z M 6.9 16.901 C 6.719 16.901 6.541 16.86 6.378 16.781 L 5.595 18.402 C 6.002 18.599 6.448 18.701 6.9 18.701 L 6.9 16.901 Z M 6.378 16.781 C 6.215 16.703 6.072 16.588 5.96 16.447 L 4.55 17.565 C 4.831 17.919 5.188 18.205 5.595 18.402 L 6.378 16.781 Z M 5.96 16.447 C 4.236 14.273 2.961 12.37 2.121 10.719 C 1.276 9.06 0.9 7.712 0.9 6.634 L -0.9 6.634 C -0.9 8.108 -0.394 9.746 0.517 11.535 C 1.431 13.332 2.784 15.339 4.55 17.565 L 5.96 16.447 Z M 4.9 6.9 C 4.9 6.37 5.111 5.861 5.486 5.486 L 4.214 4.213 C 3.501 4.925 3.1 5.892 3.1 6.9 L 4.9 6.9 Z M 5.486 5.486 C 5.672 5.3 5.893 5.153 6.135 5.052 L 5.447 3.389 C 4.986 3.58 4.567 3.86 4.214 4.213 L 5.486 5.486 Z M 6.135 5.052 C 6.378 4.952 6.638 4.9 6.901 4.9 L 6.901 3.1 C 6.402 3.1 5.908 3.198 5.447 3.389 L 6.135 5.052 Z M 6.901 4.9 C 7.164 4.9 7.424 4.952 7.666 5.052 L 8.355 3.39 C 7.894 3.198 7.4 3.1 6.901 3.1 L 6.901 4.9 Z M 7.666 5.052 C 7.909 5.153 8.13 5.3 8.315 5.486 L 9.588 4.214 C 9.235 3.861 8.817 3.581 8.355 3.39 L 7.666 5.052 Z M 8.315 5.486 C 8.501 5.672 8.648 5.893 8.749 6.135 L 10.412 5.447 C 10.221 4.986 9.941 4.567 9.588 4.214 L 8.315 5.486 Z M 8.749 6.135 C 8.849 6.378 8.901 6.638 8.901 6.901 L 10.701 6.901 C 10.701 6.402 10.603 5.908 10.412 5.447 L 8.749 6.135 Z M 8.901 6.901 C 8.901 7.431 8.69 7.94 8.315 8.315 L 9.587 9.588 C 10.3 8.876 10.701 7.909 10.701 6.901 L 8.901 6.901 Z M 8.315 8.315 C 7.94 8.69 7.431 8.901 6.9 8.901 L 6.9 10.701 C 7.908 10.701 8.875 10.301 9.587 9.588 L 8.315 8.315 Z M 6.9 8.901 C 6.37 8.901 5.861 8.69 5.486 8.315 L 4.213 9.587 C 4.925 10.3 5.892 10.701 6.9 10.701 L 6.9 8.901 Z M 5.486 8.315 C 5.111 7.94 4.9 7.431 4.9 6.9 L 3.1 6.9 C 3.1 7.908 3.5 8.875 4.213 9.587 L 5.486 8.315 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 5.100 2.900)\"/>"
-  },
-  "Search16": {
-    viewBox: "0 0 16 16",
-    body: "<path d=\"M 9.959 8.721 L 13.619 12.381 C 13.96 12.723 13.96 13.277 13.619 13.619 C 13.277 13.96 12.723 13.96 12.381 13.619 L 8.721 9.959 C 7.816 10.614 6.703 11 5.5 11 C 2.462 11 0 8.538 0 5.5 C 0 2.462 2.462 0 5.5 0 C 8.538 0 11 2.462 11 5.5 C 11 6.703 10.614 7.816 9.959 8.721 Z M 5.5 9.25 C 7.571 9.25 9.25 7.571 9.25 5.5 C 9.25 3.429 7.571 1.75 5.5 1.75 C 3.429 1.75 1.75 3.429 1.75 5.5 C 1.75 7.571 3.429 9.25 5.5 9.25 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 1 1)\"/>"
-  },
-  "Share24": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 0 0 L 24 0 L 24 24 L 0 24 L 0 0 Z\" fill=\"currentColor\" fill-rule=\"nonzero\"/><path d=\"M 9.869 4.008 C 15.141 4.305 18.512 7.266 19.811 12.737 C 19.905 13.131 19.776 13.544 19.476 13.815 C 19.022 14.226 18.321 14.19 17.91 13.736 C 16.553 12.234 13.879 11.39 9.869 11.282 L 9.869 14.118 C 9.869 14.42 9.76 14.711 9.561 14.938 C 9.108 15.458 8.32 15.511 7.801 15.058 L 0.427 8.623 C 0.365 8.566 0.365 8.566 0.308 8.503 C -0.145 7.984 -0.092 7.196 0.427 6.743 L 7.801 0.308 C 8.028 0.109 8.32 0 8.621 0 C 9.31 0 9.869 0.559 9.869 1.248 L 9.869 4.008 Z M 19.246 12.529 L 19.849 13.197 L 19.181 13.8 L 18.578 13.133 L 19.246 12.529 C 18.99 12.246 18.552 12.224 18.269 12.48 C 18.082 12.649 18.001 12.907 18.06 13.153 C 17.884 12.411 17.668 11.727 17.412 11.099 C 18.134 11.5 18.746 11.976 19.246 12.529 L 19.246 12.529 Z M 8.969 5.783 L 8.069 5.783 L 8.069 2.463 L 2.088 7.683 L 8.069 12.903 L 8.069 9.47 L 8.969 9.47 C 12.613 9.47 15.43 10 17.412 11.099 C 15.952 7.518 13.179 5.783 8.969 5.783 L 8.969 5.783 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(-1 0 0 1 21.977 4.617)\"/>"
   },
   "TablerIconAddressBook": {
     viewBox: "0 0 24 24",
@@ -781,18 +661,6 @@ const __default = {
   "TablerIconWaveSawTool": {
     viewBox: "0 0 24 24",
     body: "<g fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 12h5l4 8v-16l4 8h5\" /></g>"
-  },
-  "Text24": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 14.003 0.9 C 14.003 0.662 13.909 0.433 13.74 0.265 C 13.572 0.096 13.344 0.001 13.106 0 L 0.9 0 C 0.661 0 0.432 0.095 0.264 0.264 C 0.095 0.432 0 0.661 0 0.9 C 0 1.139 0.095 1.368 0.264 1.536 C 0.432 1.705 0.661 1.8 0.9 1.8 L 13.106 1.8 C 13.601 1.8 14.003 1.4 14.003 0.9 L 14.003 0.9 Z M 14.003 6 C 14.003 5.762 13.909 5.533 13.74 5.365 C 13.572 5.196 13.344 5.101 13.106 5.1 L 0.9 5.1 C 0.661 5.1 0.432 5.195 0.264 5.364 C 0.095 5.532 0 5.761 0 6 C 0 6.239 0.095 6.468 0.264 6.636 C 0.432 6.805 0.661 6.9 0.9 6.9 L 13.106 6.9 C 13.601 6.9 14.003 6.5 14.003 6 Z M 0.003 11.1 C 0.003 11.597 0.413 12 0.899 12 L 8.107 12 C 8.602 12 9.003 11.6 9.003 11.1 C 9.003 10.603 8.593 10.2 8.107 10.2 L 0.899 10.2 C 0.404 10.2 0.003 10.6 0.003 11.1 L 0.003 11.1 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 4.997 6)\"/>"
-  },
-  "Video24Solid": {
-    viewBox: "0 0 24 24",
-    body: "<path d=\"M 4 14 L 10 14 L 10 12 L 12 12 L 12 14 L 12.993 14 C 13.55 14 14 13.549 14 12.993 L 14 1.007 C 14 0.45 13.549 0 12.993 0 L 12 0 L 12 2 L 10 2 L 10 0 L 4 0 L 4 2 L 2 2 L 2 0 L 1.007 0 C 0.45 0 0 0.451 0 1.007 L 0 12.993 C 0 13.55 0.451 14 1.007 14 L 2 14 L 2 12 L 4 12 L 4 14 Z M 4 10 L 4 8 L 2 8 L 2 10 L 4 10 Z M 4 4 L 4 6 L 2 6 L 2 4 L 4 4 Z M 12 6 L 12 4 L 10 4 L 10 6 L 12 6 Z M 12 8 L 12 10 L 10 10 L 10 8 L 12 8 Z\" fill=\"currentColor\" fill-rule=\"evenodd\" transform=\"matrix(1 0 0 1 5 5)\"/>"
-  },
-  "Views16": {
-    viewBox: "0 0 14 10",
-    body: "<path d=\"M 7 10 C 2.8 10 0 6 0 5 C 0 4 2.8 0 7 0 C 11.2 0 14 4 14 5 C 14 6 11.2 10 7 10 Z M 7 8.5 C 8.9 8.5 10.5 6.9 10.5 5 C 10.5 3.1 8.9 1.5 7 1.5 C 5.1 1.5 3.5 3.1 3.5 5 C 3.5 6.9 5.1 8.5 7 8.5 Z M 7 6.6 C 6.1 6.6 5.4 5.9 5.4 5 C 5.4 4.1 6.1 3.4 7 3.4 C 7.9 3.4 8.6 4.1 8.6 5 C 8.6 5.9 7.9 6.6 7 6.6 Z\" fill=\"currentColor\" fill-rule=\"nonzero\"/>"
   }
 };
 Object.assign(__ds_scope, { __ds_default_components_icons_icon_data: __default });
@@ -907,7 +775,11 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 const {
   Logo
 } = __ds_scope;
-/* Channel-art canvas with the platform's published safe areas overlaid.
+const {
+  TaglineLockup
+} = __ds_scope;
+/* Channel art: oxford blue + Pattern 2, lime mark + the Kazakh tagline,
+   centred in the mobile safe area; the platform's safe areas overlaid.
    Safe areas:
    2560×1440 canvas · 1546×423 mobile safe · 1855×423 tablet safe ·
    2560×423 desktop safe · 2560×1440 TV-only bleed. */
@@ -928,12 +800,11 @@ const AREAS = [{
   h: 423,
   label: 'Mobile Safe Area  1546 × 423'
 }];
+const PATTERN = new URL('assets/patterns/pattern-2-navy.svg', document.currentScript ? document.currentScript.src.replace(/_ds_bundle\.js.*$/, '') : location.href).href;
 function BannerImage({
-  image,
-  headline = 'your partner in the world of music',
   guides = true,
   scale = 1,
-  background = 'var(--surface-deck)',
+  style,
   ...rest
 }) {
   return /*#__PURE__*/React.createElement("div", _extends({
@@ -942,7 +813,7 @@ function BannerImage({
       height: 1440 * scale,
       overflow: 'hidden',
       flexShrink: 0,
-      ...rest.style
+      ...style
     }
   }, rest), /*#__PURE__*/React.createElement("div", {
     style: {
@@ -950,52 +821,37 @@ function BannerImage({
       width: 2560,
       height: 1440,
       overflow: 'hidden',
-      background,
+      background: 'var(--ke-oxford-blue)',
       transform: `scale(${scale})`,
       transformOrigin: 'top left'
     }
-  }, image ? /*#__PURE__*/React.createElement("div", {
+  }, /*#__PURE__*/React.createElement("div", {
     "aria-hidden": "true",
     style: {
       position: 'absolute',
       inset: 0,
-      background: `var(--photo-scrim), url(${image}) center / cover no-repeat`
-    }
-  }) : null, /*#__PURE__*/React.createElement("img", {
-    "aria-hidden": "true",
-    src: "../../assets/patterns/pattern-deck-tile-lime.svg",
-    alt: "",
-    style: {
-      position: 'absolute',
-      left: 0,
-      top: 0,
-      width: 2808,
-      opacity: 0.18
+      background: `url(${PATTERN}) 0 0 / 115.056px 57.528px repeat`
     }
   }), /*#__PURE__*/React.createElement("div", {
     style: {
       position: 'absolute',
       left: 0,
       right: 0,
-      top: 508,
+      top: 508.5,
+      height: 423,
       display: 'flex',
-      flexDirection: 'column',
       alignItems: 'center',
-      gap: 60
+      justifyContent: 'center',
+      gap: 80
     }
   }, /*#__PURE__*/React.createElement(Logo, {
-    height: 230,
-    color: "var(--ke-white)"
-  }), /*#__PURE__*/React.createElement("span", {
-    style: {
-      textBox: 'trim-both cap alphabetic',
-      fontFamily: 'var(--font-deck)',
-      fontWeight: 300,
-      fontSize: 96,
-      letterSpacing: '-0.05em',
-      color: 'var(--ke-lime)'
-    }
-  }, headline)), guides ? AREAS.map((a, i) => /*#__PURE__*/React.createElement("div", {
+    variant: "mark",
+    height: 220,
+    color: "var(--ke-lime)"
+  }), /*#__PURE__*/React.createElement(TaglineLockup, {
+    layout: "wide",
+    size: 84
+  })), guides ? AREAS.map((a, i) => /*#__PURE__*/React.createElement("div", {
     key: i,
     "aria-hidden": "true",
     style: {
@@ -1741,6 +1597,129 @@ function IconBadgePost({
 Object.assign(__ds_scope, { IconBadgePost, __ds_default_components_social_IconBadgePost: IconBadgePost });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/IconBadgePost.jsx", error: String((e && e.message) || e) }); }
 
+// components/social/MediaFrame.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+const {
+  Logo
+} = __ds_scope;
+const {
+  Photo
+} = __ds_scope;
+const {
+  HighlightTitle
+} = __ds_scope;
+/* YouTube thumbnail (1280×720): B&W photo with a 35% darken, lime/white logo
+   top-left at the 72px margin, optional heavy-stroked content label top-right,
+   and the title on a full-bleed lime bar (Light kicker + Bold line). */
+function MediaFrame({
+  image,
+  title,
+  kicker,
+  tag,
+  width = 1280,
+  height = 720,
+  bar = 'var(--ke-lime)',
+  style,
+  children,
+  ...rest
+}) {
+  return /*#__PURE__*/React.createElement("div", _extends({
+    style: {
+      position: 'relative',
+      width,
+      height,
+      overflow: 'hidden',
+      background: 'var(--ke-near-black)',
+      ...style
+    }
+  }, rest), image ? /*#__PURE__*/React.createElement(Photo, {
+    src: image,
+    treatment: "bw",
+    style: {
+      position: 'absolute',
+      inset: 0
+    }
+  }) : null, /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      inset: 0,
+      background: 'rgba(13,13,13,.35)'
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 72,
+      top: 72
+    }
+  }, /*#__PURE__*/React.createElement(Logo, {
+    height: 72,
+    color: "var(--ke-white)",
+    markColor: "var(--ke-lime)"
+  })), tag ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      position: 'absolute',
+      right: 72,
+      top: 92,
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 900,
+      fontSize: 44,
+      color: 'var(--ke-white)',
+      WebkitTextStroke: '6px var(--ke-near-black)',
+      paintOrder: 'stroke fill'
+    }
+  }, tag) : null, title ? /*#__PURE__*/React.createElement(HighlightTitle, {
+    light: kicker,
+    bold: title,
+    bar: bar,
+    width: Math.round(width * 0.78),
+    size: 76,
+    style: {
+      position: 'absolute',
+      left: 0,
+      bottom: 64
+    }
+  }) : null, children);
+}
+Object.assign(__ds_scope, { MediaFrame, __ds_default_components_social_MediaFrame: MediaFrame });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/MediaFrame.jsx", error: String((e && e.message) || e) }); }
+
+// components/social/OutlineText.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/* Outlined display type from the social posts: transparent fill, a stroke in
+   white or lime ("2023" next to a solid "TOUR"; the KEY / КОНКУРС word walls).
+   Nunito Sans; `stroke` is in px at the rendered size. */
+function OutlineText({
+  children,
+  color = 'var(--ke-white)',
+  stroke = 3,
+  size = 120,
+  weight = 600,
+  fill = 'transparent',
+  style,
+  ...rest
+}) {
+  return /*#__PURE__*/React.createElement("span", _extends({
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: weight,
+      fontSize: size,
+      lineHeight: 1,
+      color: fill,
+      WebkitTextStroke: `${stroke}px ${color}`,
+      paintOrder: 'stroke fill',
+      whiteSpace: 'nowrap',
+      ...style
+    }
+  }, rest), children);
+}
+Object.assign(__ds_scope, { OutlineText, __ds_default_components_social_OutlineText: OutlineText });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/OutlineText.jsx", error: String((e && e.message) || e) }); }
+
 // components/social/Tag.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
@@ -1779,123 +1758,6 @@ function Tag({
 }
 Object.assign(__ds_scope, { Tag, __ds_default_components_social_Tag: Tag });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/Tag.jsx", error: String((e && e.message) || e) }); }
-
-// components/social/MediaFrame.jsx
-try { (() => {
-function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-const {
-  Logo
-} = __ds_scope;
-const {
-  Tag
-} = __ds_scope;
-/* YouTube thumbnail (1280×720) and cover-art frame: photo darkened 37%,
-   logo top-left at the 72px margin, optional lime tag top-right,
-   Manrope Bold title bar across the lower third. */
-function MediaFrame({
-  image,
-  title,
-  tag,
-  width = 1280,
-  height = 720,
-  background = 'var(--ke-thumb-yellow)',
-  titleSize = 96,
-  style,
-  children,
-  ...rest
-}) {
-  return /*#__PURE__*/React.createElement("div", _extends({
-    style: {
-      position: 'relative',
-      width,
-      height,
-      overflow: 'hidden',
-      background,
-      ...style
-    }
-  }, rest), image ? /*#__PURE__*/React.createElement("div", {
-    "aria-hidden": "true",
-    style: {
-      position: 'absolute',
-      inset: 0,
-      background: `var(--photo-scrim-soft), url(${image}) center / cover no-repeat`
-    }
-  }) : null, /*#__PURE__*/React.createElement("div", {
-    style: {
-      position: 'absolute',
-      left: 72,
-      top: 72
-    }
-  }, /*#__PURE__*/React.createElement(Logo, {
-    height: 72,
-    color: "var(--ke-white)"
-  })), tag ? /*#__PURE__*/React.createElement("div", {
-    style: {
-      position: 'absolute',
-      right: 72,
-      top: 84
-    }
-  }, /*#__PURE__*/React.createElement(Tag, {
-    size: 41.46931076049805
-  }, tag)) : null, title ? /*#__PURE__*/React.createElement("div", {
-    style: {
-      position: 'absolute',
-      left: 72,
-      right: 0,
-      bottom: 73,
-      display: 'flex',
-      alignItems: 'center',
-      padding: 24,
-      boxSizing: 'border-box'
-    }
-  }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      textBox: 'trim-both cap alphabetic',
-      fontFamily: 'var(--font-body)',
-      fontWeight: 700,
-      fontSize: titleSize,
-      lineHeight: 1.0402272939682007,
-      color: 'var(--ke-white)',
-      textWrap: 'balance'
-    }
-  }, title)) : null, children);
-}
-Object.assign(__ds_scope, { MediaFrame, __ds_default_components_social_MediaFrame: MediaFrame });
-})(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/MediaFrame.jsx", error: String((e && e.message) || e) }); }
-
-// components/social/OutlineText.jsx
-try { (() => {
-function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-/* Outlined display type from the social posts: transparent fill, a stroke in
-   white or lime ("2023" next to a solid "TOUR"; the KEY / КОНКУРС word walls).
-   Nunito Sans; `stroke` is in px at the rendered size. */
-function OutlineText({
-  children,
-  color = 'var(--ke-white)',
-  stroke = 3,
-  size = 120,
-  weight = 600,
-  fill = 'transparent',
-  style,
-  ...rest
-}) {
-  return /*#__PURE__*/React.createElement("span", _extends({
-    style: {
-      textBox: 'trim-both cap alphabetic',
-      fontFamily: 'var(--font-display)',
-      fontWeight: weight,
-      fontSize: size,
-      lineHeight: 1,
-      color: fill,
-      WebkitTextStroke: `${stroke}px ${color}`,
-      paintOrder: 'stroke fill',
-      whiteSpace: 'nowrap',
-      ...style
-    }
-  }, rest), children);
-}
-Object.assign(__ds_scope, { OutlineText, __ds_default_components_social_OutlineText: OutlineText });
-})(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/OutlineText.jsx", error: String((e && e.message) || e) }); }
 
 // components/social/PostFrame.jsx
 try { (() => {
@@ -2303,9 +2165,9 @@ __ds_ns.ReleaseCover = __ds_scope.ReleaseCover;
 __ds_ns.StreamingCard = __ds_scope.StreamingCard;
 __ds_ns.HighlightTitle = __ds_scope.HighlightTitle;
 __ds_ns.IconBadgePost = __ds_scope.IconBadgePost;
-__ds_ns.Tag = __ds_scope.Tag;
 __ds_ns.MediaFrame = __ds_scope.MediaFrame;
 __ds_ns.OutlineText = __ds_scope.OutlineText;
+__ds_ns.Tag = __ds_scope.Tag;
 __ds_ns.PostFrame = __ds_scope.PostFrame;
 __ds_ns.Sticker = __ds_scope.Sticker;
 __ds_ns.Swash = __ds_scope.Swash;
@@ -6111,7 +5973,8 @@ const {
 const {
   Logo,
   Tag,
-  Icon
+  Icon,
+  BannerImage
 } = window.KeyEntertainmentDesignSystem_27049e;
 const IMG = '../../assets/images/photo-placeholder.svg';
 const PORTRAIT = '../../assets/images/photo-placeholder.svg';
@@ -6450,63 +6313,17 @@ function Banner() {
       flexDirection: 'column',
       gap: 12
     }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      width: 700,
-      height: 394,
-      overflow: 'hidden'
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      width: 2560,
-      height: 1440,
-      transform: 'scale(0.2734)',
-      transformOrigin: 'top left',
-      background: 'var(--surface-deck)',
-      position: 'relative',
-      overflow: 'hidden',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center'
-    }
-  }, /*#__PURE__*/React.createElement("img", {
-    src: "../../assets/patterns/pattern-deck-tile-lime.svg",
-    alt: "",
-    style: {
-      position: 'absolute',
-      left: 0,
-      top: 0,
-      width: '100%',
-      opacity: 0.18
-    }
-  }), /*#__PURE__*/React.createElement("div", {
-    style: {
-      position: 'relative',
-      display: 'flex',
-      flexDirection: 'column',
-      alignItems: 'center',
-      gap: 60
-    }
-  }, /*#__PURE__*/React.createElement(Logo, {
-    height: 230,
-    color: "var(--ke-white)"
+  }, /*#__PURE__*/React.createElement(BannerImage, {
+    scale: 0.2734,
+    guides: false
   }), /*#__PURE__*/React.createElement("span", {
-    style: {
-      textBox: 'trim-both cap alphabetic',
-      fontFamily: 'var(--font-deck)',
-      fontWeight: 300,
-      fontSize: 96,
-      letterSpacing: '-0.05em',
-      color: 'var(--ke-lime)'
-    }
-  }, "your partner in the world of music")))), /*#__PURE__*/React.createElement("span", {
     style: {
       textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontSize: 12,
       color: 'var(--text-muted)'
     }
-  }, "Channel banner \xB7 2560 \xD7 1440 \xB7 safe area centred"));
+  }, "Channel banner \xB7 2560 \xD7 1440 \xB7 lime mark + Kazakh tagline in the mobile safe area"));
 }
 const btn = {
   textBox: 'trim-both cap alphabetic',

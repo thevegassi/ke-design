@@ -1,4 +1,4 @@
-// GENERATED from dc-runtime/src/*.ts — do not edit. Rebuild with `cd dc-runtime && bun run build`.
+// Template runtime (generated, minified) — do not edit by hand.
 "use strict";
 (() => {
   var __defProp = Object.defineProperty;

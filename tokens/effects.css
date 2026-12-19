@@ -21,7 +21,7 @@
 
   /* Pattern watermark treatment: mark tiled, then dropped to 20% */
   --pattern-opacity:0.2; /* @kind other */
-  --deck-pattern-opacity:0.3; /* @kind other */
+  --deck-pattern-opacity:0.12; /* @kind other */
   --photo-scrim:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)); /* @kind color */
   --photo-scrim-soft:linear-gradient(rgba(0,0,0,.37),rgba(0,0,0,.37)); /* @kind color */
   /* Navy duotone: photo + a #0C2350 layer in mix-blend-mode:color, optional 7px blur,

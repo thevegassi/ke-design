@@ -1,5 +1,8 @@
 {
   "name": "key-entertainment-design",
+  "version": "1.0.0",
+  "description": "Key Entertainment design system: brand rules, tokens, React components and templates. Installable as a Claude skill.",
+  "license": "UNLICENSED",
   "private": true,
   "type": "module",
   "scripts": {

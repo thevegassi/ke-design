@@ -27,12 +27,12 @@
 
   /* Deck scale @1920×1080 — one system for every deck (Nunito Sans, -0.03em) */
   --size-deck-hero:233px;  /* cover words KEY / ENTERTAINMENT, Bold, line-height .9 */
-  --size-deck-stat:100px;  /* figures, Bold, line-height .7 (130px lime on dark) */
-  --size-deck-title:80px;  /* slide title, ExtraBold uppercase — lime on dark, oxford blue on light, white on indigo */
+  --size-deck-stat:130px;  /* figures, Bold lime, line-height .9 */
+  --size-deck-title:80px;  /* slide title, ExtraBold uppercase — lime on navy, oxford blue on white and lime */
   --size-deck-tagline:60px;
   --size-deck-subtitle:48px;/* card heading, SemiBold */
   --size-deck-body:40px;   /* body, Regular, line-height 1.1 */
-  --size-deck-chip:36px;   /* list chip / glass row, handle pill */
+  --size-deck-chip:32px;   /* glass row */
   --size-deck-meta:24px;   /* section label, folio */
   /* Web scale — the slide scale at 2/3 (1920 → 1280), clamped for small screens */
   --web-display:clamp(30px, 8.4vw, 96px); /* cover words, Bold uppercase */

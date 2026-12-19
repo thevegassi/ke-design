@@ -2,12 +2,12 @@ import React from 'react';
 import { Logo } from './Logo.jsx';
 
 /* Mark-based pattern: the compact mark, tiled or oversized, dropped to 20%
-   (brandbook chapter pages) or 30% overlay (deck pages). The other three
+   (brandbook chapter pages) or 12% (slide watermark). The other three
    brand patterns are artwork files in assets/patterns/.
    `mode="wash"` = one oversized mark bleeding off the left edge.
    `mode="tile"` = repeated mark grid.  */
 export function PatternField({ mode = 'wash', color = 'var(--ke-oxford-blue)', opacity, size = 180, children, style, ...rest }) {
-  const op = opacity ?? (mode === 'tile' ? 0.3 : 0.2);
+  const op = opacity ?? (mode === 'tile' ? 0.12 : 0.2);
   return (
     <div style={{ position: 'relative', overflow: 'hidden', ...style }} {...rest}>
       {mode === 'wash' ? (

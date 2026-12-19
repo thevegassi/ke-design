@@ -1,7 +1,9 @@
 import React from 'react';
 import { Logo } from '../brand/Logo.jsx';
+import { TaglineLockup } from '../brand/TaglineLockup.jsx';
 
-/* Channel-art canvas with the platform's published safe areas overlaid.
+/* Channel art: oxford blue + Pattern 2, lime mark + the Kazakh tagline,
+   centred in the mobile safe area; the platform's safe areas overlaid.
    Safe areas:
    2560×1440 canvas · 1546×423 mobile safe · 1855×423 tablet safe ·
    2560×423 desktop safe · 2560×1440 TV-only bleed. */
@@ -12,15 +14,16 @@ const AREAS = [
   { w: 1546, h: 423, label: 'Mobile Safe Area  1546 × 423' },
 ];
 
-export function BannerImage({ image, headline = 'your partner in the world of music', guides = true, scale = 1, background = 'var(--surface-deck)', ...rest }) {
+const PATTERN = new URL('assets/patterns/pattern-2-navy.svg', document.currentScript ? document.currentScript.src.replace(/_ds_bundle\.js.*$/, '') : location.href).href;
+
+export function BannerImage({ guides = true, scale = 1, style, ...rest }) {
   return (
-    <div style={{ width: 2560 * scale, height: 1440 * scale, overflow: 'hidden', flexShrink: 0, ...rest.style }} {...rest}>
-      <div style={{ position: 'relative', width: 2560, height: 1440, overflow: 'hidden', background, transform: `scale(${scale})`, transformOrigin: 'top left' }}>
-        {image ? <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: `var(--photo-scrim), url(${image}) center / cover no-repeat` }} /> : null}
-        <img aria-hidden="true" src="../../assets/patterns/pattern-deck-tile-lime.svg" alt="" style={{ position: 'absolute', left: 0, top: 0, width: 2808, opacity: 0.18 }} />
-        <div style={{ position: 'absolute', left: 0, right: 0, top: 508, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 60 }}>
-          <Logo height={230} color="var(--ke-white)" />
-          <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 300, fontSize: 96, letterSpacing: '-0.05em', color: 'var(--ke-lime)' }}>{headline}</span>
+    <div style={{ width: 2560 * scale, height: 1440 * scale, overflow: 'hidden', flexShrink: 0, ...style }} {...rest}>
+      <div style={{ position: 'relative', width: 2560, height: 1440, overflow: 'hidden', background: 'var(--ke-oxford-blue)', transform: `scale(${scale})`, transformOrigin: 'top left' }}>
+        <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: `url(${PATTERN}) 0 0 / 115.056px 57.528px repeat` }} />
+        <div style={{ position: 'absolute', left: 0, right: 0, top: 508.5, height: 423, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 80 }}>
+          <Logo variant="mark" height={220} color="var(--ke-lime)" />
+          <TaglineLockup layout="wide" size={84} />
         </div>
         {guides ? AREAS.map((a, i) => (
           <div key={i} aria-hidden="true" style={{ position: 'absolute', left: (2560 - a.w) / 2, top: (1440 - a.h) / 2, width: a.w, height: a.h, boxShadow: 'inset 0 0 0 4px rgba(211,255,51,.55)', display: 'flex', alignItems: 'flex-start', justifyContent: 'center', pointerEvents: 'none' }}>

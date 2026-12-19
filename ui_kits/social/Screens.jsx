@@ -1,5 +1,5 @@
 const { useState } = React;
-const { Logo, Tag, Icon } = window.KeyEntertainmentDesignSystem_27049e;
+const { Logo, Tag, Icon, BannerImage } = window.KeyEntertainmentDesignSystem_27049e;
 
 const IMG = '../../assets/images/photo-placeholder.svg';
 const PORTRAIT = '../../assets/images/photo-placeholder.svg';
@@ -122,16 +122,8 @@ function ThumbnailSet() {
 function Banner() {
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-      <div style={{ width: 700, height: 394, overflow: 'hidden' }}>
-        <div style={{ width: 2560, height: 1440, transform: 'scale(0.2734)', transformOrigin: 'top left', background: 'var(--surface-deck)', position: 'relative', overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-          <img src="../../assets/patterns/pattern-deck-tile-lime.svg" alt="" style={{ position: 'absolute', left: 0, top: 0, width: '100%', opacity: 0.18 }} />
-          <div style={{ position: 'relative', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 60 }}>
-            <Logo height={230} color="var(--ke-white)" />
-            <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 300, fontSize: 96, letterSpacing: '-0.05em', color: 'var(--ke-lime)' }}>your partner in the world of music</span>
-          </div>
-        </div>
-      </div>
-      <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontSize: 12, color: 'var(--text-muted)' }}>Channel banner · 2560 × 1440 · safe area centred</span>
+      <BannerImage scale={0.2734} guides={false} />
+      <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontSize: 12, color: 'var(--text-muted)' }}>Channel banner · 2560 × 1440 · lime mark + Kazakh tagline in the mobile safe area</span>
     </div>
   );
 }

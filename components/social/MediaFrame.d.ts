@@ -1,23 +1,23 @@
 import * as React from 'react';
 
 /**
- * Video thumbnail / cover-art frame — photo, logo, tag, title bar.
+ * YouTube thumbnail — B&W photo, logo, content label, title on a lime bar.
  */
 export interface MediaFrameProps extends React.HTMLAttributes<HTMLDivElement> {
-  /** Background photo URL. Automatically darkened 37%. */
+  /** Background photo URL; shown in black & white, darkened 35%. */
   image?: string;
-  /** Headline, Manrope Bold. */
+  /** Bold title line. */
   title?: string;
-  /** Lime pill copy, e.g. "backstage". */
+  /** Light line above the title. */
+  kicker?: string;
+  /** Heavy-stroked content label top-right, e.g. "backstage". */
   tag?: string;
+  /** Title bar colour. Default lime; white on navy grounds. */
+  bar?: string;
   /** Frame width in px. Default 1280. */
   width?: number;
   /** Frame height in px. Default 720. */
   height?: number;
-  /** Fallback ground behind the photo. Default `var(--ke-thumb-yellow)`. */
-  background?: string;
-  /** Title size in px. Default 96. */
-  titleSize?: number;
 }
 export declare function MediaFrame(props: MediaFrameProps): JSX.Element;
 export default MediaFrame;

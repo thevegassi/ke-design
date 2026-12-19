@@ -35,12 +35,13 @@ The brandbook rules (logo, clear space, colour, typography, misuse) are quoted v
 | `templates/pitch-deck/` | Copyable four-slide pitch-deck starting point |
 | `scripts/build.mjs` | Rebuilds `_ds_bundle.js`, `_ds_manifest.json` and `_adherence.oxlintrc.json` |
 | `SKILL.md` | Agent-skill entry point |
+| `LICENSE`, `THIRD_PARTY_NOTICES.md` | Licence terms and third-party notices |
 
 **Previewing.** Cards, kits and slides load React from unpkg and the components from `_ds_bundle.js`. Serve the repo over HTTP (`python3 -m http.server`) rather than opening files directly. After editing anything in `components/`, `slides/`, `ui_kits/`, `tokens/` or a card, run `npm install && npm run build` to regenerate the bundle, manifest and lint config.
 
 ## Using this as a Claude skill
 
-This repository doubles as a Claude Code / claude.ai **skill**. Two ways to install it:
+This repository doubles as a Claude Code / claude.ai **skill**, for Key Entertainment and the people it authorises (see "License"). Two ways to install it:
 
 1. **Account-wide** — package it and upload it under claude.ai Settings → Skills → Add (accepts a `.md`, `.zip` or `.skill` file). Once installed, it's available in every session on the account.
 2. **Per project or per machine** — copy (or `git clone`) this repository's contents into:
@@ -87,7 +88,7 @@ This repository doubles as a Claude Code / claude.ai **skill**. Two ways to inst
 - **`BannerImage`** — 2560×1440 channel art with the platform's safe-area guides.
 
 **`components/icons/`**
-- **`Icon`** — renders the 80-glyph set (Tabler outline, Huge-icons solid, platform glyphs).
+- **`Icon`** — renders the 47-glyph set (Tabler outline, Huge-icons solid).
 
 ---
 
@@ -422,3 +423,7 @@ No icon font, no sprite sheet, no emoji, no Unicode symbols as icons. Platform l
 - **Fonts** load from Google Fonts. Licensed cuts go into `assets/fonts/` with an updated `tokens/fonts.css`.
 - **Photography.** `assets/images/photo-placeholder.svg` and `cutout-placeholder.svg` stand in for previews; use the label's own artist, studio and concert photos, cut-outs as background-removed PNGs.
 - **Contacts and copy.** Templates carry placeholders (`@account`, `name@company.com`, `www.site.kz`, sample artist and package names) — replace them per artefact.
+
+# License
+
+© 2026 Key Entertainment. All rights reserved — see `LICENSE`. No part of this repository may be copied, modified, distributed or used without written permission from Key Entertainment. Third-party icons, fonts and libraries remain under their own licences — see `THIRD_PARTY_NOTICES.md`.

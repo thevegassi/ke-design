@@ -86,8 +86,8 @@
         "message": "<ServiceCard> doesn't accept that prop. Declared props: icon, label, background, ink, labelInk, iconColor, scale."
       },
       {
-        "selector": "JSXOpeningElement[name.name='BannerImage'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|headline|guides|scale|background|key|ref|className|style|children)$/]",
-        "message": "<BannerImage> doesn't accept that prop. Declared props: image, headline, guides, scale, background."
+        "selector": "JSXOpeningElement[name.name='BannerImage'] > JSXAttribute > JSXIdentifier[name!=/^(?:guides|scale|key|ref|className|style|children)$/]",
+        "message": "<BannerImage> doesn't accept that prop. Declared props: guides, scale."
       },
       {
         "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|href|key|ref|className|style|children)$/]",
@@ -130,16 +130,16 @@
         "message": "<IconBadgePost> doesn't accept that prop. Declared props: icon, background, ring, ink, scale."
       },
       {
-        "selector": "JSXOpeningElement[name.name='Tag'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|key|ref|className|style|children)$/]",
-        "message": "<Tag> doesn't accept that prop. Declared props: variant, size."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='MediaFrame'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|title|tag|width|height|background|titleSize|key|ref|className|style|children)$/]",
-        "message": "<MediaFrame> doesn't accept that prop. Declared props: image, title, tag, width, height, background, titleSize."
+        "selector": "JSXOpeningElement[name.name='MediaFrame'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|title|kicker|tag|bar|width|height|key|ref|className|style|children)$/]",
+        "message": "<MediaFrame> doesn't accept that prop. Declared props: image, title, kicker, tag, bar, width, height."
       },
       {
         "selector": "JSXOpeningElement[name.name='OutlineText'] > JSXAttribute > JSXIdentifier[name!=/^(?:color|stroke|size|weight|fill|key|ref|className|style|children)$/]",
         "message": "<OutlineText> doesn't accept that prop. Declared props: color, stroke, size, weight, fill."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Tag'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|key|ref|className|style|children)$/]",
+        "message": "<Tag> doesn't accept that prop. Declared props: variant, size."
       },
       {
         "selector": "JSXOpeningElement[name.name='PostFrame'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|tag|title|subtitle|format|background|ink|titleSize|scale|key|ref|className|style|children)$/]",
@@ -293,19 +293,15 @@
       "--ke-black",
       "--ke-blue-100",
       "--ke-blue-50",
-      "--ke-blue-500",
-      "--ke-blue-600",
       "--ke-blue-rule",
       "--ke-grey-600",
       "--ke-grey-700",
-      "--ke-indigo-600",
       "--ke-indigo-ink",
       "--ke-ink",
       "--ke-lavender",
       "--ke-lime",
       "--ke-lime-100",
       "--ke-lime-200",
-      "--ke-lime-50",
       "--ke-lime-bright",
       "--ke-lime-deep",
       "--ke-lime-ink",
@@ -314,12 +310,9 @@
       "--ke-navy-deep",
       "--ke-near-black",
       "--ke-off-white",
-      "--ke-olive",
       "--ke-oxford-blue",
       "--ke-periwinkle",
-      "--ke-thumb-yellow",
       "--ke-tropical-indigo",
-      "--ke-violet-ink",
       "--ke-white",
       "--lh-body",
       "--lh-copy",
@@ -448,17 +441,10 @@
       "--ke-lime-ink": "color",
       "--ke-lime-deep": "color",
       "--ke-lime-bright": "color",
-      "--ke-thumb-yellow": "color",
       "--ke-blue-50": "color",
       "--ke-blue-100": "color",
-      "--ke-blue-500": "color",
-      "--ke-blue-600": "color",
-      "--ke-indigo-600": "color",
-      "--ke-violet-ink": "color",
-      "--ke-lime-50": "color",
       "--ke-lime-100": "color",
       "--ke-lime-200": "color",
-      "--ke-olive": "color",
       "--ke-grey-600": "color",
       "--ke-grey-700": "color",
       "--surface-page": "color",

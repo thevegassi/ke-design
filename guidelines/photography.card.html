@@ -1,10 +1,13 @@
-<!-- @dsCard group="Brand" viewport="700x180" name="Photography" subtitle="Cool, blue-shifted live-music imagery, always scrimmed under type" -->
+<!-- @dsCard group="Brand" viewport="700x180" name="Photography" subtitle="One treatment per photo: cobalt mono, navy duotone, lime, black & white" -->
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
-<style>body{margin:0;padding:16px;font-family:var(--font-display)}.g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.p{height:120px;border-radius:10px;overflow:hidden;display:flex;align-items:flex-end;padding:10px;box-sizing:border-box}
-.l{font-size:9px;opacity:.55;margin-top:5px;color:var(--ke-oxford-blue)}.tag{font-size:10px;color:#fff;font-weight:600}</style>
+<style>body{margin:0;padding:16px;font-family:var(--font-display)}.g{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.p{height:120px;border-radius:10px;overflow:hidden;position:relative}
+.p i{position:absolute;inset:0;background:url(../assets/images/photo-placeholder.svg) center/cover}
+.p b{position:absolute;inset:0}
+.l{font-size:9px;opacity:.55;margin-top:5px;color:var(--ke-oxford-blue);line-height:1.35}</style>
 </head><body><div class="g">
-<div><div class="p" style="background:url(../assets/images/photo-placeholder.svg) center/cover"></div><div class="l">Raw · no scrim</div></div>
-<div><div class="p" style="background:var(--photo-scrim-soft), url(../assets/images/photo-placeholder.svg) center/cover"><span class="tag">37% — thumbnails</span></div><div class="l">Thumbnail scrim</div></div>
-<div><div class="p" style="background:var(--photo-scrim), url(../assets/images/photo-placeholder.svg) center/cover"><span class="tag">50% — logo over photo</span></div><div class="l">Logo scrim</div></div>
+<div><div class="p"><i style="filter:grayscale(1)"></i><b style="background:var(--ke-oxford-blue);mix-blend-mode:color"></b></div><div class="l">mono — greyscale + #0C2350 color blend · slides, website</div></div>
+<div><div class="p"><i style="filter:blur(4px)"></i><b style="background:var(--ke-oxford-blue);mix-blend-mode:color"></b><b style="background:var(--photo-duotone-fade)"></b></div><div class="l">duotone — #0C2350 color blend, blur, top fade · statement bands</div></div>
+<div><div class="p"><i style="filter:grayscale(1)"></i><b style="background:var(--ke-lime);mix-blend-mode:color"></b></div><div class="l">lime — greyscale + #D3FF33 color blend · lime splits</div></div>
+<div><div class="p"><i style="filter:grayscale(1) brightness(.82) contrast(1.08)"></i><b style="background:linear-gradient(180deg,rgba(13,13,13,0) 45%,#0D0D0D 95%)"></b></div><div class="l">bw — into black · social, event posters</div></div>
 </div></body></html>

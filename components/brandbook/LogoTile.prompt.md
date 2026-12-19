@@ -8,4 +8,4 @@ One approved logo-on-ground specimen — the unit the brandbook's colour-combina
 <LogoTile outlined ink="#000000" logoHeight={150} height={250} />
 ```
 
-Photos behind the logo are blurred 8px and darkened 50%. Only the six pairs in `Logo.prompt.md` are approved.
+Photos behind the logo are blurred 8px and darkened 50%. Only the six pairs in `components/brand/Logo.prompt.md` are approved.
