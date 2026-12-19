@@ -1,0 +1,27 @@
+---
+name: key-entertainment-design
+description: Use this skill to generate well-branded interfaces and assets for Key Entertainment (Key Music Company / Key Records), an independent full-cycle music label, either for production or throwaway prototypes/mocks/etc. Contains essential design guidelines, colors, type, fonts, assets, and UI kit components for prototyping. Source repository — https://github.com/thevegassi/ke-design.
+user-invocable: true
+---
+
+Read the README.md file within this skill, and explore the other available files.
+If creating visual artifacts (slides, mocks, throwaway prototypes, etc), copy assets out and create static HTML files for the user to view. If working on production code, you can copy assets and read the rules here to become an expert in designing with this brand.
+If the user invokes this skill without any other guidance, ask them what they want to build or design, ask some questions, and act as an expert designer who outputs HTML artifacts _or_ production code, depending on the need.
+
+Start here: `readme.md` — the brandbook's rules (logo pairs, clear space, alternative versions, misuse, quoted verbatim), colour, type, grids, formats, brand carriers, decks, website. Then `tokens/` for values, `components/` for primitives, and the kit that matches the job:
+
+| Job | Go to |
+| --- | --- |
+| Presentation | `slides/` — one deck system (Nunito Sans, 60px grid, `DeckHeader`); proposals use the document style |
+| Website or landing page | `ui_kits/website/` |
+| Poster, roll-up, banner, sticker, avatar | `ui_kits/formats/` (Posters & banners) |
+| Release cover, video frame, end card | `ui_kits/formats/` (Release covers, Video frames) |
+| Business card, badge, letterhead, merch, signage | `ui_kits/formats/` (Print & stationery) + readme "Brand carriers" |
+| Instagram, YouTube | `ui_kits/social/` + readme "Instagram & YouTube" |
+
+Rules to get right before drawing anything:
+1. **Logo in an approved pair only** — the mark and wordmark often differ: navy mark + `#030A16` wordmark on white, lime or indigo; lime mark + white on oxford blue; indigo mark + white on near-black; monochrome on photos and in one-colour print. Clear space 1/3 of the logo height. No distortion, re-set type, transparency, off-palette colour, shadow or outline.
+2. **Type:** Nunito Sans everywhere; Manrope only for long proposal copy; IBM Plex Sans only inside the Kazakh `TaglineLockup`. Decks track `-0.03em`.
+3. **Lime is an accent** — pills, buttons, covers, headlines on dark or photo grounds; never a body-copy ground, never white type on it.
+4. **Photos always carry a treatment** (`Photo`: scrim, duotone, blur + scrim). The repo ships only a placeholder photo; use the label's own photography.
+5. **Release covers** carry only the compact mark (~5% of the edge), never the full logo.
