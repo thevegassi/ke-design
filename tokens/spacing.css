@@ -37,4 +37,11 @@
   --thumb-h:720px;
   --banner-w:2560px;
   --banner-h:1440px;
+  /* Web grid: the brandbook margin (108 of 1920 = 5.625%) as a fluid gutter */
+  --web-max:1704px;                          /* content width at ≥1920 */
+  --web-gutter:clamp(20px, 5.625vw, 108px);
+  --web-section:clamp(56px, 6vw, 96px);     /* vertical rhythm between sections */
+  --web-gap:16px;                            /* card gap (package / bento grids) */
+  --web-gap-lg:30px;                         /* column gap */
+  --web-header-h:clamp(64px, 6vw, 96px);
 }

@@ -111,17 +111,17 @@ function Combinations() {
     <Page folio="05">
       <Head>Цветовые сочетания</Head>
       <div style={{ position: 'absolute', left: 108, top: 228, width: 1704 }}>
-        <Body size={32}>Ниже предоставлены варианты цветовых сочетаний при использовании логотипа. На лайме логотип всегда чёрный, на оксфордском синем — всегда белый.</Body>
+        <Body size={32}>Ниже предоставлены варианты цветовых сочетаний при использовании логотипа.</Body>
       </div>
       <div style={{ position: 'absolute', left: 108, top: 311, width: 1704, display: 'flex', gap: 30 }}>
         <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 30 }}>
-          <LogoTile background="var(--ke-white)" ink="var(--ke-black)" />
-          <LogoTile background="var(--ke-lime)" ink="var(--ke-black)" />
-          <LogoTile background="var(--ke-tropical-indigo)" ink="var(--ke-oxford-blue)" />
+          <LogoTile background="var(--ke-off-white)" ink="var(--ke-logo-ink)" markInk="var(--ke-oxford-blue)" />
+          <LogoTile background="var(--ke-lime)" ink="var(--ke-logo-ink)" markInk="var(--ke-oxford-blue)" />
+          <LogoTile background="var(--ke-oxford-blue)" ink="var(--ke-white)" markInk="var(--ke-lime)" />
         </div>
         <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 30 }}>
-          <LogoTile background="var(--ke-black)" ink="var(--ke-white)" />
-          <LogoTile background="var(--ke-oxford-blue)" ink="var(--ke-white)" />
+          <LogoTile background="var(--ke-near-black)" ink="var(--ke-white)" markInk="var(--ke-tropical-indigo)" />
+          <LogoTile background="var(--ke-tropical-indigo)" ink="var(--ke-logo-ink)" markInk="var(--ke-oxford-blue)" />
           <LogoTile image="../../assets/images/photo-placeholder.svg" ink="var(--ke-white)" />
         </div>
       </div>
@@ -155,7 +155,7 @@ function Patterns() {
     <Page folio="10">
       <Head>Паттерны</Head>
       <div style={{ position: 'absolute', left: 108, top: 241, width: 1704, height: 731, display: 'grid', gridTemplateColumns: 'repeat(2,1fr)', gridTemplateRows: 'repeat(2,1fr)', gap: 32 }}>
-        <div style={{ background: `url(../../assets/patterns/pattern-1.png) center / cover`, borderRadius: 12 }} />
+        <div style={{ background: `url(../../assets/patterns/pattern-1.svg) center / cover`, borderRadius: 12 }} />
         <div style={{ background: 'var(--ke-lime-deep)', borderRadius: 12, overflow: 'hidden', position: 'relative' }}>
           <img src="../../assets/logo/logo-mark-white.svg" alt="" style={{ position: 'absolute', left: -40, top: -20, height: 400, opacity: 0.85 }} />
           <img src="../../assets/logo/logo-mark-lime.svg" alt="" style={{ position: 'absolute', right: -60, bottom: -40, height: 420 }} />

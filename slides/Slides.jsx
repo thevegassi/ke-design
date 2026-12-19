@@ -1,7 +1,7 @@
-const { Logo, DeckHeader, GlassRow, PatternField, Tag, Icon } = window.KeyEntertainmentDesignSystem_27049e;
+const { Logo, DeckHeader, GlassRow, PatternField, HandlePill, Icon } = window.KeyEntertainmentDesignSystem_27049e;
 
 /* Slide shell: 1920×1080 authored at true size, scaled to fit the frame it sits in.
-   `theme="deck"` = navy gradient + tiled mark watermark (the English deck).
+   `theme="deck"` = navy gradient + tiled mark watermark (the dark theme).
    `theme="light"` = white page, oxford-blue ink. */
 function Slide({ theme = 'deck', children, scale = 1, pattern = true }) {
   const dark = theme === 'deck';
@@ -11,7 +11,7 @@ function Slide({ theme = 'deck', children, scale = 1, pattern = true }) {
   return (
     <div style={{ width: 1920 * scale, height: 1080 * scale, overflow: 'hidden', flexShrink: 0 }}>
       <div style={{ width: 1920, height: 1080, transform: `scale(${scale})`, transformOrigin: 'top left', background: dark ? 'var(--surface-deck)' : 'var(--ke-white)', position: 'relative', overflow: 'hidden' }}>
-        {dark ? <div aria-hidden="true" style={{ position: 'absolute', left: 680, top: 466, width: 754.613, height: 754.613, borderRadius: '50%', background: 'var(--ke-lime)', filter: 'blur(0px)', opacity: 0.9 }} /> : null}
+        {dark ? <div aria-hidden="true" style={{ position: 'absolute', left: 1240, top: 640, width: 754.613, height: 754.613, borderRadius: '50%', background: 'var(--ke-lime)', filter: 'blur(260px)', opacity: 0.55 }} /> : null}
         {dark ? <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: 'linear-gradient(-56.071deg, rgba(255,255,255,.35) 38.86%, rgba(255,255,255,0) 89.23%)', mixBlendMode: 'overlay' }} /> : null}
         {pattern ? <img aria-hidden="true" src="../assets/patterns/pattern-deck-tile-lime.svg" alt="" style={{ position: 'absolute', left: 0, top: 0, width: 2808, opacity: dark ? 0.3 : 0.12, mixBlendMode: dark ? 'overlay' : 'normal' }} /> : null}
         {inner}
@@ -20,26 +20,26 @@ function Slide({ theme = 'deck', children, scale = 1, pattern = true }) {
   );
 }
 
-const deckTitle = { fontFamily: 'var(--font-deck)', fontWeight: 600, fontSize: 48, lineHeight: 1, letterSpacing: '-0.05em', color: 'var(--ke-lime)', margin: 0 };
-const deckBody = { fontFamily: 'var(--font-deck)', fontWeight: 400, fontSize: 32, lineHeight: 1.1, letterSpacing: '-0.05em', color: 'var(--ke-white)', margin: 0 };
+const deckTitle = { fontFamily: 'var(--font-deck)', fontWeight: 800, fontSize: 80, lineHeight: 1, letterSpacing: 'var(--tracking-deck)', textTransform: 'uppercase', color: 'var(--ke-lime)', margin: 0 };
+const deckBody = { fontFamily: 'var(--font-deck)', fontWeight: 400, fontSize: 36, lineHeight: 1.1, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-white)', margin: 0 };
 
 /* 01 — Cover. Oversized KEY / ENTERTAINMENT set in Inter Bold at 233px. */
 function TitleSlide({ scale = 1 }) {
   return (
     <Slide theme="light" scale={scale} pattern={false}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <Logo height={60} color="var(--ke-oxford-blue)" />
-        <span style={{ color: 'var(--ke-oxford-blue)' }}><Tag variant="outline">www.keyent.kz</Tag></span>
+        <Logo height={60} color="var(--ke-logo-ink)" markColor="var(--ke-oxford-blue)" />
+        <HandlePill>www.keyent.kz</HandlePill>
       </div>
       <div style={{ position: 'absolute', left: 60, top: 170, width: 1800, height: 339, opacity: 0.2, overflow: 'hidden' }}>
         <img src="../assets/patterns/pattern-3-navy.svg" alt="" style={{ width: 1800 }} />
       </div>
       <div style={{ position: 'absolute', left: 46, top: 567, display: 'flex', flexDirection: 'column', gap: 31 }}>
         {['KEY', 'ENTERTAINMENT'].map(w => (
-          <span key={w} style={{ fontFamily: 'var(--font-deck)', fontWeight: 700, fontSize: 233, lineHeight: 0.9, letterSpacing: '-0.07em', color: 'var(--ke-oxford-blue)' }}>{w}</span>
+          <span key={w} style={{ fontFamily: 'var(--font-deck)', fontWeight: 700, fontSize: 233, lineHeight: 0.9, letterSpacing: 'var(--tracking-deck-hero)', color: 'var(--ke-oxford-blue)' }}>{w}</span>
         ))}
       </div>
-      <span style={{ position: 'absolute', left: 60, top: 976, fontFamily: 'var(--font-deck)', fontWeight: 400, fontSize: 60, lineHeight: 0.9, letterSpacing: '-0.05em', color: 'var(--ke-oxford-blue)' }}>your partner in the world of music</span>
+      <span style={{ position: 'absolute', left: 60, top: 976, fontFamily: 'var(--font-deck)', fontWeight: 400, fontSize: 60, lineHeight: 0.9, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-oxford-blue)' }}>your partner in the world of music</span>
     </Slide>
   );
 }
@@ -48,10 +48,10 @@ function TitleSlide({ scale = 1 }) {
 function ChapterSlide({ scale = 1, number = '01', title = 'Key Distribution', blurb = 'Release delivery, playlist support, verification, analytics, royalty reporting' }) {
   return (
     <Slide scale={scale}>
-      <DeckHeader url="www.keyent.kz" section={null} folio={null} />
+      <DeckHeader />
       <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: 48 }}>
-        <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 700, fontSize: 233, lineHeight: 0.9, letterSpacing: '-0.07em', color: 'var(--ke-lime)' }}>{number}</span>
-        <h2 style={{ ...deckTitle, fontSize: 96, color: 'var(--ke-white)' }}>{title}</h2>
+        <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 700, fontSize: 233, lineHeight: 0.9, letterSpacing: 'var(--tracking-deck-hero)', color: 'var(--ke-lime)' }}>{number}</span>
+        <h2 style={{ ...deckTitle, fontSize: 96, textTransform: 'none', color: 'var(--ke-white)' }}>{title}</h2>
         <p style={{ ...deckBody, maxWidth: 1200, opacity: 0.75 }}>{blurb}</p>
       </div>
     </Slide>
@@ -90,7 +90,7 @@ function ServicesSlide({ scale = 1, items = [] }) {
           {items.map((it, i) => (
             <div key={i} style={{ borderRadius: 16, background: 'var(--surface-row-glass)', padding: 40, display: 'flex', flexDirection: 'column', gap: 24 }}>
               <Icon name={it.icon} size={64} style={{ color: 'var(--ke-lime)' }} />
-              <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 600, fontSize: 40, letterSpacing: '-0.05em', color: 'var(--ke-white)' }}>{it.label}</span>
+              <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 600, fontSize: 40, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-white)' }}>{it.label}</span>
               <p style={{ ...deckBody, opacity: 0.7 }}>{it.body}</p>
             </div>
           ))}
@@ -110,7 +110,7 @@ function StatSlide({ scale = 1, stats = [] }) {
         <div style={{ display: 'flex', gap: 10 }}>
           {stats.map((s, i) => (
             <div key={i} style={{ flex: 1, borderRadius: 16, background: 'var(--surface-row-glass)', padding: 40, display: 'flex', flexDirection: 'column', gap: 20 }}>
-              <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 700, fontSize: 130, lineHeight: 0.9, letterSpacing: '-0.07em', color: 'var(--ke-lime)' }}>{s.value}</span>
+              <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 700, fontSize: 130, lineHeight: 0.9, letterSpacing: 'var(--tracking-deck-hero)', color: 'var(--ke-lime)' }}>{s.value}</span>
               <span style={{ ...deckBody, opacity: 0.75 }}>{s.label}</span>
             </div>
           ))}
@@ -126,7 +126,7 @@ function StatementSlide({ scale = 1, children = 'Distribution at 0%. Every strea
     <Slide scale={scale}>
       <DeckHeader section="Why Key" folio="06" />
       <div style={{ margin: 'auto 0', maxWidth: 1600 }}>
-        <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 600, fontSize: 96, lineHeight: 0.95, letterSpacing: '-0.05em', color: 'var(--ke-lime)', textWrap: 'balance' }}>{children}</span>
+        <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 600, fontSize: 96, lineHeight: 0.95, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-lime)', textWrap: 'balance' }}>{children}</span>
       </div>
     </Slide>
   );
@@ -136,17 +136,17 @@ function StatementSlide({ scale = 1, children = 'Distribution at 0%. Every strea
 function ContactSlide({ scale = 1 }) {
   const links = [
     { icon: 'TablerIconBrandInstagram', label: '@keymusicompany' },
+    { icon: 'TablerIconBrandInstagram', label: '@keyentertainment.kz' },
+    { icon: 'TablerIconBrandTelegram', label: 't.me/keymusickz' },
+    { icon: 'TablerIconMail', label: 'keymusic@gmail.com' },
     { icon: 'TablerIconBrandYoutube', label: 'Key Entertainment' },
-    { icon: 'TablerIconBrandTelegram', label: '@keyent' },
-    { icon: 'TablerIconMail', label: 'info@keyent.kz' },
-    { icon: 'TablerIconPhoneCall', label: '+7 700 000 00 00' },
-    { icon: 'TablerIconBrandSpotify', label: 'Key Records' },
+    { icon: 'TablerIconBrandSpotify', label: 'Key Entertainment' },
   ];
   return (
     <Slide scale={scale}>
       <DeckHeader section="Contacts" folio="23" />
       <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: 60 }}>
-        <h2 style={{ ...deckTitle, fontSize: 96, color: 'var(--ke-white)' }}>Let’s work together</h2>
+        <h2 style={{ ...deckTitle, color: 'var(--ke-white)' }}>Let’s work together</h2>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: 10 }}>
           {links.map((l, i) => (
             <div key={i} style={{ borderRadius: 16, background: 'var(--surface-row-glass)', padding: 30, display: 'flex', gap: 24, alignItems: 'center' }}>
@@ -155,7 +155,7 @@ function ContactSlide({ scale = 1 }) {
             </div>
           ))}
         </div>
-        <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 300, fontSize: 60, letterSpacing: '-0.05em', color: 'var(--ke-lime)' }}>www.keyent.kz</span>
+        <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 300, fontSize: 60, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-lime)' }}>www.keyent.kz</span>
       </div>
     </Slide>
   );

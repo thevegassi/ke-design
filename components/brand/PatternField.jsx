@@ -1,8 +1,9 @@
 import React from 'react';
 import { Logo } from './Logo.jsx';
 
-/* The brand's only decorative device: the compact mark, tiled or oversized,
-   dropped to 20% (brandbook chapter pages) or 30% overlay (deck pages).
+/* Mark-based pattern: the compact mark, tiled or oversized, dropped to 20%
+   (brandbook chapter pages) or 30% overlay (deck pages). The other three
+   brand patterns are artwork files in assets/patterns/.
    `mode="wash"` = one oversized mark bleeding off the left edge.
    `mode="tile"` = repeated mark grid.  */
 export function PatternField({ mode = 'wash', color = 'var(--ke-tropical-indigo)', opacity, size = 180, children, style, ...rest }) {

@@ -19,13 +19,16 @@
               "components/brand/**",
               "components/brandbook/**",
               "components/channel/**",
-              "components/community/**",
+              "components/content/**",
               "components/deck/**",
               "components/icons/**",
+              "components/release/**",
               "components/social/**",
               "slides/**",
               "ui_kits/brandbook/**",
-              "ui_kits/social/**"
+              "ui_kits/formats/**",
+              "ui_kits/social/**",
+              "ui_kits/website/**"
             ],
             "message": "Import design-system components from 'index.js', not component internals."
           }
@@ -47,196 +50,96 @@
         "message": "Font not provided by the design system. Available: Nunito Sans, Manrope, Inter."
       },
       {
-        "selector": "JSXOpeningElement[name.name='Avatar28'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|key|ref|className|style|children)$/]",
-        "message": "<Avatar28> doesn't accept that prop. Declared props: image."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='AvatarsSmall'] > JSXAttribute > JSXIdentifier[name!=/^(?:images|size|overlap|key|ref|className|style|children)$/]",
-        "message": "<AvatarsSmall> doesn't accept that prop. Declared props: images, size, overlap."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='BannerImage'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|headline|guides|scale|background|key|ref|className|style|children)$/]",
-        "message": "<BannerImage> doesn't accept that prop. Declared props: image, headline, guides, scale, background."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='BottomNav'] > JSXAttribute > JSXIdentifier[name!=/^(?:tabs|active|onSelect|width|key|ref|className|style|children)$/]",
-        "message": "<BottomNav> doesn't accept that prop. Declared props: tabs, active, onSelect, width."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='ColorSwatch'] > JSXAttribute > JSXIdentifier[name!=/^(?:hex|name|cmyk|rgb|ink|hexInk|height|key|ref|className|style|children)$/]",
-        "message": "<ColorSwatch> doesn't accept that prop. Declared props: hex, name, cmyk, rgb, ink, hexInk, height."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='CommunitiesActionCollapsedButton'] > JSXAttribute > JSXIdentifier[name!=/^(?:primary|items|key|ref|className|style|children)$/]",
-        "message": "<CommunitiesActionCollapsedButton> doesn't accept that prop. Declared props: primary, items."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='CommunitiesContainerInfo'] > JSXAttribute > JSXIdentifier[name!=/^(?:name|category|width|key|ref|className|style|children)$/]",
-        "message": "<CommunitiesContainerInfo> doesn't accept that prop. Declared props: name, category, width."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='CommunitiesOfferNers'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|name|category|width|key|ref|className|style|children)$/]",
-        "message": "<CommunitiesOfferNers> doesn't accept that prop. Declared props: title, name, category, width."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='CommunitiesSubscriptionsAll'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|count|items|width|key|ref|className|style|children)$/]",
-        "message": "<CommunitiesSubscriptionsAll> doesn't accept that prop. Declared props: title, count, items, width."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='CommunitiesSubscriptionsFriendsSmallAlone'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|count|images|width|key|ref|className|style|children)$/]",
-        "message": "<CommunitiesSubscriptionsFriendsSmallAlone> doesn't accept that prop. Declared props: title, count, images, width."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='DeckHeader'] > JSXAttribute > JSXIdentifier[name!=/^(?:section|folio|url|ink|key|ref|className|style|children)$/]",
-        "message": "<DeckHeader> doesn't accept that prop. Declared props: section, folio, url, ink."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='GlassRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:size|ink|key|ref|className|style|children)$/]",
-        "message": "<GlassRow> doesn't accept that prop. Declared props: size, ink."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='HomeBottomMenu'] > JSXAttribute > JSXIdentifier[name!=/^(?:tabs|active|onSelect|width|key|ref|className|style|children)$/]",
-        "message": "<HomeBottomMenu> doesn't accept that prop. Declared props: tabs, active, onSelect, width."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='Icon'] > JSXAttribute > JSXIdentifier[name!=/^(?:name|size|key|ref|className|style|children)$/]",
-        "message": "<Icon> doesn't accept that prop. Declared props: name, size."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='IconBadgePost'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|background|ring|ink|scale|key|ref|className|style|children)$/]",
-        "message": "<IconBadgePost> doesn't accept that prop. Declared props: icon, background, ring, ink, scale."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='Logo'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|height|color|title|key|ref|className|style|children)$/]",
-        "message": "<Logo> doesn't accept that prop. Declared props: variant, height, color, title."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='Logo'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:full|mark)$/]",
-        "message": "<Logo> variant must be one of 'full' | 'mark'."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='LogoTile'] > JSXAttribute > JSXIdentifier[name!=/^(?:background|ink|image|outlined|variant|logoHeight|height|key|ref|className|style|children)$/]",
-        "message": "<LogoTile> doesn't accept that prop. Declared props: background, ink, image, outlined, variant, logoHeight, height."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='LogoTile'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:full|mark)$/]",
-        "message": "<LogoTile> variant must be one of 'full' | 'mark'."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='MediaFrame'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|title|tag|width|height|background|titleSize|key|ref|className|style|children)$/]",
-        "message": "<MediaFrame> doesn't accept that prop. Declared props: image, title, tag, width, height, background, titleSize."
+        "selector": "JSXOpeningElement[name.name='Logo'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|height|color|markColor|title|key|ref|className|style|children)$/]",
+        "message": "<Logo> doesn't accept that prop. Declared props: variant, height, color, markColor, title."
       },
       {
         "selector": "JSXOpeningElement[name.name='PatternField'] > JSXAttribute > JSXIdentifier[name!=/^(?:mode|color|opacity|size|key|ref|className|style|children)$/]",
         "message": "<PatternField> doesn't accept that prop. Declared props: mode, color, opacity, size."
       },
       {
-        "selector": "JSXOpeningElement[name.name='PatternField'] > JSXAttribute[name.name='mode'] > Literal[value!=/^(?:wash|tile)$/]",
-        "message": "<PatternField> mode must be one of 'wash' | 'tile'."
+        "selector": "JSXOpeningElement[name.name='Photo'] > JSXAttribute > JSXIdentifier[name!=/^(?:src|treatment|blur|fade|position|key|ref|className|style|children)$/]",
+        "message": "<Photo> doesn't accept that prop. Declared props: src, treatment, blur, fade, position."
       },
       {
-        "selector": "JSXOpeningElement[name.name='PostFrame'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|tag|title|subtitle|format|background|ink|titleSize|scale|key|ref|className|style|children)$/]",
-        "message": "<PostFrame> doesn't accept that prop. Declared props: image, tag, title, subtitle, format, background, ink, titleSize, scale."
+        "selector": "JSXOpeningElement[name.name='TaglineLockup'] > JSXAttribute > JSXIdentifier[name!=/^(?:layout|size|color|accent|key|ref|className|style|children)$/]",
+        "message": "<TaglineLockup> doesn't accept that prop. Declared props: layout, size, color, accent."
       },
       {
-        "selector": "JSXOpeningElement[name.name='PostFrame'] > JSXAttribute[name.name='format'] > Literal[value!=/^(?:square|story)$/]",
-        "message": "<PostFrame> format must be one of 'square' | 'story'."
+        "selector": "JSXOpeningElement[name.name='ColorSwatch'] > JSXAttribute > JSXIdentifier[name!=/^(?:hex|name|cmyk|rgb|ink|hexInk|height|key|ref|className|style|children)$/]",
+        "message": "<ColorSwatch> doesn't accept that prop. Declared props: hex, name, cmyk, rgb, ink, hexInk, height."
       },
       {
-        "selector": "JSXOpeningElement[name.name='ProfilePicture'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|size|key|ref|className|style|children)$/]",
-        "message": "<ProfilePicture> doesn't accept that prop. Declared props: image, size."
+        "selector": "JSXOpeningElement[name.name='LogoTile'] > JSXAttribute > JSXIdentifier[name!=/^(?:background|ink|markInk|image|outlined|variant|logoHeight|height|key|ref|className|style|children)$/]",
+        "message": "<LogoTile> doesn't accept that prop. Declared props: background, ink, markInk, image, outlined, variant, logoHeight, height."
       },
       {
         "selector": "JSXOpeningElement[name.name='SectionHeading'] > JSXAttribute > JSXIdentifier[name!=/^(?:rule|color|size|as|key|ref|className|style|children)$/]",
         "message": "<SectionHeading> doesn't accept that prop. Declared props: rule, color, size, as."
       },
       {
-        "selector": "JSXOpeningElement[name.name='ServiceCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|label|background|ink|labelInk|iconColor|key|ref|className|style|children)$/]",
-        "message": "<ServiceCard> doesn't accept that prop. Declared props: icon, label, background, ink, labelInk, iconColor."
+        "selector": "JSXOpeningElement[name.name='Icon'] > JSXAttribute > JSXIdentifier[name!=/^(?:name|size|key|ref|className|style|children)$/]",
+        "message": "<Icon> doesn't accept that prop. Declared props: name, size."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ServiceCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|label|background|ink|labelInk|iconColor|scale|key|ref|className|style|children)$/]",
+        "message": "<ServiceCard> doesn't accept that prop. Declared props: icon, label, background, ink, labelInk, iconColor, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='BannerImage'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|headline|guides|scale|background|key|ref|className|style|children)$/]",
+        "message": "<BannerImage> doesn't accept that prop. Declared props: image, headline, guides, scale, background."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|href|key|ref|className|style|children)$/]",
+        "message": "<Button> doesn't accept that prop. Declared props: variant, size, href."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='HandlePill'] > JSXAttribute > JSXIdentifier[name!=/^(?:color|scale|key|ref|className|style|children)$/]",
+        "message": "<HandlePill> doesn't accept that prop. Declared props: color, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ListChip'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|subtitle|background|ink|scale|key|ref|className|style|children)$/]",
+        "message": "<ListChip> doesn't accept that prop. Declared props: title, subtitle, background, ink, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PackageCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:name|kicker|items|tone|scale|key|ref|className|style|children)$/]",
+        "message": "<PackageCard> doesn't accept that prop. Declared props: name, kicker, items, tone, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='StatTile'] > JSXAttribute > JSXIdentifier[name!=/^(?:value|label|background|ink|radius|scale|key|ref|className|style|children)$/]",
+        "message": "<StatTile> doesn't accept that prop. Declared props: value, label, background, ink, radius, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='DeckHeader'] > JSXAttribute > JSXIdentifier[name!=/^(?:section|folio|handle|ground|key|ref|className|style|children)$/]",
+        "message": "<DeckHeader> doesn't accept that prop. Declared props: section, folio, handle, ground."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='GlassRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:size|ink|key|ref|className|style|children)$/]",
+        "message": "<GlassRow> doesn't accept that prop. Declared props: size, ink."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ReleaseCover'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|size|mark|markColor|radius|key|ref|className|style|children)$/]",
+        "message": "<ReleaseCover> doesn't accept that prop. Declared props: image, size, mark, markColor, radius."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='StreamingCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:icons|kicker|title|scale|key|ref|className|style|children)$/]",
+        "message": "<StreamingCard> doesn't accept that prop. Declared props: icons, kicker, title, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='IconBadgePost'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|background|ring|ink|scale|key|ref|className|style|children)$/]",
+        "message": "<IconBadgePost> doesn't accept that prop. Declared props: icon, background, ring, ink, scale."
       },
       {
         "selector": "JSXOpeningElement[name.name='Tag'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|key|ref|className|style|children)$/]",
         "message": "<Tag> doesn't accept that prop. Declared props: variant, size."
       },
       {
-        "selector": "JSXOpeningElement[name.name='Tag'] > JSXAttribute[name.name='variant'] > Literal[value!=/^(?:accent|outline)$/]",
-        "message": "<Tag> variant must be one of 'accent' | 'outline'."
+        "selector": "JSXOpeningElement[name.name='MediaFrame'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|title|tag|width|height|background|titleSize|key|ref|className|style|children)$/]",
+        "message": "<MediaFrame> doesn't accept that prop. Declared props: image, title, tag, width, height, background, titleSize."
       },
       {
-        "selector": "JSXOpeningElement[name.name='XActionsPageMenuButton'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|width|key|ref|className|style|children)$/]",
-        "message": "<XActionsPageMenuButton> doesn't accept that prop. Declared props: label, width."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XActionsPageMenuItem'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|label|width|key|ref|className|style|children)$/]",
-        "message": "<XActionsPageMenuItem> doesn't accept that prop. Declared props: icon, label, width."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XAvatarCircle'] > JSXAttribute > JSXIdentifier[name!=/^(?:size|image|key|ref|className|style|children)$/]",
-        "message": "<XAvatarCircle> doesn't accept that prop. Declared props: size, image."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XAvatarsRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:images|label|key|ref|className|style|children)$/]",
-        "message": "<XAvatarsRow> doesn't accept that prop. Declared props: images, label."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XButtonActionsLabelFixed'] > JSXAttribute > JSXIdentifier[name!=/^(?:label|icon|key|ref|className|style|children)$/]",
-        "message": "<XButtonActionsLabelFixed> doesn't accept that prop. Declared props: label, icon."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XCommunityTitleLayout'] > JSXAttribute > JSXIdentifier[name!=/^(?:name|category|status|key|ref|className|style|children)$/]",
-        "message": "<XCommunityTitleLayout> doesn't accept that prop. Declared props: name, category, status."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XContainerCounters'] > JSXAttribute > JSXIdentifier[name!=/^(?:likes|comments|shares|views|key|ref|className|style|children)$/]",
-        "message": "<XContainerCounters> doesn't accept that prop. Declared props: likes, comments, shares, views."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XIconCounter'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|count|active|key|ref|className|style|children)$/]",
-        "message": "<XIconCounter> doesn't accept that prop. Declared props: icon, count, active."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XIconCounterViews'] > JSXAttribute > JSXIdentifier[name!=/^(?:count|key|ref|className|style|children)$/]",
-        "message": "<XIconCounterViews> doesn't accept that prop. Declared props: count."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XLeftMenuRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|label|active|key|ref|className|style|children)$/]",
-        "message": "<XLeftMenuRow> doesn't accept that prop. Declared props: icon, label, active."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XMainContainerTextLocation'] > JSXAttribute > JSXIdentifier[name!=/^(?:address|lines|width|key|ref|className|style|children)$/]",
-        "message": "<XMainContainerTextLocation> doesn't accept that prop. Declared props: address, lines, width."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XMainContainerTextPhone'] > JSXAttribute > JSXIdentifier[name!=/^(?:phone|key|ref|className|style|children)$/]",
-        "message": "<XMainContainerTextPhone> doesn't accept that prop. Declared props: phone."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XMenuSeparator'] > JSXAttribute > JSXIdentifier[name!=/^(?:width|key|ref|className|style|children)$/]",
-        "message": "<XMenuSeparator> doesn't accept that prop. Declared props: width."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XSearchHeader'] > JSXAttribute > JSXIdentifier[name!=/^(?:placeholder|width|key|ref|className|style|children)$/]",
-        "message": "<XSearchHeader> doesn't accept that prop. Declared props: placeholder, width."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XSubscriptionsGroupAvatars'] > JSXAttribute > JSXIdentifier[name!=/^(?:items|size|key|ref|className|style|children)$/]",
-        "message": "<XSubscriptionsGroupAvatars> doesn't accept that prop. Declared props: items, size."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XTextGroupInfo'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|width|link|key|ref|className|style|children)$/]",
-        "message": "<XTextGroupInfo> doesn't accept that prop. Declared props: icon, width, link."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XTitleLayout125'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|count|key|ref|className|style|children)$/]",
-        "message": "<XTitleLayout125> doesn't accept that prop. Declared props: title, count."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XTitleLayoutPost'] > JSXAttribute > JSXIdentifier[name!=/^(?:author|time|key|ref|className|style|children)$/]",
-        "message": "<XTitleLayoutPost> doesn't accept that prop. Declared props: author, time."
-      },
-      {
-        "selector": "JSXOpeningElement[name.name='XUsername'] > JSXAttribute > JSXIdentifier[name!=/^(?:verified|key|ref|className|style|children)$/]",
-        "message": "<XUsername> doesn't accept that prop. Declared props: verified."
+        "selector": "JSXOpeningElement[name.name='PostFrame'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|tag|title|subtitle|format|background|ink|titleSize|scale|key|ref|className|style|children)$/]",
+        "message": "<PostFrame> doesn't accept that prop. Declared props: image, tag, title, subtitle, format, background, ink, titleSize, scale."
       }
     ]
   },
@@ -252,34 +155,13 @@
   ],
   "x-omelette": {
     "components": {
-      "Avatar28": {
-        "replaces": []
-      },
-      "AvatarsSmall": {
-        "replaces": []
-      },
       "BannerImage": {
         "replaces": []
       },
-      "BottomNav": {
+      "Button": {
         "replaces": []
       },
       "ColorSwatch": {
-        "replaces": []
-      },
-      "CommunitiesActionCollapsedButton": {
-        "replaces": []
-      },
-      "CommunitiesContainerInfo": {
-        "replaces": []
-      },
-      "CommunitiesOfferNers": {
-        "replaces": []
-      },
-      "CommunitiesSubscriptionsAll": {
-        "replaces": []
-      },
-      "CommunitiesSubscriptionsFriendsSmallAlone": {
         "replaces": []
       },
       "DeckHeader": {
@@ -288,13 +170,16 @@
       "GlassRow": {
         "replaces": []
       },
-      "HomeBottomMenu": {
+      "HandlePill": {
         "replaces": []
       },
       "Icon": {
         "replaces": []
       },
       "IconBadgePost": {
+        "replaces": []
+      },
+      "ListChip": {
         "replaces": []
       },
       "Logo": {
@@ -306,13 +191,19 @@
       "MediaFrame": {
         "replaces": []
       },
+      "PackageCard": {
+        "replaces": []
+      },
       "PatternField": {
+        "replaces": []
+      },
+      "Photo": {
         "replaces": []
       },
       "PostFrame": {
         "replaces": []
       },
-      "ProfilePicture": {
+      "ReleaseCover": {
         "replaces": []
       },
       "SectionHeading": {
@@ -321,64 +212,16 @@
       "ServiceCard": {
         "replaces": []
       },
+      "StatTile": {
+        "replaces": []
+      },
+      "StreamingCard": {
+        "replaces": []
+      },
       "Tag": {
         "replaces": []
       },
-      "XActionsPageMenuButton": {
-        "replaces": []
-      },
-      "XActionsPageMenuItem": {
-        "replaces": []
-      },
-      "XAvatarCircle": {
-        "replaces": []
-      },
-      "XAvatarsRow": {
-        "replaces": []
-      },
-      "XButtonActionsLabelFixed": {
-        "replaces": []
-      },
-      "XCommunityTitleLayout": {
-        "replaces": []
-      },
-      "XContainerCounters": {
-        "replaces": []
-      },
-      "XIconCounter": {
-        "replaces": []
-      },
-      "XIconCounterViews": {
-        "replaces": []
-      },
-      "XLeftMenuRow": {
-        "replaces": []
-      },
-      "XMainContainerTextLocation": {
-        "replaces": []
-      },
-      "XMainContainerTextPhone": {
-        "replaces": []
-      },
-      "XMenuSeparator": {
-        "replaces": []
-      },
-      "XSearchHeader": {
-        "replaces": []
-      },
-      "XSubscriptionsGroupAvatars": {
-        "replaces": []
-      },
-      "XTextGroupInfo": {
-        "replaces": []
-      },
-      "XTitleLayout125": {
-        "replaces": []
-      },
-      "XTitleLayoutPost": {
-        "replaces": []
-      },
-      "XUsername": {
+      "TaglineLockup": {
         "replaces": []
       }
     },
@@ -395,16 +238,6 @@
       "--border-hairline",
       "--border-on-dark",
       "--border-pill",
-      "--chrome-border",
-      "--chrome-border-strong",
-      "--chrome-icon",
-      "--chrome-link",
-      "--chrome-meta",
-      "--chrome-nav",
-      "--chrome-nav-field",
-      "--chrome-nav-ink",
-      "--chrome-nav-ink-muted",
-      "--chrome-surface",
       "--deck-pattern-opacity",
       "--dur-base",
       "--dur-fast",
@@ -413,6 +246,7 @@
       "--font-body",
       "--font-deck",
       "--font-display",
+      "--font-tagline",
       "--font-ui",
       "--fw-bold",
       "--fw-extrabold",
@@ -422,27 +256,40 @@
       "--fw-semibold",
       "--ke-abyss",
       "--ke-black",
+      "--ke-blue-100",
+      "--ke-blue-50",
+      "--ke-blue-500",
+      "--ke-blue-600",
       "--ke-blue-rule",
+      "--ke-grey-600",
+      "--ke-grey-700",
+      "--ke-indigo-600",
       "--ke-indigo-ink",
       "--ke-ink",
       "--ke-lavender",
       "--ke-lime",
+      "--ke-lime-100",
+      "--ke-lime-50",
       "--ke-lime-bright",
       "--ke-lime-deep",
       "--ke-lime-ink",
+      "--ke-logo-ink",
       "--ke-midnight",
       "--ke-navy-deep",
       "--ke-near-black",
       "--ke-off-white",
+      "--ke-olive",
       "--ke-oxford-blue",
       "--ke-periwinkle",
       "--ke-thumb-yellow",
       "--ke-tropical-indigo",
+      "--ke-violet-ink",
       "--ke-white",
       "--lh-body",
       "--lh-copy",
       "--lh-flush",
       "--lh-snug",
+      "--lh-tagline",
       "--lh-tight",
       "--link",
       "--link-hover",
@@ -455,12 +302,16 @@
       "--page-h",
       "--page-w",
       "--pattern-opacity",
+      "--photo-blur",
+      "--photo-duotone-fade",
+      "--photo-duotone-ink",
       "--photo-scrim",
       "--photo-scrim-soft",
       "--post-square",
       "--post-story-h",
       "--radius-2xl",
       "--radius-3xl",
+      "--radius-cover",
       "--radius-lg",
       "--radius-md",
       "--radius-none",
@@ -473,8 +324,11 @@
       "--size-body",
       "--size-cover",
       "--size-deck-body",
+      "--size-deck-chip",
       "--size-deck-hero",
       "--size-deck-meta",
+      "--size-deck-stat",
+      "--size-deck-subtitle",
       "--size-deck-tagline",
       "--size-deck-title",
       "--size-label",
@@ -508,6 +362,7 @@
       "--surface-row-glass",
       "--surface-scrim",
       "--surface-scrim-soft",
+      "--surface-sticker",
       "--text-accent",
       "--text-body",
       "--text-display",
@@ -521,7 +376,21 @@
       "--thumb-w",
       "--tracking-deck",
       "--tracking-deck-hero",
-      "--tracking-normal"
+      "--tracking-normal",
+      "--tracking-ru",
+      "--web-body",
+      "--web-display",
+      "--web-gap",
+      "--web-gap-lg",
+      "--web-gutter",
+      "--web-h1",
+      "--web-h2",
+      "--web-h3",
+      "--web-header-h",
+      "--web-lead",
+      "--web-max",
+      "--web-section",
+      "--web-small"
     ],
     "tokenKinds": {
       "--ke-lime": "color",
@@ -529,6 +398,7 @@
       "--ke-oxford-blue": "color",
       "--ke-black": "color",
       "--ke-near-black": "color",
+      "--ke-logo-ink": "color",
       "--ke-midnight": "color",
       "--ke-abyss": "color",
       "--ke-navy-deep": "color",
@@ -543,6 +413,17 @@
       "--ke-lime-deep": "color",
       "--ke-lime-bright": "color",
       "--ke-thumb-yellow": "color",
+      "--ke-blue-50": "color",
+      "--ke-blue-100": "color",
+      "--ke-blue-500": "color",
+      "--ke-blue-600": "color",
+      "--ke-indigo-600": "color",
+      "--ke-violet-ink": "color",
+      "--ke-lime-50": "color",
+      "--ke-lime-100": "color",
+      "--ke-olive": "color",
+      "--ke-grey-600": "color",
+      "--ke-grey-700": "color",
       "--surface-page": "color",
       "--surface-page-alt": "color",
       "--surface-chapter": "color",
@@ -553,37 +434,29 @@
       "--surface-diagram": "color",
       "--surface-accent": "color",
       "--surface-deck": "color",
+      "--surface-sticker": "color",
       "--surface-row-glass": "color",
       "--surface-scrim": "color",
       "--surface-scrim-soft": "color",
-      "--text-display": "font",
-      "--text-heading": "font",
-      "--text-body": "font",
-      "--text-muted": "font",
-      "--text-on-dark": "font",
-      "--text-on-dark-muted": "font",
-      "--text-on-chapter": "font",
-      "--text-accent": "font",
-      "--text-on-accent": "font",
+      "--text-display": "color",
+      "--text-heading": "color",
+      "--text-body": "color",
+      "--text-muted": "color",
+      "--text-on-dark": "color",
+      "--text-on-dark-muted": "color",
+      "--text-on-chapter": "color",
+      "--text-accent": "color",
+      "--text-on-accent": "color",
       "--border-hairline": "color",
       "--border-diagram": "color",
       "--border-on-dark": "color",
       "--accent-rule": "color",
       "--link": "color",
       "--link-hover": "color",
-      "--chrome-surface": "color",
-      "--chrome-border": "color",
-      "--chrome-border-strong": "color",
-      "--chrome-nav": "color",
-      "--chrome-nav-field": "color",
-      "--chrome-nav-ink": "color",
-      "--chrome-nav-ink-muted": "color",
-      "--chrome-link": "color",
-      "--chrome-meta": "color",
-      "--chrome-icon": "color",
       "--font-display": "font",
       "--font-body": "font",
       "--font-deck": "font",
+      "--font-tagline": "font",
       "--font-ui": "font",
       "--fw-extralight": "font",
       "--fw-light": "font",
@@ -598,10 +471,21 @@
       "--size-body": "spacing",
       "--size-label": "spacing",
       "--size-deck-hero": "spacing",
-      "--size-deck-tagline": "spacing",
+      "--size-deck-stat": "spacing",
       "--size-deck-title": "spacing",
+      "--size-deck-tagline": "spacing",
+      "--size-deck-subtitle": "spacing",
       "--size-deck-body": "spacing",
+      "--size-deck-chip": "spacing",
       "--size-deck-meta": "spacing",
+      "--web-display": "other",
+      "--web-h1": "other",
+      "--web-h2": "other",
+      "--web-h3": "other",
+      "--web-lead": "other",
+      "--web-body": "spacing",
+      "--web-small": "spacing",
+      "--lh-tagline": "font",
       "--lh-tight": "font",
       "--lh-flush": "font",
       "--lh-snug": "font",
@@ -609,6 +493,7 @@
       "--lh-copy": "font",
       "--tracking-deck-hero": "font",
       "--tracking-deck": "font",
+      "--tracking-ru": "font",
       "--tracking-normal": "font",
       "--space-2": "spacing",
       "--space-3": "spacing",
@@ -641,17 +526,24 @@
       "--thumb-h": "spacing",
       "--banner-w": "spacing",
       "--banner-h": "spacing",
+      "--web-max": "spacing",
+      "--web-gutter": "spacing",
+      "--web-section": "spacing",
+      "--web-gap": "spacing",
+      "--web-gap-lg": "spacing",
+      "--web-header-h": "spacing",
       "--radius-none": "radius",
       "--radius-xs": "radius",
       "--radius-sm": "radius",
       "--radius-md": "radius",
       "--radius-lg": "radius",
       "--radius-xl": "radius",
+      "--radius-cover": "radius",
       "--radius-2xl": "radius",
       "--radius-3xl": "radius",
       "--radius-pill": "radius",
       "--border-hair": "other",
-      "--border-diagram-w": "other",
+      "--border-diagram-w": "spacing",
       "--border-pill": "other",
       "--shadow-device": "shadow",
       "--shadow-none": "shadow",
@@ -659,6 +551,9 @@
       "--deck-pattern-opacity": "other",
       "--photo-scrim": "color",
       "--photo-scrim-soft": "color",
+      "--photo-duotone-ink": "color",
+      "--photo-duotone-fade": "color",
+      "--photo-blur": "spacing",
       "--ease-standard": "other",
       "--dur-fast": "other",
       "--dur-base": "other",

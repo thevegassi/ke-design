@@ -1,17 +1,15 @@
 import * as React from 'react';
 
-/**
- * Running header for presentation slides: logo left, URL + section label + folio right.
- */
+/** Running header for every slide except covers: logo left; section, folio and handle pill right. */
 export interface DeckHeaderProps extends React.HTMLAttributes<HTMLDivElement> {
-  /** Running section label, set uppercase, e.g. "Key Distribution Services". */
+  /** Running section label, set uppercase. Optional. */
   section?: string;
-  /** Zero-padded slide number, e.g. "04". */
+  /** Zero-padded slide number, e.g. "04". Optional. */
   folio?: string;
-  /** URL line above the section label. Default "www.keyent.kz"; pass `null` to omit. */
-  url?: string | null;
-  /** Ink colour. White on the navy deck, `var(--ke-oxford-blue)` on white slides. */
-  ink?: string;
+  /** Text in the outlined pill — the URL or an account handle. Default "www.keyent.kz"; `null` omits it. */
+  handle?: string | null;
+  /** Slide ground: `dark` (navy gradient / oxford blue) · `light` (white, lime) · `indigo` (tropical indigo) · `photo` (header over a photo). Default `dark`. */
+  ground?: 'dark' | 'light' | 'indigo' | 'photo';
 }
 export declare function DeckHeader(props: DeckHeaderProps): JSX.Element;
 export default DeckHeader;

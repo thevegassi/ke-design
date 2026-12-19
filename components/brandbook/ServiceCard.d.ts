@@ -15,6 +15,8 @@ export interface ServiceCardProps extends React.HTMLAttributes<HTMLDivElement> {
   labelInk?: string;
   /** Icon colour override. */
   iconColor?: string;
+  /** Multiplier on the 1920-wide page size. Default 1. */
+  scale?: number;
 }
 export declare function ServiceCard(props: ServiceCardProps): JSX.Element;
 export default ServiceCard;

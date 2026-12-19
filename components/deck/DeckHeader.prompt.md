@@ -1,8 +1,10 @@
-Every presentation slide except the cover carries this header.
+The running header on every slide except the cover, 60px from the top and both sides of a 1920×1080 slide.
 
 ```jsx
-<DeckHeader section="Key Distribution Services" folio="04" />
-<DeckHeader ink="var(--ke-oxford-blue)" url="www.keyent.kz" />
+<DeckHeader section="Наши услуги" folio="04" />            // navy gradient slide
+<DeckHeader ground="light" handle="@keyentertainment.kz" />  // white slide
+<DeckHeader ground="photo" />                                // pill over a photo gets a white fill
 ```
 
-Section labels are uppercase Inter Light, folios Inter SemiBold, both 32px. The URL sits above at 24px and 30% opacity. Placed at 60px from the top and both sides of a 1920×1080 slide.
+- Logo 60px tall in the approved pair for the ground: lime mark + white wordmark on dark, navy mark + ink wordmark on white, lime and tropical indigo.
+- Right side: section label (uppercase, 24px, 60% opacity) and folio (SemiBold 24px), both optional, then the `HandlePill`.

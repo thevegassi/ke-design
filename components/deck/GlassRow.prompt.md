@@ -1,4 +1,4 @@
-The deck's workhorse container: a translucent white row on the navy gradient. Use it for service lists, stats and feature pairs — the deck has no bordered or shadowed cards.
+The list row on dark slides: a translucent white row on the navy gradient (on light slides use `ListChip`). Use it for service lists, stats and feature pairs — the deck has no bordered or shadowed cards.
 
 ```jsx
 <GlassRow>Uploading releases to Spotify, Apple Music, YouTube Music, TikTok and other platforms</GlassRow>
