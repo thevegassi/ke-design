@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"ListChip","sourcePath":"components/content/ListChip.jsx"},{"name":"PackageCard","sourcePath":"components/content/PackageCard.jsx"},{"name":"StatTile","sourcePath":"components/content/StatTile.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"5339f95e5765","components/brand/Photo.jsx":"23cd1bf9cbe3","components/brand/TaglineLockup.jsx":"900462368a4c","components/brandbook/ColorSwatch.jsx":"fdc35d23ccb6","components/brandbook/LogoTile.jsx":"036157a74d47","components/brandbook/SectionHeading.jsx":"ef0270db6c85","components/icons/icon-data.js":"fea9885d9f5a","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"959110286b86","components/channel/BannerImage.jsx":"0fe871274ce5","components/content/Button.jsx":"801c71d95869","components/content/HandlePill.jsx":"0dd45883bb66","components/content/ListChip.jsx":"4c596c8256a2","components/content/PackageCard.jsx":"c9161ef00c4f","components/content/StatTile.jsx":"fc5b3cb60d92","components/deck/DeckHeader.jsx":"2e419f7201bc","components/deck/GlassRow.jsx":"b551dbb7f453","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"93b308dcfbdc","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/Tag.jsx":"1edabe9a9630","components/social/MediaFrame.jsx":"075e3f4cb079","components/social/PostFrame.jsx":"77f357104482","slides/DeckSlides.jsx":"9692b30d4eb8","slides/Slides.jsx":"08c3fdf3cf3d","ui_kits/brandbook/Pages.jsx":"351ec25eb52b","ui_kits/formats/Formats.jsx":"a800e32830c0","ui_kits/social/Screens.jsx":"8fafb37648e1","ui_kits/website/Site.jsx":"28dbc0e70200"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"ListChip","sourcePath":"components/content/ListChip.jsx"},{"name":"PackageCard","sourcePath":"components/content/PackageCard.jsx"},{"name":"StatTile","sourcePath":"components/content/StatTile.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"5339f95e5765","components/brand/Photo.jsx":"23cd1bf9cbe3","components/brand/TaglineLockup.jsx":"900462368a4c","components/brandbook/ColorSwatch.jsx":"fdc35d23ccb6","components/brandbook/LogoTile.jsx":"036157a74d47","components/brandbook/SectionHeading.jsx":"ef0270db6c85","components/icons/icon-data.js":"fea9885d9f5a","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"959110286b86","components/channel/BannerImage.jsx":"0fe871274ce5","components/content/Button.jsx":"801c71d95869","components/content/HandlePill.jsx":"5677a5fef415","components/content/ListChip.jsx":"4c596c8256a2","components/content/PackageCard.jsx":"c9161ef00c4f","components/content/StatTile.jsx":"fc5b3cb60d92","components/deck/DeckHeader.jsx":"7d115e9f31f4","components/deck/GlassRow.jsx":"b551dbb7f453","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"93b308dcfbdc","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/Tag.jsx":"1edabe9a9630","components/social/MediaFrame.jsx":"075e3f4cb079","components/social/PostFrame.jsx":"77f357104482","slides/DeckSlides.jsx":"9890a5f7156e","slides/Slides.jsx":"8a072354cf54","ui_kits/brandbook/Pages.jsx":"351ec25eb52b","ui_kits/formats/Formats.jsx":"65759119f1f2","ui_kits/social/Screens.jsx":"df2ca1ebb1fd","ui_kits/website/Site.jsx":"3d305fa1baef"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -1085,7 +1085,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 /* Outlined handle pill from the 2025 deck header: 2px border, 60px tall,
    24px side padding, Nunito Sans Regular 36px at -0.03em. */
 function HandlePill({
-  children = '@keyentertainment.kz',
+  children = '@account',
   color = 'var(--ke-oxford-blue)',
   scale = 1,
   style,
@@ -1369,7 +1369,7 @@ const GROUND = {
 function DeckHeader({
   section,
   folio,
-  handle = 'www.keyent.kz',
+  handle = 'www.site.kz',
   ground = 'dark',
   style,
   ...rest
@@ -1965,7 +1965,7 @@ function MissionSlide({
     }
   }, /*#__PURE__*/React.createElement(DeckHeader, {
     ground: "photo",
-    handle: "@keyentertainment.kz"
+    handle: "@account"
   })), /*#__PURE__*/React.createElement("h2", {
     style: {
       ...deckTitleLight,
@@ -2076,7 +2076,7 @@ function PhotoBandSlide({
     }
   }, /*#__PURE__*/React.createElement(DeckHeader, {
     ground: "light",
-    handle: "@keyentertainment.kz"
+    handle: "@account"
   })), /*#__PURE__*/React.createElement("h2", {
     style: {
       ...deckTitleLight,
@@ -2105,7 +2105,7 @@ function BentoStatsSlide({
     }
   }, /*#__PURE__*/React.createElement(DeckHeader, {
     ground: "indigo",
-    handle: "@keyentertainment.kz"
+    handle: "@account"
   })), /*#__PURE__*/React.createElement("h2", {
     style: {
       ...deckTitleLight,
@@ -2229,7 +2229,7 @@ function CompareSlide({
     }
   }, /*#__PURE__*/React.createElement(DeckHeader, {
     ground: "light",
-    handle: "@keyentertainment.kz"
+    handle: "@account"
   })), /*#__PURE__*/React.createElement("h2", {
     style: {
       ...deckTitleLight,
@@ -2450,7 +2450,7 @@ function TitleSlide({
     height: 60,
     color: "var(--ke-logo-ink)",
     markColor: "var(--ke-oxford-blue)"
-  }), /*#__PURE__*/React.createElement(HandlePill, null, "www.keyent.kz")), /*#__PURE__*/React.createElement("div", {
+  }), /*#__PURE__*/React.createElement(HandlePill, null, "www.site.kz")), /*#__PURE__*/React.createElement("div", {
     style: {
       position: 'absolute',
       left: 60,
@@ -2732,22 +2732,22 @@ function ContactSlide({
 }) {
   const links = [{
     icon: 'TablerIconBrandInstagram',
-    label: '@keymusicompany'
-  }, {
-    icon: 'TablerIconBrandInstagram',
-    label: '@keyentertainment.kz'
-  }, {
-    icon: 'TablerIconBrandTelegram',
-    label: 't.me/keymusickz'
-  }, {
-    icon: 'TablerIconMail',
-    label: 'keymusic@gmail.com'
+    label: '@account'
   }, {
     icon: 'TablerIconBrandYoutube',
-    label: 'Key Entertainment'
+    label: '@channel'
+  }, {
+    icon: 'TablerIconBrandTelegram',
+    label: 't.me/channel'
+  }, {
+    icon: 'TablerIconMail',
+    label: 'name@company.com'
   }, {
     icon: 'TablerIconBrandSpotify',
     label: 'Key Entertainment'
+  }, {
+    icon: 'TablerIconPhoneCall',
+    label: '+7 000 000 00 00'
   }];
   return /*#__PURE__*/React.createElement(Slide, {
     scale: scale
@@ -2799,7 +2799,7 @@ function ContactSlide({
       letterSpacing: 'var(--tracking-deck)',
       color: 'var(--ke-lime)'
     }
-  }, "www.keyent.kz")));
+  }, "www.site.kz")));
 }
 Object.assign(window, {
   Slide,
@@ -3454,7 +3454,7 @@ function VerticalPoster({
       fontSize: 48.484,
       lineHeight: 1.25
     }
-  }, "keyentertainment.kz")));
+  }, "account")));
 }
 
 /* 1920 × 768 wide banner (community cover, site header strip, stage screen). */
@@ -3686,7 +3686,7 @@ function BusinessCardFront({
     }
   }, /*#__PURE__*/React.createElement(IconLine, {
     icon: "TablerIconBrandInstagram"
-  }, "keymusicompany")), /*#__PURE__*/React.createElement("div", {
+  }, "account")), /*#__PURE__*/React.createElement("div", {
     style: {
       position: 'absolute',
       inset: 0,
@@ -3708,7 +3708,7 @@ function BusinessCardFront({
     }
   }, /*#__PURE__*/React.createElement(IconLine, {
     icon: "TablerIconMail"
-  }, "keymusic@gmail.com")));
+  }, "name@company.com")));
 }
 
 /* Business card, back: horizontal logo top, name + role centred, phone and e-mail below. */
@@ -3716,8 +3716,8 @@ function BusinessCardBack({
   show,
   name = 'Имя',
   role = 'CEO',
-  phone = '+7 700 000 00 00',
-  email = 'name@keyent.kz'
+  phone = '+7 000 000 00 00',
+  email = 'name@company.com'
 }) {
   return /*#__PURE__*/React.createElement(Board, {
     w: 600,
@@ -3874,7 +3874,7 @@ function Letterhead({
       ...small,
       textAlign: 'right'
     }
-  }, "\u0422\u041E\u041E \xABKey Entertainment\xBB", /*#__PURE__*/React.createElement("br", null), "\u0433. \u0410\u043B\u043C\u0430\u0442\u044B, \u0430\u0434\u0440\u0435\u0441", /*#__PURE__*/React.createElement("br", null), "keymusic@gmail.com", /*#__PURE__*/React.createElement("br", null), "www.keyent.kz")), /*#__PURE__*/React.createElement("div", {
+  }, "\u0420\u0435\u043A\u0432\u0438\u0437\u0438\u0442\u044B \u043A\u043E\u043C\u043F\u0430\u043D\u0438\u0438", /*#__PURE__*/React.createElement("br", null), "\u0410\u0434\u0440\u0435\u0441", /*#__PURE__*/React.createElement("br", null), "name@company.com", /*#__PURE__*/React.createElement("br", null), "www.site.kz")), /*#__PURE__*/React.createElement("div", {
     style: {
       position: 'absolute',
       left: 118,
@@ -4136,7 +4136,7 @@ function ProfileHeader({
       fontSize: 22,
       color: 'var(--ke-oxford-blue)'
     }
-  }, "keymusicompany"), /*#__PURE__*/React.createElement(Tag, {
+  }, "account"), /*#__PURE__*/React.createElement(Tag, {
     size: 11
   }, "label")), /*#__PURE__*/React.createElement("span", {
     style: {
@@ -4147,12 +4147,12 @@ function ProfileHeader({
       lineHeight: 1.4
     }
   }, "Key Entertainment \u2014 full-cycle independent music label. Distribution at 0%. Booking. Records."), /*#__PURE__*/React.createElement("a", {
-    href: "https://www.keyent.kz",
+    href: "#top",
     style: {
       fontFamily: 'var(--font-body)',
       fontSize: 14
     }
-  }, "www.keyent.kz"), /*#__PURE__*/React.createElement("div", {
+  }, "www.site.kz"), /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'flex',
       gap: 24,
@@ -4234,7 +4234,7 @@ function PostDetail({
     style: {
       fontFamily: 'var(--font-display)'
     }
-  }, "keymusicompany"), " ", p.tag ? `#${p.tag} ` : '', "Out now on all platforms. Distribution by Key Entertainment."));
+  }, "account"), " ", p.tag ? `#${p.tag} ` : '', "Out now on all platforms. Distribution by Key Entertainment."));
 }
 function StoryPlayer({
   onBack
@@ -4827,7 +4827,7 @@ function Releases() {
     }
   }))));
 }
-const CONTACTS = [['TablerIconBrandInstagram', '@keymusicompany'], ['TablerIconBrandInstagram', '@keyentertainment.kz'], ['TablerIconBrandTelegram', 't.me/keymusickz'], ['TablerIconMail', 'keymusic@gmail.com']];
+const CONTACTS = [['TablerIconBrandInstagram', '@account'], ['TablerIconBrandYoutube', '@channel'], ['TablerIconBrandTelegram', 't.me/channel'], ['TablerIconMail', 'name@company.com']];
 function Contacts() {
   return /*#__PURE__*/React.createElement("section", {
     id: "contacts",
@@ -4862,8 +4862,8 @@ function Contacts() {
     }
   }), l)))), /*#__PURE__*/React.createElement("a", {
     className: "ke-contact-url",
-    href: "https://www.keyent.kz"
-  }, "www.keyent.kz")));
+    href: "#top"
+  }, "www.site.kz")));
 }
 function SiteFooter() {
   const w = useWidth();
@@ -4894,7 +4894,7 @@ function SiteFooter() {
   }, /*#__PURE__*/React.createElement(Icon, {
     name: n,
     size: 28
-  })))), /*#__PURE__*/React.createElement("span", null, "\xA9 Key Entertainment \xB7 www.keyent.kz"))));
+  })))), /*#__PURE__*/React.createElement("span", null, "\xA9 Key Entertainment \xB7 www.site.kz"))));
 }
 function Site() {
   return /*#__PURE__*/React.createElement("div", {

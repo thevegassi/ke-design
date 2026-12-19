@@ -1,8 +1,8 @@
 The outlined handle pill that sits top-right in a running header, opposite the logo.
 
 ```jsx
-<HandlePill />                                       // "@keyentertainment.kz", oxford blue
-<HandlePill color="var(--ke-white)">www.keyent.kz</HandlePill>
+<HandlePill />                                       // "@account", oxford blue
+<HandlePill color="var(--ke-white)">www.site.kz</HandlePill>
 <HandlePill scale={0.5} />                           // website header
 ```
 

@@ -1,6 +1,6 @@
 # Key Entertainment — Design System
 
-Brand and product design system for **Key Entertainment** (also styled *Key Music Company*; its studio is *Key Records*), an independent full-cycle music label based in Kazakhstan. Web: `www.keyent.kz`. Instagram: `@keymusicompany`, `@keyentertainment.kz`.
+Brand and product design system for **Key Entertainment** (also styled *Key Music Company*; its studio is *Key Records*), an independent full-cycle music label based in Kazakhstan.
 
 The label describes itself as "a full-cycle independent music label providing all-round support to musicians of every genre", and runs four business lines that all brand work has to serve:
 
@@ -324,7 +324,7 @@ The brandbook's "Носители бренда" chapter (pp.18–22) defines how
 
 **Instagram carousels:**
 5. **Cross-promo intro slide** — logo top-left, headline centred-left, the lime "swipe" pill (`листайте карусель`) directly under the headline, then an illustration.
-6. **Multilingual announcement** — white ground, running header (logo + `www.keyent.kz`) on every slide, small stacked pill badges top-left, one slide of body copy per language (Kazakh, then Russian), bold closing line.
+6. **Multilingual announcement** — white ground, running header (logo + URL) on every slide, small stacked pill badges top-left, one slide of body copy per language (Kazakh, then Russian), bold closing line.
 
 **YouTube thumbnails:**
 - **Photo-scrim** (`MediaFrame`) — solid ground (often `#FEC90C`), full-bleed photo at a 37% scrim, centred logo, lime caption bar along the bottom.
@@ -423,5 +423,6 @@ When a glyph is missing, take it from **Tabler Icons** outline (the official `@t
 - **Font binaries.** The Figma file carries no font files; all four families load from Google Fonts. If the label licenses specific cuts, drop them into `assets/fonts/` and replace `tokens/fonts.css`.
 - **One deck from two.** The English and 2025 Russian decks disagree on typeface, title size and list style; the reconciliation in `slides/README.md` follows the brandbook wherever they conflict. The 2025 deck also puts a white logo on tropical indigo, which is not an approved pair; the templates use the navy mark + ink wordmark.
 - **Not references.** The older general deck and the Key Records decks and price list are not used as references (only their Tabler icons were adopted).
+- **Contacts.** Templates carry placeholders (`@account`, `name@company.com`, `www.site.kz`) — fill in the current ones per artefact.
 - **Photography.** No licensed brand photography ships with this repo — `assets/images/photo-placeholder.svg` stands in. Use the label's own artist, studio and concert photos.
 - **Website.** No website exists in the source; `ui_kits/website/` is composed from the source's slide layouts and should be read as the brand applied to the web, not as an existing site.

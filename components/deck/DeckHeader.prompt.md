@@ -2,7 +2,7 @@ The running header on every slide except the cover, 60px from the top and both s
 
 ```jsx
 <DeckHeader section="Наши услуги" folio="04" />            // navy gradient slide
-<DeckHeader ground="light" handle="@keyentertainment.kz" />  // white slide
+<DeckHeader ground="light" handle="@account" />  // white slide
 <DeckHeader ground="photo" />                                // pill over a photo gets a white fill
 ```
 

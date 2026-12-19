@@ -35,7 +35,7 @@ function VerticalPoster({ show }) {
       <TaglineLockup size={116.747} style={{ position: 'absolute', left: 136.6, top: 600 }} />
       <div style={{ position: 'absolute', left: 0, right: 0, top: 1547.53, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 24, color: 'var(--ke-white)' }}>
         <Icon name="TablerIconBrandInstagram" size={65.907} style={{ color: 'var(--ke-lime)' }} />
-        <span style={{ fontFamily: 'var(--font-display)', fontSize: 48.484, lineHeight: 1.25 }}>keyentertainment.kz</span>
+        <span style={{ fontFamily: 'var(--font-display)', fontSize: 48.484, lineHeight: 1.25 }}>account</span>
       </div>
     </Board>
   );
@@ -119,15 +119,15 @@ function BusinessCardFront({ show }) {
   return (
     <Board w={600} h={1080} show={show} label="Business card 50 × 90 mm · front">
       <Pattern2 file="pattern-2-lavender.svg" style={{ backgroundSize: '57.528px 28.764px', opacity: 0.8 }} />
-      <div style={{ position: 'absolute', top: 96, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}><IconLine icon="TablerIconBrandInstagram">keymusicompany</IconLine></div>
+      <div style={{ position: 'absolute', top: 96, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}><IconLine icon="TablerIconBrandInstagram">account</IconLine></div>
       <div style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center' }}><Logo variant="mark" height={210} color="var(--ke-oxford-blue)" /></div>
-      <div style={{ position: 'absolute', bottom: 96, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}><IconLine icon="TablerIconMail">keymusic@gmail.com</IconLine></div>
+      <div style={{ position: 'absolute', bottom: 96, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}><IconLine icon="TablerIconMail">name@company.com</IconLine></div>
     </Board>
   );
 }
 
 /* Business card, back: horizontal logo top, name + role centred, phone and e-mail below. */
-function BusinessCardBack({ show, name = 'Имя', role = 'CEO', phone = '+7 700 000 00 00', email = 'name@keyent.kz' }) {
+function BusinessCardBack({ show, name = 'Имя', role = 'CEO', phone = '+7 000 000 00 00', email = 'name@company.com' }) {
   return (
     <Board w={600} h={1080} show={show} label="Business card 50 × 90 mm · back">
       <div style={{ position: 'absolute', top: 84, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}><Logo height={60} color="var(--ke-logo-ink)" markColor="var(--ke-oxford-blue)" /></div>
@@ -165,7 +165,7 @@ function Letterhead({ show }) {
       <div aria-hidden="true" style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 210, background: 'url(../../assets/patterns/pattern-2-lavender.svg) 0 0 / 57.528px 28.764px repeat' }} />
       <div style={{ position: 'absolute', left: 118, right: 118, top: 110, display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
         <Logo height={64} color="var(--ke-logo-ink)" markColor="var(--ke-oxford-blue)" />
-        <div style={{ ...small, textAlign: 'right' }}>ТОО «Key Entertainment»<br />г. Алматы, адрес<br />keymusic@gmail.com<br />www.keyent.kz</div>
+        <div style={{ ...small, textAlign: 'right' }}>Реквизиты компании<br />Адрес<br />name@company.com<br />www.site.kz</div>
       </div>
       <div style={{ position: 'absolute', left: 118, right: 118, top: 214, height: 1, background: 'rgba(12,35,80,.15)' }} />
       <div style={{ position: 'absolute', left: 118, right: 118, top: 300, ...printText, color: 'var(--ke-near-black)' }}>

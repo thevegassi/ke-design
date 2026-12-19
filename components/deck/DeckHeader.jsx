@@ -11,7 +11,7 @@ const GROUND = {
   indigo: { ink: 'var(--ke-white)', word: 'var(--ke-logo-ink)', mark: 'var(--ke-oxford-blue)' },
   photo: { ink: 'var(--ke-oxford-blue)', word: 'var(--ke-logo-ink)', mark: 'var(--ke-oxford-blue)', pill: 'var(--ke-white)' },
 };
-export function DeckHeader({ section, folio, handle = 'www.keyent.kz', ground = 'dark', style, ...rest }) {
+export function DeckHeader({ section, folio, handle = 'www.site.kz', ground = 'dark', style, ...rest }) {
   const g = GROUND[ground];
   const t = { fontFamily: 'var(--font-deck)', letterSpacing: 'var(--tracking-deck)', lineHeight: 1, fontSize: 24, color: g.ink };
   return (

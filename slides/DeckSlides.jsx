@@ -22,7 +22,7 @@ function MissionSlide({ scale = 1 }) {
   return (
     <Canvas scale={scale}>
       <Photo src={DECK_PHOTO} treatment="duotone" style={{ position: 'absolute', right: 0, top: 0, width: 960, height: 1080 }} />
-      <div style={{ position: 'absolute', left: 60, top: 60, width: 1800 }}><DeckHeader ground="photo" handle="@keyentertainment.kz" /></div>
+      <div style={{ position: 'absolute', left: 60, top: 60, width: 1800 }}><DeckHeader ground="photo" handle="@account" /></div>
       <h2 style={{ ...deckTitleLight, color: 'var(--ke-oxford-blue)', width: 840 }}>Наша миссия</h2>
       <p style={{ ...deckBodyLight, position: 'absolute', left: 60, top: 300, width: 840, color: 'var(--ke-oxford-blue)' }}>Мы создаём не просто артистов —<br />мы создаём бренды.</p>
       <div style={{ position: 'absolute', left: 60, bottom: 60, width: 840, display: 'flex', flexDirection: 'column', gap: 30 }}>
@@ -48,7 +48,7 @@ function PhotoBandSlide({ scale = 1 }) {
           <p style={deckBodyLight}>Наша цель — повышать ценность и капитализацию бренда артиста.</p>
         </div>
       </Photo>
-      <div style={{ position: 'absolute', left: 60, top: 60, width: 1800 }}><DeckHeader ground="light" handle="@keyentertainment.kz" /></div>
+      <div style={{ position: 'absolute', left: 60, top: 60, width: 1800 }}><DeckHeader ground="light" handle="@account" /></div>
       <h2 style={{ ...deckTitleLight, color: 'var(--ke-oxford-blue)', width: 1800 }}>Кто мы и зачем мы нужны</h2>
     </Canvas>
   );
@@ -59,7 +59,7 @@ function BentoStatsSlide({ scale = 1, stats = [['30 000 000+', 'прослуши
   const pos = [[0, 316, 694], [694 + 16, 316, 404, '0 30px 0 0'], [0, 706, 442], [442 + 16, 706, 616]];
   return (
     <Canvas scale={scale} background="var(--ke-tropical-indigo)">
-      <div style={{ position: 'absolute', left: 60, top: 60, width: 1800 }}><DeckHeader ground="indigo" handle="@keyentertainment.kz" /></div>
+      <div style={{ position: 'absolute', left: 60, top: 60, width: 1800 }}><DeckHeader ground="indigo" handle="@account" /></div>
       <h2 style={{ ...deckTitleLight, color: 'var(--ke-white)', width: 1800 }}>Key Entertainment в цифрах</h2>
       {stats.map(([v, l], i) => <StatTile key={i} value={v} label={l} radius={pos[i][3] ?? 0} style={{ position: 'absolute', left: pos[i][0], top: pos[i][1], width: pos[i][2], height: 374 }} />)}
       <div style={{ position: 'absolute', left: 1118, top: 316, width: 742, height: 810, borderRadius: 30, background: 'var(--ke-periwinkle)', padding: 40, boxSizing: 'border-box', display: 'flex', flexDirection: 'column', gap: 40, overflow: 'hidden' }}>
@@ -83,7 +83,7 @@ function CompareSlide({ scale = 1, title = 'Системный PR', left = ['Ч�
   );
   return (
     <Canvas scale={scale}>
-      <div style={{ position: 'absolute', left: 60, top: 60, width: 1800 }}><DeckHeader ground="light" handle="@keyentertainment.kz" /></div>
+      <div style={{ position: 'absolute', left: 60, top: 60, width: 1800 }}><DeckHeader ground="light" handle="@account" /></div>
       <h2 style={{ ...deckTitleLight, color: 'var(--ke-oxford-blue)', width: 1800 }}>{title}</h2>
       <Card head={left} items={left[2]} bg="var(--ke-blue-50)" chip="var(--ke-blue-100)" x={60} />
       <Card head={right} items={right[2]} bg="var(--ke-blue-100)" chip="var(--ke-blue-50)" x={970} />

@@ -29,7 +29,7 @@ function TitleSlide({ scale = 1 }) {
     <Slide theme="light" scale={scale} pattern={false}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <Logo height={60} color="var(--ke-logo-ink)" markColor="var(--ke-oxford-blue)" />
-        <HandlePill>www.keyent.kz</HandlePill>
+        <HandlePill>www.site.kz</HandlePill>
       </div>
       <div style={{ position: 'absolute', left: 60, top: 170, width: 1800, height: 339, opacity: 0.2, overflow: 'hidden' }}>
         <img src="../assets/patterns/pattern-3-navy.svg" alt="" style={{ width: 1800 }} />
@@ -135,12 +135,12 @@ function StatementSlide({ scale = 1, children = 'Distribution at 0%. Every strea
 /* 07 — Contact. Tabler brand glyphs + outlined pills. */
 function ContactSlide({ scale = 1 }) {
   const links = [
-    { icon: 'TablerIconBrandInstagram', label: '@keymusicompany' },
-    { icon: 'TablerIconBrandInstagram', label: '@keyentertainment.kz' },
-    { icon: 'TablerIconBrandTelegram', label: 't.me/keymusickz' },
-    { icon: 'TablerIconMail', label: 'keymusic@gmail.com' },
-    { icon: 'TablerIconBrandYoutube', label: 'Key Entertainment' },
+    { icon: 'TablerIconBrandInstagram', label: '@account' },
+    { icon: 'TablerIconBrandYoutube', label: '@channel' },
+    { icon: 'TablerIconBrandTelegram', label: 't.me/channel' },
+    { icon: 'TablerIconMail', label: 'name@company.com' },
     { icon: 'TablerIconBrandSpotify', label: 'Key Entertainment' },
+    { icon: 'TablerIconPhoneCall', label: '+7 000 000 00 00' },
   ];
   return (
     <Slide scale={scale}>
@@ -155,7 +155,7 @@ function ContactSlide({ scale = 1 }) {
             </div>
           ))}
         </div>
-        <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 300, fontSize: 60, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-lime)' }}>www.keyent.kz</span>
+        <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 300, fontSize: 60, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-lime)' }}>www.site.kz</span>
       </div>
     </Slide>
   );

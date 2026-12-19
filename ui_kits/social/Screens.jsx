@@ -51,13 +51,13 @@ function ProfileHeader({ onOpenStories }) {
       </button>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
         <div style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
-          <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 22, color: 'var(--ke-oxford-blue)' }}>keymusicompany</span>
+          <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 22, color: 'var(--ke-oxford-blue)' }}>account</span>
           <Tag size={11}>label</Tag>
         </div>
         <span style={{ fontFamily: 'var(--font-body)', fontSize: 14, color: 'var(--ke-ink)', maxWidth: 380, lineHeight: 1.4 }}>
           Key Entertainment — full-cycle independent music label. Distribution at 0%. Booking. Records.
         </span>
-        <a href="https://www.keyent.kz" style={{ fontFamily: 'var(--font-body)', fontSize: 14 }}>www.keyent.kz</a>
+        <a href="#top" style={{ fontFamily: 'var(--font-body)', fontSize: 14 }}>www.site.kz</a>
         <div style={{ display: 'flex', gap: 24, marginTop: 4, fontFamily: 'var(--font-display)', fontSize: 13, color: 'var(--text-muted)' }}>
           <span><b style={{ color: 'var(--ke-oxford-blue)' }}>132</b> posts</span>
           <span><b style={{ color: 'var(--ke-oxford-blue)' }}>18.4k</b> followers</span>
@@ -91,7 +91,7 @@ function PostDetail({ index, onBack }) {
       <button onClick={onBack} style={btn}>← back to feed</button>
       <Post p={p} scale={0.62} />
       <div style={{ maxWidth: 670, fontFamily: 'var(--font-body)', fontSize: 15, lineHeight: 1.45, color: 'var(--ke-ink)' }}>
-        <b style={{ fontFamily: 'var(--font-display)' }}>keymusicompany</b> {p.tag ? `#${p.tag} ` : ''}Out now on all platforms. Distribution by Key Entertainment.
+        <b style={{ fontFamily: 'var(--font-display)' }}>account</b> {p.tag ? `#${p.tag} ` : ''}Out now on all platforms. Distribution by Key Entertainment.
       </div>
     </div>
   );

@@ -168,10 +168,10 @@ function Releases() {
 }
 
 const CONTACTS = [
-  ['TablerIconBrandInstagram', '@keymusicompany'],
-  ['TablerIconBrandInstagram', '@keyentertainment.kz'],
-  ['TablerIconBrandTelegram', 't.me/keymusickz'],
-  ['TablerIconMail', 'keymusic@gmail.com'],
+  ['TablerIconBrandInstagram', '@account'],
+  ['TablerIconBrandYoutube', '@channel'],
+  ['TablerIconBrandTelegram', 't.me/channel'],
+  ['TablerIconMail', 'name@company.com'],
 ];
 function Contacts() {
   return (
@@ -185,7 +185,7 @@ function Contacts() {
             </GlassRow>
           ))}
         </div>
-        <a className="ke-contact-url" href="https://www.keyent.kz">www.keyent.kz</a>
+        <a className="ke-contact-url" href="#top">www.site.kz</a>
       </div>
     </section>
   );
@@ -203,7 +203,7 @@ function SiteFooter() {
         </div>
         <div className="ke-footer-bottom">
           <div className="ke-socials">{['TablerIconBrandInstagram', 'TablerIconBrandYoutube', 'TablerIconBrandTiktok', 'TablerIconBrandTelegram', 'TablerIconBrandVk'].map((n) => <a key={n} href="#top" aria-label={n.replace('TablerIconBrand', '')}><Icon name={n} size={28} /></a>)}</div>
-          <span>© Key Entertainment · www.keyent.kz</span>
+          <span>© Key Entertainment · www.site.kz</span>
         </div>
       </div>
     </footer>
