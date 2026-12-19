@@ -50,6 +50,19 @@ Out of scope, present in the file but not built: `vk` and its UI-chrome pages (s
 | `templates/pitch-deck/` | Copyable four-slide pitch-deck starting point |
 | `SKILL.md` | Agent-skill entry point |
 
+## Using this as a Claude skill
+
+This repository doubles as a Claude Code / claude.ai **skill**. Two ways to install it:
+
+1. **Account-wide** — package it and upload it under claude.ai Settings → Skills → Add (accepts a `.md`, `.zip` or `.skill` file). Once installed, it's available in every session on the account, regardless of which project is open. This is the right choice for anyone who regularly designs for Key Entertainment across different repos.
+2. **Per project or per machine, straight from a clone of this repo** — copy (or `git clone`) this repository's contents into:
+   - `.claude/skills/key-entertainment-design/` inside a specific project, to make it available only in that project, or
+   - `~/.claude/skills/key-entertainment-design/` on a given machine, to make it available in every project there.
+
+   Either way, the folder name becomes the skill's invocation name; keep it as `key-entertainment-design` to match `SKILL.md`'s own `name` field. No build step — it's used as-is.
+
+There is no "install directly from a GitHub URL" option in the claude.ai Skills UI at the time of writing; option 2 above is the closest equivalent for anyone working from this repo rather than through an account upload.
+
 ## Components
 
 > **Coverage statement (read before filing a coverage bug).** The automated check reports "35 component families, 12 implemented". That gap is intentional and permanent. 23 of the 35 families are **VK's own product interface** — VK-blue `#2A5885` link rows reading "Моя страница", VK's teal-to-blue gradient avatar circles, VK's `likes_24` counters, VK's bottom nav — imported into the file to mock up how Key Entertainment's page looks *inside VK*. They sit on the `vk` and `key-records` pages, outside the 220 frames scoped for this import, and they are not Key Entertainment's design language. They will not be built here. The full list, with reasons, is in "Deliberately not built" below.
