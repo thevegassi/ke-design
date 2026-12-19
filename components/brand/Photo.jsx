@@ -4,7 +4,7 @@ import React from 'react';
    `scrim-soft` = 37% (thumbnails), `duotone` = #0C2350 in mix-blend-mode:color,
    `blur-scrim` = 8px blur + 50% black (logo on photo). `fade` adds the navy
    top fade used behind headlines on duotone photos.
-   `mono` = the English deck's light cobalt monotone: the photo in greyscale
+   `mono` = light cobalt monotone: the photo in greyscale
    with #0C2350 in mix-blend-mode:color — whites stay white, shadows
    go navy, full tonal range (bands under a title, photo mosaics).
    `lime` = the same in lime (#D3FF33 in mix-blend-mode:color over greyscale):

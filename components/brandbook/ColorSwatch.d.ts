@@ -4,7 +4,7 @@ import * as React from 'react';
 export interface ColorSwatchProps extends React.HTMLAttributes<HTMLDivElement> {
   /** Hex value — also the panel's fill and its headline text. */
   hex: string;
-  /** Colour name as written in the brand file, e.g. "lime", "tropical indigo", "oxford blue". */
+  /** Colour name, e.g. "lime", "tropical indigo", "oxford blue". */
   name: string;
   /** CMYK build, space-separated, e.g. "17 0 80 0". */
   cmyk: string;

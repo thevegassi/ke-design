@@ -1,7 +1,7 @@
 import * as React from 'react';
 
 /**
- * The Key Entertainment logo, as locked in the brand file.
+ * The Key Entertainment logo.
  */
 export interface LogoProps extends React.SVGProps<SVGSVGElement> {
   /** `full` = horizontal lockup. `stacked` = mark centred over KEY / ENTERTAINMENT. `mark` = compact mark only. Default `full`. */

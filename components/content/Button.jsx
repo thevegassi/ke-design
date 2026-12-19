@@ -1,8 +1,7 @@
 import React from 'react';
 
-/* Pill button. `primary` = lime ground, near-black SemiBold ink (the studio
-   deck's department tag); `outline` = 2px inset border in currentColor (the
-   handle pill); `dark` = oxford-blue ground, white ink. Hover shifts the
+/* Pill button. `primary` = lime ground, near-black SemiBold ink; `outline` =
+   2px inset border in currentColor; `dark` = oxford-blue ground, white ink. Hover shifts the
    ground one step, press darkens it; colour transitions only. */
 const V = {
   primary: { bg: 'var(--ke-lime)', hover: 'var(--ke-lime-bright)', press: 'var(--ke-lime-deep)', ink: 'var(--ke-near-black)', ring: 'none' },

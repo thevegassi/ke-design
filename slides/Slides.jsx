@@ -23,7 +23,7 @@ function Slide({ theme = 'deck', children, scale = 1, pattern = true }) {
 const deckTitle = { textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 800, fontSize: 80, lineHeight: 1, letterSpacing: 'var(--tracking-deck)', textTransform: 'uppercase', color: 'var(--ke-lime)', margin: 0 };
 const deckBody = { textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 400, fontSize: 32, lineHeight: 1.1, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-white)', margin: 0 };
 
-/* 01 — Cover. Oversized KEY / ENTERTAINMENT set in Inter Bold at 233px. */
+/* 01 — Cover. Oversized KEY / ENTERTAINMENT in Nunito Sans Bold at 233px. */
 function TitleSlide({ scale = 1 }) {
   return (
     <Slide theme="light" scale={scale} pattern={false}>
@@ -58,7 +58,7 @@ function ChapterSlide({ scale = 1, number = '01', title = 'Key Distribution', bl
   );
 }
 
-/* 03 — List slide. The deck's default content page: lime title + glass rows. */
+/* 03 — List slide. The default content page: lime title + glass rows. */
 function ListSlide({ scale = 1, section = 'Key Distribution Services', folio = '04', title = 'Our services include:', full = [], pairs = [] }) {
   return (
     <Slide scale={scale}>
@@ -79,7 +79,7 @@ function ListSlide({ scale = 1, section = 'Key Distribution Services', folio = '
   );
 }
 
-/* 04 — Services grid. Huge-icon solid glyph per business line, on glass panels. */
+/* 04 — Services grid. Huge-icon solid glyph per service, on glass panels. */
 function ServicesSlide({ scale = 1, title = 'What we do', items = [] }) {
   return (
     <Slide scale={scale}>
@@ -122,7 +122,7 @@ function StatSlide({ scale = 1, title = 'Key in numbers', stats = [], side }) {
 }
 
 /* Comparison. Two columns, each an icon + two-line heading over rows
-   (replaces the 2025 deck's pastel cards). `ground="light"`: white slide,
+   `ground="light"`: white slide,
    oxford-blue icons and headings, solid oxford-blue rows. */
 function CompareSlide({ scale = 1, ground = 'dark', section = 'PR', folio = '07', title = 'Системный PR', left = { icon: 'HugeIconUserSolidUser', head: ['Что делает', 'PR менеджер'], items: ['контролирует повестку', 'управляет инфоповодами', 'формирует репутацию артиста'] }, right = { icon: 'HugeIconCommunicationSolidBroadcast', head: ['Зачем', 'это нужно'], items: ['кризис превращается в рост', 'репутация работает как капитал', 'интерес к артисту поддерживается даже без релизов'] } }) {
   const light = ground === 'light';

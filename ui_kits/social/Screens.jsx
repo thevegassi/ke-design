@@ -5,7 +5,7 @@ const IMG = '../../assets/images/photo-placeholder.svg';
 const PORTRAIT = '../../assets/images/photo-placeholder.svg';
 
 // Posts, stories and thumbnails live in Posts.jsx (SOCIAL_POSTS, SOCIAL_STORIES).
-/* The icon-badge post: one glyph blown up inside a ring, exactly as the file draws it. */
+/* The icon-badge post: one glyph blown up inside a ring. */
 function IconPost({ icon, background, ring, scale = 1 }) {
   return (
     <div style={{ width: 1080 * scale, height: 1080 * scale, flexShrink: 0 }}>

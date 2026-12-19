@@ -15,7 +15,7 @@
   --border-diagram-w:0.786px; /* @kind other */
   --border-pill:2px solid currentColor; /* @kind other */
 
-  /* Device mock shadow, verbatim from brandbook slide 15 */
+  /* Object mock-up shadow */
   --shadow-device:389px 271px 133px rgba(0,0,0,0),249px 173px 121px rgba(0,0,0,.01),140px 98px 102px rgba(0,0,0,.05),62px 43px 76px rgba(0,0,0,.09),16px 11px 42px rgba(0,0,0,.1);
   --shadow-none:none;
 
@@ -30,8 +30,7 @@
   --photo-duotone-fade:linear-gradient(180deg,#0C2350 0%,rgba(12,35,80,0) 357px); /* @kind color */
   --photo-blur:8px; /* @kind other */
 
-  /* Motion — the source is a static brand file; these are the house defaults
-     for interactive work: short, flat, no bounce. */
+  /* Motion — short, flat, no bounce. */
   --ease-standard:cubic-bezier(.2,0,.2,1); /* @kind other */
   --dur-fast:120ms; /* @kind other */
   --dur-base:180ms; /* @kind other */

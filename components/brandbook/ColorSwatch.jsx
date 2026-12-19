@@ -1,6 +1,6 @@
 import React from 'react';
 
-/* Colour specimen panel from brandbook p.04: 54px radius, 60px padding,
+/* Colour specimen panel: 54px radius, 60px padding,
    hex at 72px Bold, name at 32px Regular @50%, CMYK/RGB flush right. */
 export function ColorSwatch({ hex, name, cmyk, rgb, ink = '#FFFFFF', hexInk = 'var(--ke-oxford-blue)', height = 707, style, ...rest }) {
   return (

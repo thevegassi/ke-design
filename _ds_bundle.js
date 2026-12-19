@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassPanel","sourcePath":"components/deck/GlassPanel.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"NavyCard","sourcePath":"components/deck/NavyCard.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"HighlightTitle","sourcePath":"components/social/HighlightTitle.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"OutlineText","sourcePath":"components/social/OutlineText.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"},{"name":"Sticker","sourcePath":"components/social/Sticker.jsx"},{"name":"Swash","sourcePath":"components/social/Swash.jsx"},{"name":"Ticker","sourcePath":"components/social/Ticker.jsx"},{"name":"VinylMockup","sourcePath":"components/social/VinylMockup.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"c81f5f053ab5","components/brand/Photo.jsx":"3a760fe03c64","components/brand/TaglineLockup.jsx":"71e3b4233a24","components/brandbook/ColorSwatch.jsx":"238fdc4bc333","components/brandbook/LogoTile.jsx":"036157a74d47","components/brandbook/SectionHeading.jsx":"9b663e126174","components/icons/icon-data.js":"fea9885d9f5a","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"2a9a8befdbcc","components/channel/BannerImage.jsx":"95d89d2c2be0","components/content/Button.jsx":"516476e056f3","components/content/HandlePill.jsx":"0ac43cfceaca","components/deck/DeckHeader.jsx":"6ea579794cbc","components/deck/GlassPanel.jsx":"514a4ae673c5","components/deck/GlassRow.jsx":"a3b60d305533","components/deck/NavyCard.jsx":"fcd0b86839d2","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"e53a78b3b3cf","components/social/HighlightTitle.jsx":"734732998355","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/Tag.jsx":"9b78da4d034e","components/social/MediaFrame.jsx":"8cdd389ae5f3","components/social/OutlineText.jsx":"dded096629c2","components/social/PostFrame.jsx":"b942bf404e86","components/social/Sticker.jsx":"1deee41fea28","components/social/Swash.jsx":"e1c3043a3dd5","components/social/Ticker.jsx":"a0762bbe813b","components/social/VinylMockup.jsx":"d5adac0a1101","slides/DeckSlides.jsx":"4f41f45b676a","slides/Slides.jsx":"8bde25ac9c7e","ui_kits/brandbook/Pages.jsx":"4f036dd22574","ui_kits/formats/Formats.jsx":"6c372acb82b6","ui_kits/social/Posts.jsx":"1578d01ab702","ui_kits/social/Screens.jsx":"1ab95d723e77","ui_kits/website/Site.jsx":"0f61a9972883"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassPanel","sourcePath":"components/deck/GlassPanel.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"NavyCard","sourcePath":"components/deck/NavyCard.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"HighlightTitle","sourcePath":"components/social/HighlightTitle.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"OutlineText","sourcePath":"components/social/OutlineText.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"},{"name":"Sticker","sourcePath":"components/social/Sticker.jsx"},{"name":"Swash","sourcePath":"components/social/Swash.jsx"},{"name":"Ticker","sourcePath":"components/social/Ticker.jsx"},{"name":"VinylMockup","sourcePath":"components/social/VinylMockup.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"c81f5f053ab5","components/brand/Photo.jsx":"0cbcaf0a6920","components/brand/TaglineLockup.jsx":"71e3b4233a24","components/brandbook/ColorSwatch.jsx":"d3d5cafe53f7","components/brandbook/LogoTile.jsx":"25ae1ca73765","components/brandbook/SectionHeading.jsx":"9b663e126174","components/icons/icon-data.js":"491bc4f9b757","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"2a9a8befdbcc","components/channel/BannerImage.jsx":"74e246956bb2","components/content/Button.jsx":"7addd4ed1418","components/content/HandlePill.jsx":"75cb5d63a09f","components/deck/DeckHeader.jsx":"6ea579794cbc","components/deck/GlassPanel.jsx":"32a8d1d2f7fd","components/deck/GlassRow.jsx":"d34e491a5dc9","components/deck/NavyCard.jsx":"3b8e42283ef9","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"e53a78b3b3cf","components/social/HighlightTitle.jsx":"734732998355","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/Tag.jsx":"5e51cda33fd9","components/social/MediaFrame.jsx":"8cdd389ae5f3","components/social/OutlineText.jsx":"dded096629c2","components/social/PostFrame.jsx":"b942bf404e86","components/social/Sticker.jsx":"1deee41fea28","components/social/Swash.jsx":"e1c3043a3dd5","components/social/Ticker.jsx":"a0762bbe813b","components/social/VinylMockup.jsx":"d5adac0a1101","slides/DeckSlides.jsx":"f076d48a7403","slides/Slides.jsx":"91880e8ccca5","ui_kits/brandbook/Pages.jsx":"4f036dd22574","ui_kits/formats/Formats.jsx":"57d9b2a90e8c","ui_kits/social/Posts.jsx":"18966a494f63","ui_kits/social/Screens.jsx":"922ecdf7e74c","ui_kits/website/Site.jsx":"a7ce56714466"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -150,7 +150,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
    `scrim-soft` = 37% (thumbnails), `duotone` = #0C2350 in mix-blend-mode:color,
    `blur-scrim` = 8px blur + 50% black (logo on photo). `fade` adds the navy
    top fade used behind headlines on duotone photos.
-   `mono` = the English deck's light cobalt monotone: the photo in greyscale
+   `mono` = light cobalt monotone: the photo in greyscale
    with #0C2350 in mix-blend-mode:color — whites stay white, shadows
    go navy, full tonal range (bands under a title, photo mosaics).
    `lime` = the same in lime (#D3FF33 in mix-blend-mode:color over greyscale):
@@ -279,7 +279,7 @@ Object.assign(__ds_scope, { TaglineLockup, __ds_default_components_brand_Tagline
 // components/brandbook/ColorSwatch.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-/* Colour specimen panel from brandbook p.04: 54px radius, 60px padding,
+/* Colour specimen panel: 54px radius, 60px padding,
    hex at 72px Bold, name at 32px Regular @50%, CMYK/RGB flush right. */
 function ColorSwatch({
   hex,
@@ -369,8 +369,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 const {
   Logo
 } = __ds_scope;
-/* The logo colour-combination tile from brandbook p.05 and the alternate-version
-   page: 40px radius (30px for the outlined variant), 40px padding, logo centred. */
+/* Logo-on-ground specimen tile: 40px radius (30px for the outlined variant), 40px padding, logo centred. */
 function LogoTile({
   background = 'var(--ke-oxford-blue)',
   ink = 'var(--ke-white)',
@@ -472,7 +471,7 @@ Object.assign(__ds_scope, { SectionHeading, __ds_default_components_brandbook_Se
 // components/icons/icon-data.js
 try { (() => {
 // Icon set — 80 glyphs as { viewBox, body } SVG-markup entries: Tabler outline, Huge-icons solid
-// and platform glyphs from the brand file; the stroked Tabler entries come from @tabler/icons 3.31.0 (MIT). Render via Icon.jsx
+// and platform glyphs; the stroked Tabler entries come from @tabler/icons 3.31.0 (MIT). Render via Icon.jsx
 // (<Icon name="Arrow16" />), or consume the path data directly.
 const __default = {
   "Arrow16": {
@@ -909,7 +908,7 @@ const {
   Logo
 } = __ds_scope;
 /* Channel-art canvas with the platform's published safe areas overlaid.
-   Geometry from the source file's "Banner image" guide symbol:
+   Safe areas:
    2560×1440 canvas · 1546×423 mobile safe · 1855×423 tablet safe ·
    2560×423 desktop safe · 2560×1440 TV-only bleed. */
 const AREAS = [{
@@ -1031,9 +1030,8 @@ Object.assign(__ds_scope, { BannerImage, __ds_default_components_channel_BannerI
 // components/content/Button.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-/* Pill button. `primary` = lime ground, near-black SemiBold ink (the studio
-   deck's department tag); `outline` = 2px inset border in currentColor (the
-   handle pill); `dark` = oxford-blue ground, white ink. Hover shifts the
+/* Pill button. `primary` = lime ground, near-black SemiBold ink; `outline` =
+   2px inset border in currentColor; `dark` = oxford-blue ground, white ink. Hover shifts the
    ground one step, press darkens it; colour transitions only. */
 const V = {
   primary: {
@@ -1107,7 +1105,7 @@ Object.assign(__ds_scope, { Button, __ds_default_components_content_Button: Butt
 // components/content/HandlePill.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-/* Outlined handle pill from the 2025 deck header: 2px border, 60px tall,
+/* Outlined handle pill for running headers: 2px border, 60px tall,
    24px side padding, Nunito Sans Regular 36px at -0.03em. */
 function HandlePill({
   children = '@account',
@@ -1240,7 +1238,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 const {
   Icon
 } = __ds_scope;
-/* Glass tile on a dark ground (English deck: services and numbers slides).
+/* Glass tile on a dark ground (services, figures, packages).
    16px radius, rgba(255,255,255,.05) fill, 40px padding, 24px gap. Content,
    top to bottom, all optional: a lime icon (64px), a lime figure (Bold 130 /
    0.9, hero tracking), a title (SemiBold 40, lime or white), body copy and a
@@ -1354,10 +1352,9 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
    30px padding, Nunito Sans Regular 32px / 1.1 at the deck tracking. The only
    list style of the system. `caption` adds a second, 60%-opacity line (e.g. an
    audience and its benefit). `ground="light"` is the same row on a white
-   ground: a solid oxford-blue fill (the 2025 deck's white slides, re-set in the
-   brand's core colours). `ground="lime"`: a #DEFF66 row with oxford-blue type
+   ground: a solid oxford-blue fill. `ground="lime"`: a #DEFF66 row with oxford-blue type
    on a pale-lime panel. `variant="outline"`: no fill, a 2px white 60% outline
-   (2025 deck, on navy panels next to a photo). */
+   (on navy panels next to a photo). */
 function GlassRow({
   children,
   caption,
@@ -1415,7 +1412,7 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 const {
   Icon
 } = __ds_scope;
-/* Navy card on a white ground (English deck "Who we are" slide): 30px radius,
+/* Navy card on a white ground: 30px radius,
    the deck gradient with the tiled-mark watermark at 12% and a soft lime glow,
    60px padding. Lime ExtraBold uppercase title (48px), white body (32px), an
    optional large lime Huge-icons glyph (240px) in the right or bottom-right
@@ -1747,9 +1744,8 @@ Object.assign(__ds_scope, { IconBadgePost, __ds_default_components_social_IconBa
 // components/social/Tag.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-/* Lime pill tag from the social templates, and the outlined URL pill from the
-   deck header. Fully rounded; type is Nunito Sans SemiBold on lime, Inter Light
-   in the outlined deck variant. */
+/* Lime pill tag for social artwork, and an outlined URL pill. Fully rounded;
+   Nunito Sans SemiBold on lime, Nunito Sans Light in the outlined variant. */
 function Tag({
   children,
   variant = 'accent',
@@ -2381,7 +2377,7 @@ const deckBodyLight = {
   margin: 0
 };
 
-/* Mission (2025 deck layout in core colours): white text half with oxford-blue
+/* Mission: white text half with oxford-blue
    rows, duotone photo half. */
 function MissionSlide({
   scale = 1
@@ -2523,7 +2519,7 @@ function PhotoBandSlide({
   }, "\u041A\u0442\u043E \u043C\u044B \u0438 \u0437\u0430\u0447\u0435\u043C \u043C\u044B \u043D\u0443\u0436\u043D\u044B"));
 }
 
-/* Who we are (English deck, white): title and intro top-left, then a bento of
+/* Who we are (white): title and intro top-left, then a bento of
    navy cards bleeding off the right and bottom edges. */
 function AboutSlide({
   scale = 1,
@@ -2597,7 +2593,7 @@ function AboutSlide({
   }, history));
 }
 
-/* Section intro (English deck, white): title, two-column intro, then a
+/* Section intro (white): title, two-column intro, then a
    full-bleed `mono` photo band filling the lower half. */
 function PhotoIntroSlide({
   scale = 1,
@@ -2660,7 +2656,7 @@ function PhotoIntroSlide({
   }));
 }
 
-/* Audience page (English deck, white): a light card with an icon tile,
+/* Audience page (white): a light card with an icon tile,
    heading, oxford-blue chips and a result line, beside a mosaic of `mono`
    photo tiles (16px radius, 12px gaps). */
 function MosaicSlide({
@@ -2797,7 +2793,7 @@ function MosaicSlide({
   }, "\u0420\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442:"), " ", result)), [tile(966, 326, 290, 290), tile(966, 628, 290, 392), tile(1268, 326, 290, 400), tile(1268, 738, 290, 282), tile(1570, 326, 290, 222), tile(1570, 560, 290, 222), tile(1570, 794, 290, 226)]);
 }
 
-/* Split (2025 deck): a coloured text panel on the left half, a tinted photo on
+/* Split: a coloured text panel on the left half, a tinted photo on
    the right. Three tones, each with its own photo treatment and rows:
    navy  — lime title, white copy, outlined rows; cobalt `mono` photo with a
            thin lime line traced along a contour of the image.
@@ -3060,7 +3056,7 @@ const deckBody = {
   margin: 0
 };
 
-/* 01 — Cover. Oversized KEY / ENTERTAINMENT set in Inter Bold at 233px. */
+/* 01 — Cover. Oversized KEY / ENTERTAINMENT in Nunito Sans Bold at 233px. */
 function TitleSlide({
   scale = 1
 }) {
@@ -3172,7 +3168,7 @@ function ChapterSlide({
   }, blurb)));
 }
 
-/* 03 — List slide. The deck's default content page: lime title + glass rows. */
+/* 03 — List slide. The default content page: lime title + glass rows. */
 function ListSlide({
   scale = 1,
   section = 'Key Distribution Services',
@@ -3220,7 +3216,7 @@ function ListSlide({
   }, p[1]))))));
 }
 
-/* 04 — Services grid. Huge-icon solid glyph per business line, on glass panels. */
+/* 04 — Services grid. Huge-icon solid glyph per service, on glass panels. */
 function ServicesSlide({
   scale = 1,
   title = 'What we do',
@@ -3328,7 +3324,7 @@ function StatSlide({
 }
 
 /* Comparison. Two columns, each an icon + two-line heading over rows
-   (replaces the 2025 deck's pastel cards). `ground="light"`: white slide,
+   `ground="light"`: white slide,
    oxford-blue icons and headings, solid oxford-blue rows. */
 function CompareSlide({
   scale = 1,
@@ -4325,10 +4321,10 @@ function Avatar({
   })));
 }
 
-/* Release covers (3000 × 3000), the two constructions in the file: a dark
+/* Release covers (3000 × 3000), two constructions: a dark
    cinematic photo with a central object and chrome title lettering (mark
    top-centre), and a light misty landscape with a thin, widely tracked title
-   (mark bottom-right). Lettering belongs to each release — these are stand-ins. */
+   (mark bottom-right). Lettering belongs to each release; titles here are placeholders. */
 function Covers({
   show
 }) {
@@ -4492,7 +4488,7 @@ function EndCard({
   }, /*#__PURE__*/React.createElement(StreamingCard, null)));
 }
 
-/* ── Print (brandbook pp.20–21), authored at 12 px/mm except A4 ── */
+/* ── Print, authored at 12 px/mm except A4 ── */
 const printText = {
   textBox: 'trim-both cap alphabetic',
   fontFamily: 'var(--font-display)',
@@ -5220,8 +5216,7 @@ const {
   ReleaseCover
 } = window.KeyEntertainmentDesignSystem_27049e;
 
-/* Instagram posts, stories and YouTube thumbnails rebuilt from the brand
-   file's social pages. Every artwork is authored at true size (1080×1080,
+/* Instagram posts, stories and YouTube thumbnails. Every artwork is authored at true size (1080×1080,
    1080×1920, 1280×720) and scaled for preview. Photos and cut-outs are
    placeholders: swap in the label's own photography (cut-outs = PNG with the
    background removed). */
@@ -6122,7 +6117,7 @@ const IMG = '../../assets/images/photo-placeholder.svg';
 const PORTRAIT = '../../assets/images/photo-placeholder.svg';
 
 // Posts, stories and thumbnails live in Posts.jsx (SOCIAL_POSTS, SOCIAL_STORIES).
-/* The icon-badge post: one glyph blown up inside a ring, exactly as the file draws it. */
+/* The icon-badge post: one glyph blown up inside a ring. */
 function IconPost({
   icon,
   background,
@@ -6636,7 +6631,7 @@ function SiteHeader() {
   }, l))));
 }
 
-/* Cover: the English deck title slide on the web grid — white ground,
+/* Cover: the title slide on the web grid — white ground,
    KEY / ENTERTAINMENT in oxford blue over the Pattern 3 band, tagline. */
 function Hero() {
   return /*#__PURE__*/React.createElement("section", {
@@ -6668,7 +6663,7 @@ function Hero() {
 }
 
 /* Running label of a dark section: uppercase section name + folio, as in
-   the English deck header. */
+   the slide running header. */
 function Label({
   children,
   folio
@@ -6709,7 +6704,7 @@ function WhoWeAre() {
   }, "\u041D\u0430\u0448\u0430 \u0446\u0435\u043B\u044C \u2014 \u043F\u043E\u0432\u044B\u0448\u0430\u0442\u044C \u0446\u0435\u043D\u043D\u043E\u0441\u0442\u044C \u0438 \u043A\u0430\u043F\u0438\u0442\u0430\u043B\u0438\u0437\u0430\u0446\u0438\u044E \u0431\u0440\u0435\u043D\u0434\u0430 \u0430\u0440\u0442\u0438\u0441\u0442\u0430."))));
 }
 
-/* Who we are (English deck white slide): title + intro, bento of navy cards. */
+/* Who we are (white): title + intro, bento of navy cards. */
 function About() {
   const g = useGlass();
   return /*#__PURE__*/React.createElement("section", {
@@ -6964,7 +6959,7 @@ function Contacts() {
   }, "www.site.kz")));
 }
 
-/* The English deck ground behind consecutive dark sections: navy gradient,
+/* Navy ground behind consecutive dark sections: navy gradient,
    soft lime glow, tiled-mark watermark at 12%. */
 function Deck({
   children

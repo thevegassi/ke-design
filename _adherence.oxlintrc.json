@@ -46,8 +46,8 @@
         "message": "Raw px value — use a design-system spacing token via var()."
       },
       {
-        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Nunito Sans|Manrope|Inter))/i]",
-        "message": "Font not provided by the design system. Available: Nunito Sans, Manrope, Inter."
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Nunito Sans|Manrope|IBM Plex Sans))/i]",
+        "message": "Font not provided by the design system. Available: Nunito Sans, Manrope, IBM Plex Sans."
       },
       {
         "selector": "JSXOpeningElement[name.name='Logo'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|height|color|markColor|title|key|ref|className|style|children)$/]",
@@ -597,7 +597,7 @@
       "--dur-slow": "other"
     },
     "fontFamilies": [
-      "Inter",
+      "IBM Plex Sans",
       "Manrope",
       "Nunito Sans"
     ]

@@ -2,7 +2,7 @@ import React from 'react';
 import { Logo } from '../brand/Logo.jsx';
 
 /* Channel-art canvas with the platform's published safe areas overlaid.
-   Geometry from the source file's "Banner image" guide symbol:
+   Safe areas:
    2560×1440 canvas · 1546×423 mobile safe · 1855×423 tablet safe ·
    2560×423 desktop safe · 2560×1440 TV-only bleed. */
 const AREAS = [

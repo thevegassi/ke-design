@@ -17,7 +17,7 @@ function Canvas({ scale = 1, background = 'var(--ke-white)', children }) {
 const deckTitleLight = { position: 'absolute', left: 60, top: 200, margin: 0, textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 80, lineHeight: 1, letterSpacing: 'var(--tracking-deck)', textTransform: 'uppercase' };
 const deckBodyLight = { textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 40, lineHeight: 1.1, letterSpacing: 'var(--tracking-deck)', margin: 0 };
 
-/* Mission (2025 deck layout in core colours): white text half with oxford-blue
+/* Mission: white text half with oxford-blue
    rows, duotone photo half. */
 function MissionSlide({ scale = 1 }) {
   return (
@@ -55,7 +55,7 @@ function PhotoBandSlide({ scale = 1 }) {
   );
 }
 
-/* Who we are (English deck, white): title and intro top-left, then a bento of
+/* Who we are (white): title and intro top-left, then a bento of
    navy cards bleeding off the right and bottom edges. */
 function AboutSlide({ scale = 1, title = 'Кто мы', intro = 'Key Entertainment — команда с более чем 10-летним опытом: эксперты в музыке, брендинге, PR и маркетинге. Мы соединяем артистов, компании и площадки и превращаем проекты в системный инструмент роста, репутации и прибыли.', mission = 'создать прозрачную систему сотрудничества артистов, брендов и площадок, где каждый получает рост, прибыль и репутацию.', goal = 'повышать ценность и капитализацию бренда артиста.', history = 'Компания основана в 2015 году. За 10 лет — путь от сети музыкальных студий в шести городах Казахстана до крупной продюсерской и коммуникационной структуры.' }) {
   return (
@@ -70,7 +70,7 @@ function AboutSlide({ scale = 1, title = 'Кто мы', intro = 'Key Entertainme
   );
 }
 
-/* Section intro (English deck, white): title, two-column intro, then a
+/* Section intro (white): title, two-column intro, then a
    full-bleed `mono` photo band filling the lower half. */
 function PhotoIntroSlide({ scale = 1, section = 'Key Booking Agency', folio = '16', title = 'Key Booking Agency', left = 'Key Booking Agency — новая система управления, в которой партнёры получают полный цикл услуг в одной структуре.', right = 'Мы объединяем интересы артистов, организаторов и брендов и создаём эффективные события любого масштаба: от концепции и логистики до аналитики и финансов.' }) {
   return (
@@ -84,7 +84,7 @@ function PhotoIntroSlide({ scale = 1, section = 'Key Booking Agency', folio = '1
   );
 }
 
-/* Audience page (English deck, white): a light card with an icon tile,
+/* Audience page (white): a light card with an icon tile,
    heading, oxford-blue chips and a result line, beside a mosaic of `mono`
    photo tiles (16px radius, 12px gaps). */
 function MosaicSlide({ scale = 1, section = 'Key Booking Agency', folio = '19', title = 'Для кого?', heading = 'Организаторам и компаниям', body = 'Сервис для тех, кто проводит события любого масштаба — от частных мероприятий до больших фестивалей и корпоративов.', chips = ['подбор и букинг артистов', 'райдер и логистика', 'договоры и документы', 'PR и контент после события', 'координация на площадке и аналитика'], result = 'решение под ключ без лишних рисков и бюрократии.' }) {
@@ -110,7 +110,7 @@ function MosaicSlide({ scale = 1, section = 'Key Booking Agency', folio = '19', 
   );
 }
 
-/* Split (2025 deck): a coloured text panel on the left half, a tinted photo on
+/* Split: a coloured text panel on the left half, a tinted photo on
    the right. Three tones, each with its own photo treatment and rows:
    navy  — lime title, white copy, outlined rows; cobalt `mono` photo with a
            thin lime line traced along a contour of the image.

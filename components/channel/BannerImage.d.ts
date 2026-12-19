@@ -4,7 +4,7 @@ import * as React from 'react';
 export interface BannerImageProps extends React.HTMLAttributes<HTMLDivElement> {
   /** Background photo URL; automatically darkened 50%. */
   image?: string;
-  /** Headline set in Inter Light. Default the brand tagline. */
+  /** Headline set in Nunito Sans Light. Default the brand tagline. */
   headline?: string;
   /** Show the safe-area guide overlay. Default true — set false to export the artwork. */
   guides?: boolean;

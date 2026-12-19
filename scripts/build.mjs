@@ -142,7 +142,7 @@ const manifest = {
   brandFonts: [
     { family: 'Nunito Sans', status: 'ok', tokens: ['--font-display'], path: 'tokens/typography.css' },
     { family: 'Manrope', status: 'ok', tokens: ['--font-body'], path: 'tokens/typography.css' },
-    { family: 'Inter', status: 'ok', tokens: ['--font-deck'], path: 'tokens/typography.css' },
+    { family: 'IBM Plex Sans', status: 'ok', tokens: ['--font-tagline'], path: 'tokens/typography.css' },
   ],
   source: 'spa',
 };
@@ -173,7 +173,7 @@ const adherence = {
     'no-restricted-syntax': ['warn',
       { selector: 'Literal[value=/#[0-9a-fA-F]{3,8}\\b/]', message: 'Raw hex color — use a design-system color token via var().' },
       { selector: 'Literal[value=/\\b\\d+px\\b/]', message: 'Raw px value — use a design-system spacing token via var().' },
-      { selector: "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Nunito Sans|Manrope|Inter))/i]", message: 'Font not provided by the design system. Available: Nunito Sans, Manrope, Inter.' },
+      { selector: "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Nunito Sans|Manrope|IBM Plex Sans))/i]", message: 'Font not provided by the design system. Available: Nunito Sans, Manrope, IBM Plex Sans.' },
       ...propRules],
   },
   overrides: [{ files: ['**/index.js'], rules: { 'no-restricted-imports': 'off' } }],
@@ -181,7 +181,7 @@ const adherence = {
     components: Object.fromEntries(exposed.map((c) => [c.name, { replaces: [] }]).sort()),
     tokens: tokens.map((t) => t.name).sort(),
     tokenKinds: Object.fromEntries(tokens.map((t) => [t.name, t.kind])),
-    fontFamilies: ['Inter', 'Manrope', 'Nunito Sans'],
+    fontFamilies: ['IBM Plex Sans', 'Manrope', 'Nunito Sans'],
   },
 };
 writeFileSync(join(ROOT, '_adherence.oxlintrc.json'), JSON.stringify(adherence, null, 2) + '\n');

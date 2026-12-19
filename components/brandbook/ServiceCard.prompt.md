@@ -1,4 +1,4 @@
-The label's service card — one per business line (Music Label, Distribution, Booking Agency, Records).
+Service card on a light tint — one per service, two per row on brandbook pages.
 
 ```jsx
 <ServiceCard icon="TablerIconMusic" label="Music Label">
@@ -6,4 +6,4 @@ The label's service card — one per business line (Music Label, Distribution, B
 </ServiceCard>
 ```
 
-12px radius, 24px padding, 24px gap. Two per row on a 1704px page with a 32px gap. Label 28px Bold, body 28px Regular — the brand file sets both at the same size on purpose.
+12px radius, 24px padding, 24px gap. Two per row on a 1704px page with a 32px gap. Label 28px Bold, body 28px Regular — both at the same size.

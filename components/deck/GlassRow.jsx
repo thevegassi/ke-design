@@ -4,10 +4,9 @@ import React from 'react';
    30px padding, Nunito Sans Regular 32px / 1.1 at the deck tracking. The only
    list style of the system. `caption` adds a second, 60%-opacity line (e.g. an
    audience and its benefit). `ground="light"` is the same row on a white
-   ground: a solid oxford-blue fill (the 2025 deck's white slides, re-set in the
-   brand's core colours). `ground="lime"`: a #DEFF66 row with oxford-blue type
+   ground: a solid oxford-blue fill. `ground="lime"`: a #DEFF66 row with oxford-blue type
    on a pale-lime panel. `variant="outline"`: no fill, a 2px white 60% outline
-   (2025 deck, on navy panels next to a photo). */
+   (on navy panels next to a photo). */
 export function GlassRow({ children, caption, ground = 'dark', variant = 'fill', size = 32, ink = 'var(--ke-white)', scale = 1, style, ...rest }) {
   const u = (n) => n * scale;
   const tint = ground === 'lime' ? 'var(--ke-oxford-blue)' : ink;

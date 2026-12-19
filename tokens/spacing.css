@@ -1,5 +1,5 @@
 /* Key Entertainment — spacing & layout tokens.
-   Two page grids exist in the file and must not be mixed on one artefact:
+   Two page grids, never mixed on one artefact:
    · Brandbook page: 1920×1080, 108px margin, 1704px live area
    · Deck page:      1920×1080,  60px margin, 1800px live area */
 :root{

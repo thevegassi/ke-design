@@ -41,7 +41,7 @@ function SiteHeader() {
   );
 }
 
-/* Cover: the English deck title slide on the web grid — white ground,
+/* Cover: the title slide on the web grid — white ground,
    KEY / ENTERTAINMENT in oxford blue over the Pattern 3 band, tagline. */
 function Hero() {
   return (
@@ -62,7 +62,7 @@ function Hero() {
 }
 
 /* Running label of a dark section: uppercase section name + folio, as in
-   the English deck header. */
+   the slide running header. */
 function Label({ children, folio }) {
   return <div className="ke-label"><span>{children}</span><b>{folio}</b></div>;
 }
@@ -82,7 +82,7 @@ function WhoWeAre() {
   );
 }
 
-/* Who we are (English deck white slide): title + intro, bento of navy cards. */
+/* Who we are (white): title + intro, bento of navy cards. */
 function About() {
   const g = useGlass();
   return (
@@ -233,7 +233,7 @@ function Contacts() {
   );
 }
 
-/* The English deck ground behind consecutive dark sections: navy gradient,
+/* Navy ground behind consecutive dark sections: navy gradient,
    soft lime glow, tiled-mark watermark at 12%. */
 function Deck({ children }) {
   return (

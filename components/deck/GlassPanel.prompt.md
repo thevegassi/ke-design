@@ -1,4 +1,4 @@
-The tile of the system: the English deck's glass card on navy. Use it for figures, business lines and service packages. On navy it is glass; on a white ground pass `ground="light"` for a solid oxford-blue tile. Never on lime or indigo, never in pastel tints.
+The tile of the system: a glass card on navy. Use it for figures, services and packages. On navy it is glass; on a white ground pass `ground="light"` for a solid oxford-blue tile. Never on lime or indigo, never in pastel tints.
 
 ```jsx
 <GlassPanel value="30 000 000+">прослушиваний</GlassPanel>                          // figure

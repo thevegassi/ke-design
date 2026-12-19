@@ -1,7 +1,6 @@
 const { Logo, Photo, Tag, OutlineText, Ticker, Sticker, Swash, VinylMockup, HighlightTitle, ReleaseCover } = window.KeyEntertainmentDesignSystem_27049e;
 
-/* Instagram posts, stories and YouTube thumbnails rebuilt from the brand
-   file's social pages. Every artwork is authored at true size (1080×1080,
+/* Instagram posts, stories and YouTube thumbnails. Every artwork is authored at true size (1080×1080,
    1080×1920, 1280×720) and scaled for preview. Photos and cut-outs are
    placeholders: swap in the label's own photography (cut-outs = PNG with the
    background removed). */

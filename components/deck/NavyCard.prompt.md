@@ -1,4 +1,4 @@
-The block on a white slide or section (English deck, "Who we are"): a navy gradient card with the tiled-mark watermark, a lime uppercase title, white copy and a large lime Huge-icons glyph.
+The block on a white slide or section: a navy gradient card with the tiled-mark watermark, a lime uppercase title, white copy and a large lime Huge-icons glyph.
 
 ```jsx
 <NavyCard title="Миссия" icon="HugeIconInterfaceSolidGlobe">создать прозрачную систему сотрудничества артистов, брендов и площадок</NavyCard>

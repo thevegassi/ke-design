@@ -1,11 +1,11 @@
-/* Key Entertainment — colour tokens. Values transcribed from the .fig. */
+/* Key Entertainment — colour tokens. */
 :root{
-  /* ── Core brand (brandbook slide 04 "Основные цвета") ── */
+  /* ── Core brand colours ── */
   --ke-lime:#D3FF33;            /* lime            — CMYK 17 0 80 0  / RGB 211 255 51 */
   --ke-tropical-indigo:#9F96FF; /* tropical indigo — CMYK 38 41 0 0  / RGB 159 150 255 */
   --ke-oxford-blue:#0C2350;     /* oxford blue     — CMYK 100 33 0 80 / RGB 12 35 80 */
 
-  /* ── Extended brand neutrals & tints found in the file ── */
+  /* ── Extended neutrals & tints ── */
   --ke-black:#000000;
   --ke-near-black:#0D0D0D;      /* logo lockup card ground */
   --ke-logo-ink:#030A16;        /* wordmark colour in the navy-mark lockups */

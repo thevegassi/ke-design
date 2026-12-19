@@ -72,10 +72,10 @@ function Avatar({ show }) {
   );
 }
 
-/* Release covers (3000 × 3000), the two constructions in the file: a dark
+/* Release covers (3000 × 3000), two constructions: a dark
    cinematic photo with a central object and chrome title lettering (mark
    top-centre), and a light misty landscape with a thin, widely tracked title
-   (mark bottom-right). Lettering belongs to each release — these are stand-ins. */
+   (mark bottom-right). Lettering belongs to each release; titles here are placeholders. */
 function Covers({ show }) {
   const t = (extra) => ({ position: 'absolute', left: 0, right: 0, textAlign: 'center', textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', ...extra });
   return (
@@ -119,7 +119,7 @@ function EndCard({ show }) {
   );
 }
 
-/* ── Print (brandbook pp.20–21), authored at 12 px/mm except A4 ── */
+/* ── Print, authored at 12 px/mm except A4 ── */
 const printText = { textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', color: 'var(--ke-oxford-blue)' };
 const IconLine = ({ icon, children, size = 30 }) => (
   <div style={{ display: 'flex', gap: size * 0.5, alignItems: 'center', ...printText, fontSize: size }}><Icon name={icon} size={size * 1.15} style={{ flexShrink: 0 }} />{children}</div>

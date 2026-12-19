@@ -8,7 +8,7 @@ The Key Entertainment logo — use it for any header, cover, thumbnail, poster o
 ```
 
 - Three lockups: `full` (horizontal, 454.951×120), `stacked` (mark centred over KEY / ENTERTAINMENT, 310.525×216.897) and `mark` (compact mark, 1064.749×1080).
-- Clear space is **1/3 of the logo height on all four sides** (brandbook p.03). Nothing else enters it.
+- Clear space is **1/3 of the logo height on all four sides**. Nothing else enters it.
 - `color` paints the wordmark (and the mark, unless `markColor` is set). `markColor` paints the mark alone.
 - The six approved pairs — use exactly these:
 
@@ -22,5 +22,5 @@ The Key Entertainment logo — use it for any header, cover, thumbnail, poster o
   | photo, 8px blur + 50% black | `#FFFFFF` | `#FFFFFF` |
 
 - Single-colour fallbacks (one-ink print, embossing, small favicons): all-black `#0D0D0D` on `#F2F2F2`, all-white on `#0D0D0D`.
-- Never: white logo on lime, a dark logo on oxford blue, a mark colour outside the brand palette, transparency, shadow, outline, or a stretched/re-set wordmark.
+- Never: white logo on lime, a dark logo on oxford blue, a mark colour outside the brand palette, transparency, shadow, outline, or a stretched or retyped wordmark.
 - Ready-made SVGs for every pair are in `assets/logo/` (`logo-horizontal-*`, `logo-stacked-*`, `logo-mark-*`).

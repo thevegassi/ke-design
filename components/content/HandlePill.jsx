@@ -1,6 +1,6 @@
 import React from 'react';
 
-/* Outlined handle pill from the 2025 deck header: 2px border, 60px tall,
+/* Outlined handle pill for running headers: 2px border, 60px tall,
    24px side padding, Nunito Sans Regular 36px at -0.03em. */
 export function HandlePill({ children = '@account', color = 'var(--ke-oxford-blue)', scale = 1, style, ...rest }) {
   const u = (n) => n * scale;

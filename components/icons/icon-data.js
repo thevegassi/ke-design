@@ -1,5 +1,5 @@
 // Icon set — 80 glyphs as { viewBox, body } SVG-markup entries: Tabler outline, Huge-icons solid
-// and platform glyphs from the brand file; the stroked Tabler entries come from @tabler/icons 3.31.0 (MIT). Render via Icon.jsx
+// and platform glyphs; the stroked Tabler entries come from @tabler/icons 3.31.0 (MIT). Render via Icon.jsx
 // (<Icon name="Arrow16" />), or consume the path data directly.
 export default {
   "Arrow16": { viewBox: "0 0 13 5", body: "<path d=\"M 3 3 L 2.646 3.354 L 3 3.707 L 3.354 3.354 L 3 3 Z M -0.354 0.354 L 2.646 3.354 L 3.354 2.646 L 0.354 -0.354 L -0.354 0.354 Z M 3.354 3.354 L 6.354 0.354 L 5.646 -0.354 L 2.646 2.646 L 3.354 3.354 Z\" fill=\"currentColor\" fill-rule=\"nonzero\" transform=\"matrix(1 0 0 1 3.500 1.500)\"/>" },

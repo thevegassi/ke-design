@@ -1,4 +1,4 @@
-The list row of the system: a translucent white row on the navy gradient (English deck). Use it for every list — services, audiences, benefits, package contents, contacts. On navy it is glass; on a white ground pass `ground="light"` for a solid oxford-blue row (white text, lime accents). There are no pastel or violet list chips, bordered or shadowed cards.
+The list row of the system: a translucent white row on the navy gradient. Use it for every list — services, audiences, benefits, package contents, contacts. On navy it is glass; on a white ground pass `ground="light"` for a solid oxford-blue row (white text, lime accents). There are no pastel or violet list chips, bordered or shadowed cards.
 
 ```jsx
 <GlassRow>Uploading releases to Spotify, Apple Music, YouTube Music, TikTok and other platforms</GlassRow>
@@ -11,6 +11,6 @@ The list row of the system: a translucent white row on the navy gradient (Englis
 <GlassRow scale={0.6}>…</GlassRow>   {/* web sections */}
 ```
 
-On the pale-lime panel use `ground="lime"` (#DEFF66 rows, oxford-blue type); on a navy split panel `variant="outline"` gives the 2025 deck's outlined rows.
+On the pale-lime panel use `ground="lime"` (#DEFF66 rows, oxford-blue type); on a navy split panel `variant="outline"` gives outlined rows.
 
 Rows stack with a 10px gap. Fill is `rgba(255,255,255,.05)` on navy and `#0C2350` on white — never a tint, never a border. For tiles (figures, services, packages) use `GlassPanel`.

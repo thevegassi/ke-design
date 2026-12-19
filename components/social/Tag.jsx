@@ -1,8 +1,7 @@
 import React from 'react';
 
-/* Lime pill tag from the social templates, and the outlined URL pill from the
-   deck header. Fully rounded; type is Nunito Sans SemiBold on lime, Inter Light
-   in the outlined deck variant. */
+/* Lime pill tag for social artwork, and an outlined URL pill. Fully rounded;
+   Nunito Sans SemiBold on lime, Nunito Sans Light in the outlined variant. */
 export function Tag({ children, variant = 'accent', size = 28.766735076904297, style, ...rest }) {
   const accent = variant === 'accent';
   return (

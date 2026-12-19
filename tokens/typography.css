@@ -1,10 +1,8 @@
 /* Key Entertainment — typography tokens.
-   The file carries TWO type systems, both in active use:
-   · Brandbook / social  → Nunito Sans (display + UI) with Manrope for long body copy
-   · Decks               → Nunito Sans tracked -0.03em (the brandbook's only declared face;
-                           replaces the Inter of the first English deck)
+   · Everything          → Nunito Sans (slides tracked -0.03em)
+   · Long reading copy   → Manrope
    · Kazakh tagline      → IBM Plex Sans, in the tagline lockup only
-   Sizes below are literal transcriptions; do not round them. */
+   Sizes below are exact; do not round them. */
 :root{
   --font-display:"Nunito Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --font-body:Manrope,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;

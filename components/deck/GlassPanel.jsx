@@ -1,7 +1,7 @@
 import React from 'react';
 import { Icon } from '../icons/Icon.jsx';
 
-/* Glass tile on a dark ground (English deck: services and numbers slides).
+/* Glass tile on a dark ground (services, figures, packages).
    16px radius, rgba(255,255,255,.05) fill, 40px padding, 24px gap. Content,
    top to bottom, all optional: a lime icon (64px), a lime figure (Bold 130 /
    0.9, hero tracking), a title (SemiBold 40, lime or white), body copy and a

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Icon } from '../icons/Icon.jsx';
 
-/* Navy card on a white ground (English deck "Who we are" slide): 30px radius,
+/* Navy card on a white ground: 30px radius,
    the deck gradient with the tiled-mark watermark at 12% and a soft lime glow,
    60px padding. Lime ExtraBold uppercase title (48px), white body (32px), an
    optional large lime Huge-icons glyph (240px) in the right or bottom-right
