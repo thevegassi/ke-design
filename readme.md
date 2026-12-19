@@ -65,7 +65,7 @@ The claude.ai Skills UI has no install-from-URL option; option 2 is the equivale
 **`components/brand/`**
 - **`Logo`** — horizontal, stacked and compact-mark lockups, exact path data. `color` paints the wordmark, `markColor` the mark.
 - **`TaglineLockup`** — the Kazakh tagline in IBM Plex Sans with "key" in lime SemiBold Italic; four-line or two-line.
-- **`Photo`** — a photo ground with the brand treatments: 50% / 37% scrim, navy duotone, 8px blur + scrim, top fade.
+- **`Photo`** — a photo ground with the brand treatments: cobalt `mono`, navy `duotone`, `lime`, `bw`, scrims, blur + scrim; navy or black fade.
 - **`PatternField`** — the mark-based pattern ground: `wash` (one oversized mark, 20%) and `tile` (mark grid, 30%).
 
 **`components/brandbook/`**
@@ -85,12 +85,13 @@ The claude.ai Skills UI has no install-from-URL option; option 2 is the equivale
 **`components/deck/`**
 - **`DeckHeader`** — slide running header: logo in the pair for the ground, optional section label + folio, handle pill.
 - **`GlassRow`** — translucent `rgba(255,255,255,.05)` list row on navy, 16px radius, optional caption line; the only list style.
+- **`NavyCard`** — navy gradient card with watermark, lime uppercase title and large lime Huge icon, for bento layouts on white grounds.
 - **`GlassPanel`** — glass tile on navy: lime icon, lime figure, title, copy or dotted items; used for figures, business lines and packages.
 
 **`components/social/`**
 - **`Tag`** — the lime content pill (`accent`) and an outlined pill (`outline`).
-- **`PostFrame`** — 1080 square post / 1080×1920 story. Models one of six Instagram layouts — see "Instagram & YouTube".
-- **`MediaFrame`** — 1280×720 thumbnail. Models one of three YouTube constructions.
+- **`PostFrame`** / **`MediaFrame`** — simple post / thumbnail frames (photo, logo, tag, title); the full designs are in `ui_kits/social/Posts.jsx`.
+- **`OutlineText`**, **`Ticker`**, **`Swash`**, **`Sticker`**, **`HighlightTitle`**, **`VinylMockup`** — the social signature devices (outlined type, repeated-word ticker, hand-drawn underline, sticker stack, thumbnail title bar, release mock-up) — see "Signature devices".
 - **`IconBadgePost`** — one glyph at 640px inside a 960px ringed circle.
 
 **`components/channel/`**
@@ -158,7 +159,8 @@ Three core colours (brandbook p.04):
 
 Rules:
 - **Lime is an accent, never a body-copy ground.** It fills pills, buttons, number badges, logo tiles, covers and headlines on dark or photo grounds. Type on lime is `#0D0D0D`, `#0C2350` or `#506600` — never white.
-- **Max two ground colours per artefact.** White + one brand ground (lime, indigo, oxford blue, midnight) or a photo.
+- **Max two ground colours per artefact.** White + one brand ground (lime, oxford blue, midnight) or a photo.
+- **Violet to a minimum.** Tropical indigo, periwinkle and lavender stay in the palette because the brandbook lists them (and indigo is an approved logo ground), but working templates — decks, website, social, stationery — do not use them for grounds, cards, chips, tables or patterns. The working palette is white, oxford blue / navy, lime and the neutrals.
 - Photographs behind type or a logo are always treated — see "Photography".
 
 ## Logo
@@ -288,8 +290,8 @@ Whenever a cover appears inside any other brand frame (post, page, slide), round
 The brandbook's "Носители бренда" chapter (pp.18–22) defines how the identity lands on physical objects. Templates for the stationery are in `ui_kits/formats/` (tab "Print & stationery").
 
 **Stationery** (pp.20–21):
-- **Business card, 50 × 90 mm, vertical.** Front: white with Pattern 2 in lavender over the whole card; Instagram glyph + handle centred at the top; the navy compact mark centred, about a third of the card's width; e-mail glyph + address centred at the bottom. Back: white; horizontal navy/ink logo centred at the top; name in Nunito Sans Regular, large, centred at mid-height with the role small and grey below; phone and e-mail rows with Tabler glyphs, left-aligned, in the lower quarter.
-- **Badge, 86 × 54 mm, horizontal, navy lanyard.** White; Pattern 3 in lavender fading in from the top-right corner; horizontal navy/ink logo top-left; name in Nunito Sans Bold on two lines; role in Regular light grey, e.g. CEO “Key Entertainment”.
+- **Business card, 50 × 90 mm, vertical.** Front: white with Pattern 2 over the whole card (navy at 7%; lavender in the brandbook mock-up); Instagram glyph + handle centred at the top; the navy compact mark centred, about a third of the card's width; e-mail glyph + address centred at the bottom. Back: white; horizontal navy/ink logo centred at the top; name in Nunito Sans Regular, large, centred at mid-height with the role small and grey below; phone and e-mail rows with Tabler glyphs, left-aligned, in the lower quarter.
+- **Badge, 86 × 54 mm, horizontal, navy lanyard.** White; Pattern 3 (navy at 7%; lavender in the brandbook mock-up) in the top-right corner; horizontal navy/ink logo top-left; name in Nunito Sans Bold on two lines; role in Regular light grey, e.g. CEO “Key Entertainment”.
 - **Letterhead, A4.** Horizontal navy/ink logo top-left; company details small, grey, right-aligned top-right; a hairline rule under the header; document title centred; body in Nunito Sans Regular, left-aligned; date bottom-left, signature and name bottom-right; Pattern 2 in lavender as a band along the bottom edge.
 - **Notebooks.** Covers in the approved pairs: white with navy/ink logo, lime with navy/ink, oxford blue with lime/white, near-black with indigo/white — logo left-aligned and vertically centred.
 
@@ -301,35 +303,37 @@ The brandbook's "Носители бренда" chapter (pp.18–22) defines how
 
 ## Instagram & YouTube
 
-`PostFrame` and `MediaFrame` each model one pattern. The six Instagram layouts and three YouTube constructions in use:
+Templates: `ui_kits/social/` (`gallery.html` shows every design). The brand file's social artwork is built from a small set of devices — see "Signature devices" for their parameters.
 
-**Instagram square / story:**
-1. **Snippet tag** (`PostFrame`) — logo top-left, full-bleed darkened photo, lime pill tag + single-colour title bottom-left.
-2. **Two-tone release announcement** — same photo/logo placement, no tag: a two-line title bottom-left, release name in lime, artist in white.
-3. **Editorial/campaign post** — logo top-left, a centred headline + subtitle on white with a faint pattern band, photo cropped into the lower portion only.
-4. **Story with a repeated-text band** — full-bleed darkened photo, logo top-left, a repeating marquee of one word (`snippet snippet snippet…`) as a band above the title.
+**Posts (1080 × 1080)** — logo top-left at 65px (or the mark top-centre), title top-left at y≈225 or bottom-left 70px up:
+1. **Challenge / news** — white, Pattern 4 chevrons at ~4.5% in the lower half; a cut-out subject or an object mock-up rising from the bottom edge; navy-deep Regular title 104–112px, kicker 44px with one Bold word; lime "листайте карусель →" pill on carousels.
+2. **Photo report / success story / tour** — `bw` photo sinking into black; a Light or Regular kicker; one giant line — uppercase word, lime artist name, or "TOUR" solid + year outlined.
+3. **Contest** — navy-deep, an outlined word wall ("КОНКУРС" ×5, 14% white) behind a product cut-out; Light + Bold title centred.
+4. **Interview** — navy-deep + Pattern 2 (7% white) + a colour photo band at the foot; the cut-out subject breaks out of the band over the pattern.
+5. **Backstage** — `bw` studio photo darkened at the top; Light + Bold title centred; lime swash; "backstage" ticker along the bottom edge.
+6. **New releases** — navy-deep + Pattern 2 band; vinyl mock-up (cover, tracklist sleeve, vinyl with lime label).
+7. **Icon badge** — one Tabler glyph at 640px in a 960px lime ring with a 60px black stroke.
 
-**Instagram carousels:**
-5. **Cross-promo intro slide** — logo top-left, headline centred-left, the lime "swipe" pill (`листайте карусель`) directly under the headline, then an illustration.
-6. **Multilingual announcement** — white ground, running header (logo + URL) on every slide, small stacked pill badges top-left, one slide of body copy per language (Kazakh, then Russian), bold closing line.
+**Stories (1080 × 1920)** — snippet: photo sinking into black, logo at y=485, lime `snippet` pill or a `snippet` ticker, lime artist name + white track in uppercase.
 
-**YouTube thumbnails:**
-- **Photo-scrim** (`MediaFrame`) — solid ground (often `#FEC90C`), full-bleed photo at a 37% scrim, centred logo, lime caption bar along the bottom.
-- **Navy card** — navy ground with a faint small mark pattern; a bleeding portrait on one side; a white rounded card on the other with a two-line headline (Regular + Bold). No scrim.
-- **Light diagonal-stripe** — light navy ground with a diagonal stripe texture, bold navy headline bottom-left, an undarkened prop photo on the right.
+**Carousels** — announcement: white, Pattern 3 at 5%, a sticker stack (lime burst seal and oxford-blue circle with circular text, near-black and light-blue plates), then one slide of copy per language with a running header (logo + URL).
+
+**YouTube thumbnails (1280 × 720)** — a full-bleed title bar from the left edge (`HighlightTitle`): lime on a B&W photo, white on navy-deep + Pattern 2 with a cut-out overlapping the bar; a heavy-stroked content label ("backstage") top-right.
 
 **Channel:** the banner carries the Kazakh tagline. The 800 × 800 avatar crops the mark past all four edges of the circle — the one place the mark is cropped.
 
+**Violet:** the file sets some headlines in lavender and some posts on tropical indigo; the templates re-set them in lime and navy-deep.
+
 ## Presentations
 
-One deck system for every presentation. The English deck is the base; the 2025 Russian deck contributes only its photo treatment and the handle pill. Templates and the full reconciliation table are in `slides/README.md`.
+One deck system for every presentation. The English deck is the reference — typeface, colour, header, navy cards, glass, lime accents — but not a template to repeat on every slide: a deck alternates white and navy slides and mixes English-deck blocks with the 2025 Russian deck's strongest layouts (duotone photo splits and bands, the comparison, white slides with oxford-blue blocks). Violet stays to a minimum. Templates and the reconciliation table are in `slides/README.md`.
 
 - **Typeface:** Nunito Sans, tracked `-0.03em` (replaces the English deck's Inter — the brandbook declares Nunito Sans only).
 - **Grid:** 1920×1080, 60px margins.
 - **Header:** `DeckHeader` — 60px logo in the approved pair for the ground, optional section label + folio, outlined handle pill.
 - **Titles:** ExtraBold 80px uppercase at y=200 — lime on navy, oxford blue on white.
-- **Lists, figures, tables:** always on the navy gradient — `GlassRow` (32px, 30px padding) for lists, `GlassPanel` (40px padding, lime icon / figure / name) for tiles, 16px radius, 10px apart. No pastel cards, bento grids or coloured chips.
-- **Grounds:** navy gradient (default, with the 12% mark watermark and soft lime glow), white (cover, photo band), navy-duotone photo; max two per slide.
+- **Lists, figures, tables:** `GlassRow` (32px, 30px padding) for lists, `GlassPanel` (40px padding, lime icon / figure / name) for tiles, 16px radius, 10px apart — glass on navy, solid oxford blue (`ground="light"`) on white. No pastel or violet cards, bento grids or coloured chips.
+- **Grounds:** alternate white and navy gradient (12% mark watermark, soft lime glow); lime and pale-lime split panels; tinted photo halves, bands and mosaics (see Photography); max two per slide. On white, blocks are `NavyCard`s (bento) or oxford-blue rows; on navy, glass.
 - **Cover:** white with KEY / ENTERTAINMENT at 233px Bold and the tagline, or lime with the title top-left and Pattern 3 in lime-deep over the lower two-thirds.
 
 ## Website
@@ -338,10 +342,11 @@ There is no website in the brand file; `ui_kits/website/` assembles one from the
 
 - **Header:** white, sticky, `--web-header-h` tall; navy/ink logo 36px left; Nunito Sans SemiBold 16px nav; handle pill + one lime `Button` right. Below 1024px the nav becomes a burger menu.
 - **Hero:** the deck cover — white, Pattern 3 navy band at 20%, KEY / ENTERTAINMENT Bold uppercase oxford blue at hero tracking, tagline, one `dark` + one `outline` button.
-- **Bands:** a duotone photo band with a lime headline; split sections (text + duotone half) that stack photo-first below 768px.
-- **Content sections** sit on one continuous navy deck ground (gradient, mark watermark, lime glow) and map to dark slides: a section label + folio, lime uppercase title, then business lines (`GlassPanel` + Huge icon), figures (`GlassPanel` lime figures + `GlassRow` list), mission (`GlassRow`s with captions + duotone half), packages (`GlassPanel` row + custom `GlassRow`), contacts (`GlassRow`s, lime URL). Releases (`ReleaseCover` + `StreamingCard`) sit on white.
+- **Bands:** a duotone photo band with a lime headline; split sections (text + `mono` photo half) that stack photo-first below 768px.
+- **About** on white: title + intro and a bento of `NavyCard`s (mission, goal, history).
+- **Content sections** sit on navy deck grounds (gradient, mark watermark, lime glow) and map to dark slides: a section label + folio, lime uppercase title, then business lines (`GlassPanel` + Huge icon), figures (`GlassPanel` lime figures + `GlassRow` list), packages (`GlassPanel` row + custom `GlassRow`), contacts (`GlassRow`s, lime URL). Audiences (white text half with oxford-blue `GlassRow`s + `mono` half) and releases (`ReleaseCover` + `StreamingCard`) sit on white.
 - **Footer:** oxford blue + Pattern 2, lime/white logo, Kazakh tagline, monochrome lime platform glyphs.
-- One lime primary button per view. White appears only for the cover and releases; everything else is navy.
+- One lime primary button per view. White and navy alternate: cover, about, audiences and releases on white; lines, figures, packages and contacts on navy. Never violet grounds or tints.
 - Text never sits on an untreated photo; body copy never below 16px.
 
 ## Backgrounds & patterns
@@ -349,27 +354,51 @@ There is no website in the brand file; `ui_kits/website/` assembles one from the
 Four patterns, each a distinct motif:
 
 1. **Pattern 1** (`pattern-1.svg`) — diagonal stripes: a square cut on the diagonal, filled with a lime → oxford-blue gradient, repeated on a 108.17px grid. Decorative bands on light pages.
-2. **Pattern 2** (`pattern-2.svg` tile, `pattern-2-tile.svg` single cut-out) — small mark-shaped cut-outs, 28.76px, rows 28.76px apart with every other row offset half a step: repeat tile 115.056 × 57.528. Tone-on-tone on dark grounds (`pattern-2-navy.svg`, `#112753` on `#0C2350` — barely visible), lavender on white (`pattern-2-lavender.svg`) as a strip along a slide's bottom edge.
+2. **Pattern 2** (`pattern-2.svg` tile, `pattern-2-tile.svg` single cut-out) — small mark-shaped cut-outs, 28.76px, rows 28.76px apart with every other row offset half a step: repeat tile 115.056 × 57.528. Tone-on-tone on dark grounds (`pattern-2-navy.svg`, `#112753` on `#0C2350` — barely visible), on white as navy at 7% opacity (the brandbook mock-ups show it in lavender; templates keep violet to a minimum).
 3. **Pattern 3** (`pattern-3*.svg`) — a grid of music notes. Lime-deep on lime covers, off-white on white video frames, indigo on brandbook pages.
 4. **Pattern 4** (`pattern-4*.svg`) — tiled chevrons, tropical indigo and white.
 
 Dark deck slides tile the mark (`pattern-deck-tile*.svg`) at 12% in `mix-blend-mode: overlay` — barely visible, with one 754px lime circle blurred into a soft glow (≈260px blur, 55%) in the bottom-right corner — a light source, never a shape behind text. Brandbook chapter pages bleed one oversized mark off the left edge at 20% (`PatternField`).
 
-No illustrations, and icons are never used as decoration.
+Icons are never used as decoration. The only illustration style is the engraved, cobalt-tinted object on promo posts (see Signature devices).
 
 ## Photography
 
-Live-music, studio and artist photography: cool, blue-shifted, high-contrast, often motion-blurred. Never warm filters or grain. Every photo carrying type or a logo takes one treatment (`Photo` component):
+Live-music, studio and artist photography: high-contrast, often motion-blurred, never warm filters or grain. Every photo that carries type or sits in a layout takes one treatment (`Photo` component). Pixel-matched against the brand file:
 
 | Treatment | Recipe | Where |
 | --- | --- | --- |
-| Scrim | 50% black over the photo | Posts, stories, logo on photo |
-| Soft scrim | 37% black | YouTube thumbnails |
-| Blur + scrim | 8px blur, then 50% black | Logo specimen on photo |
-| Navy duotone | `#0C2350` layer in `mix-blend-mode: color`; optional 7px blur; navy fade from the top behind a headline | 2025 deck, website bands and splits |
-| Navy overlay | Dark photo under a translucent navy layer | Section dividers |
+| `mono` — cobalt monotone | greyscale + `#0C2350` in `mix-blend-mode: color`; whites stay white, shadows reach `#071E4B` | English and 2025 decks: full-bleed bands under a title on white, photo mosaics, the photo half of navy and pale splits; website splits |
+| `duotone` — deep navy | the photo + `#0C2350` in `mix-blend-mode: color`; usually 7px blur and the navy top fade, lime headline over it | 2025 deck statement bands; website statement band |
+| `lime` — lime monotone | greyscale + `#D3FF33` in `mix-blend-mode: color`; blacks stay black, light turns acid lime | The photo half of a lime split |
+| `bw` — black & white | greyscale, brightness 0.82, contrast 1.08; `fade="black"` sinks the lower half into `#0D0D0D` | Instagram posts, stories, thumbnails |
+| Colour | untreated, only under a cut-out or as a band | Interview posts, thumbnails, snippet stories |
+| Scrim / soft scrim / blur + scrim | 50% / 37% black; 8px blur + 50% black | Logo on photo, thumbnails, logo specimens |
 
-Lime outline strokes may be drawn over a duotone photo; nothing else is drawn on photos.
+One treatment per artwork. Cobalt `mono` and navy `duotone` belong to decks and the website; `bw` and colour belong to social. A thin lime line may trace one contour of a `mono` photo (a record's edge, a stage light); nothing else is drawn on photos.
+
+## Signature devices
+
+The moves that make the artwork, catalogued from the brand file (posters, social, covers, decks). Use one per artwork beyond logo and title.
+
+| Device | Parameters | Component / template |
+| --- | --- | --- |
+| Cut-out subject | Background-removed PNG rising from the bottom edge, or breaking out of a photo band over a pattern ground; no outline, no shadow | `social/Posts.jsx` (Challenge, Contest, Interview, thumbnail) |
+| B&W into black | `bw` photo; bottom 55% fades to `#0D0D0D`; headline in the dark zone | `Photo fade="black"` |
+| Giant line | One line at 150px (1080 frame): uppercase word, lime name, or solid word + outlined number | `OutlineText` |
+| Outlined word wall | One word repeated in 4–5 rows, 230px, 2px stroke at 14% white, cropped at both edges, behind a cut-out | `OutlineText` |
+| Ticker | One content word repeated edge to edge, Black weight, lime fill with a dark stroke (9% of size), along the bottom edge or above a story title | `Ticker` |
+| Hand-drawn swash | One loose lime stroke with an end loop under a Bold line | `Swash` |
+| Swipe pill | Lime pill "листайте карусель →" under the title of a carousel cover | `Tag` |
+| Sticker stack | 2–4 overlapping stickers: lime 24-point burst and oxford-blue circle with circular uppercase text, near-black plate with lime caps, light-blue plate with navy caps; slight rotations | `Sticker` |
+| Highlight bar | Full-bleed bar from the left edge, ~75% wide, Light + Bold lines; lime on B&W, white on navy | `HighlightTitle` |
+| Object mock-ups | Vinyl (cover + tracklist sleeve + vinyl with lime label), newspaper, video player, hoodie; the only objects that may carry `--shadow-device` | `VinylMockup` |
+| Pattern grounds | Pattern 4 chevrons at ~4.5% on white; Pattern 2 at 7% white on navy-deep; Pattern 3 at 5% on white carousels | `SocMask` in `Posts.jsx` |
+| Split panel | Half text panel + half tinted photo: navy + `mono` (outlined rows, lime trace line), lime + `lime` photo (oxford-blue rows), pale lime `#F4FFCC` + `mono` (`#DEFF66` rows); lime handle pill on the photo | `SplitSlide` |
+| Navy-card bento | Navy gradient cards with watermark, lime uppercase titles, 240px lime Huge icons, bleeding off a white slide | `NavyCard`, `AboutSlide` |
+| Photo band / mosaic | `mono` band under a title on white; mosaic of 16px-radius `mono` tiles beside a light card | `PhotoIntroSlide`, `MosaicSlide` |
+| Release cover | Full-bleed cinematic photo (moon in a starfield, misty mountains), bespoke title lettering, small mark top-centre or bottom-right, artist name small and tracked | `ReleaseCover` |
+| Engraved illustration | Pencil/engraving-style object (a megaphone in hand) tinted cobalt, with a white comic burst carrying a hard cobalt offset shadow — promo posts only | — (use the label's artwork) |
 
 ## Radii, borders, cards, shadows
 
@@ -407,7 +436,7 @@ When a glyph is missing, take it from **Tabler Icons** outline (the official `@t
 # Caveats
 
 - **Font binaries.** The Figma file carries no font files; all four families load from Google Fonts. If the label licenses specific cuts, drop them into `assets/fonts/` and replace `tokens/fonts.css`.
-- **One deck from two.** The English deck is the base. From the 2025 Russian deck only the navy-duotone photography and the handle pill are kept; its pastel package cards, indigo bento figures and coloured chip lists are not used. Typeface follows the brandbook (Nunito Sans).
+- **One deck from two.** The English deck is the base. From the 2025 Russian deck the white slides (with blocks re-set in oxford blue), the navy-duotone photography and the handle pill are kept; its pastel package cards, violet bento figures and coloured chip lists are not used. Typeface follows the brandbook (Nunito Sans).
 - **Not references.** The older general deck and the Key Records decks and price list are not used as references (only their Tabler icons were adopted).
 - **Contacts.** Templates carry placeholders (`@account`, `name@company.com`, `www.site.kz`) — fill in the current ones per artefact.
 - **Photography.** No licensed brand photography ships with this repo — `assets/images/photo-placeholder.svg` stands in. Use the label's own artist, studio and concert photos.

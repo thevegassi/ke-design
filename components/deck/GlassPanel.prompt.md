@@ -1,4 +1,4 @@
-The tile of the system: the English deck's glass card on navy. Use it for figures, business lines and service packages. It always sits on `--surface-deck` (or another navy ground), next to `GlassRow` lists — never on white, lime or indigo.
+The tile of the system: the English deck's glass card on navy. Use it for figures, business lines and service packages. On navy it is glass; on a white ground pass `ground="light"` for a solid oxford-blue tile. Never on lime or indigo, never in pastel tints.
 
 ```jsx
 <GlassPanel value="30 000 000+">прослушиваний</GlassPanel>                          // figure

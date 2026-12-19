@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassPanel","sourcePath":"components/deck/GlassPanel.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"5339f95e5765","components/brand/Photo.jsx":"23cd1bf9cbe3","components/brand/TaglineLockup.jsx":"71e3b4233a24","components/brandbook/ColorSwatch.jsx":"238fdc4bc333","components/brandbook/LogoTile.jsx":"036157a74d47","components/brandbook/SectionHeading.jsx":"9b663e126174","components/icons/icon-data.js":"fea9885d9f5a","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"2a9a8befdbcc","components/channel/BannerImage.jsx":"95d89d2c2be0","components/content/Button.jsx":"516476e056f3","components/content/HandlePill.jsx":"0ac43cfceaca","components/deck/DeckHeader.jsx":"6ea579794cbc","components/deck/GlassPanel.jsx":"e016a159b1b8","components/deck/GlassRow.jsx":"337b2a5a1614","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"e53a78b3b3cf","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/Tag.jsx":"9b78da4d034e","components/social/MediaFrame.jsx":"8cdd389ae5f3","components/social/PostFrame.jsx":"b942bf404e86","slides/DeckSlides.jsx":"acf4863ff5c1","slides/Slides.jsx":"9fa4bad3f609","ui_kits/brandbook/Pages.jsx":"4f036dd22574","ui_kits/formats/Formats.jsx":"b0a4985eb86a","ui_kits/social/Screens.jsx":"be7cae66ae25","ui_kits/website/Site.jsx":"14dce2f96523"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassPanel","sourcePath":"components/deck/GlassPanel.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"NavyCard","sourcePath":"components/deck/NavyCard.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"HighlightTitle","sourcePath":"components/social/HighlightTitle.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"OutlineText","sourcePath":"components/social/OutlineText.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"},{"name":"Sticker","sourcePath":"components/social/Sticker.jsx"},{"name":"Swash","sourcePath":"components/social/Swash.jsx"},{"name":"Ticker","sourcePath":"components/social/Ticker.jsx"},{"name":"VinylMockup","sourcePath":"components/social/VinylMockup.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"c81f5f053ab5","components/brand/Photo.jsx":"3a760fe03c64","components/brand/TaglineLockup.jsx":"71e3b4233a24","components/brandbook/ColorSwatch.jsx":"238fdc4bc333","components/brandbook/LogoTile.jsx":"036157a74d47","components/brandbook/SectionHeading.jsx":"9b663e126174","components/icons/icon-data.js":"fea9885d9f5a","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"2a9a8befdbcc","components/channel/BannerImage.jsx":"95d89d2c2be0","components/content/Button.jsx":"516476e056f3","components/content/HandlePill.jsx":"0ac43cfceaca","components/deck/DeckHeader.jsx":"6ea579794cbc","components/deck/GlassPanel.jsx":"514a4ae673c5","components/deck/GlassRow.jsx":"a3b60d305533","components/deck/NavyCard.jsx":"fcd0b86839d2","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"e53a78b3b3cf","components/social/HighlightTitle.jsx":"734732998355","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/Tag.jsx":"9b78da4d034e","components/social/MediaFrame.jsx":"8cdd389ae5f3","components/social/OutlineText.jsx":"dded096629c2","components/social/PostFrame.jsx":"b942bf404e86","components/social/Sticker.jsx":"1deee41fea28","components/social/Swash.jsx":"e1c3043a3dd5","components/social/Ticker.jsx":"a0762bbe813b","components/social/VinylMockup.jsx":"d5adac0a1101","slides/DeckSlides.jsx":"4f41f45b676a","slides/Slides.jsx":"8bde25ac9c7e","ui_kits/brandbook/Pages.jsx":"4f036dd22574","ui_kits/formats/Formats.jsx":"48028800495e","ui_kits/social/Posts.jsx":"1578d01ab702","ui_kits/social/Screens.jsx":"1ab95d723e77","ui_kits/website/Site.jsx":"0f61a9972883"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -83,7 +83,7 @@ const {
    `mode="tile"` = repeated mark grid.  */
 function PatternField({
   mode = 'wash',
-  color = 'var(--ke-tropical-indigo)',
+  color = 'var(--ke-oxford-blue)',
   opacity,
   size = 180,
   children,
@@ -149,7 +149,15 @@ function _extends() { return _extends = Object.assign ? Object.assign.bind() : f
 /* Photo ground with the brand's treatments. `scrim` = 50% black (behind a logo),
    `scrim-soft` = 37% (thumbnails), `duotone` = #0C2350 in mix-blend-mode:color,
    `blur-scrim` = 8px blur + 50% black (logo on photo). `fade` adds the navy
-   top fade used behind headlines on duotone photos. */
+   top fade used behind headlines on duotone photos.
+   `mono` = the English deck's light cobalt monotone: the photo in greyscale
+   with #0C2350 in mix-blend-mode:color — whites stay white, shadows
+   go navy, full tonal range (bands under a title, photo mosaics).
+   `lime` = the same in lime (#D3FF33 in mix-blend-mode:color over greyscale):
+   blacks stay black, light goes acid lime — paired with a lime text panel.
+   `bw` = greyscale, slightly darkened — social posts and thumbnails.
+   `fade` = true | 'navy' (2025-deck top fade) | 'black' (social: photo sinks
+   into #0D0D0D at the bottom, behind the headline). */
 function Photo({
   src,
   treatment = 'none',
@@ -176,10 +184,17 @@ function Photo({
     "aria-hidden": "true",
     style: {
       ...layer,
-      background: `url(${src}) ${position} / cover no-repeat`,
-      filter: b ? `blur(${b}px)` : 'none'
+      background: `url("${src}") ${position} / cover no-repeat`,
+      filter: [treatment === 'mono' || treatment === 'lime' ? 'grayscale(1)' : '', treatment === 'bw' ? 'grayscale(1) brightness(.82) contrast(1.08)' : '', b ? `blur(${b}px)` : ''].join(' ').trim() || 'none'
     }
-  }), treatment === 'duotone' ? /*#__PURE__*/React.createElement("div", {
+  }), treatment === 'mono' || treatment === 'lime' ? /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
+    style: {
+      ...layer,
+      background: treatment === 'lime' ? 'var(--ke-lime)' : 'var(--ke-oxford-blue)',
+      mixBlendMode: 'color'
+    }
+  }) : null, treatment === 'duotone' ? /*#__PURE__*/React.createElement("div", {
     "aria-hidden": "true",
     style: {
       ...layer,
@@ -205,7 +220,7 @@ function Photo({
     style: {
       position: 'absolute',
       inset: 0,
-      background: 'var(--photo-duotone-fade)'
+      background: fade === 'black' ? 'linear-gradient(180deg, rgba(13,13,13,.55) 0%, rgba(13,13,13,0) 22%, rgba(13,13,13,0) 45%, #0D0D0D 92%)' : 'var(--photo-duotone-fade)'
     }
   }) : null, children ? /*#__PURE__*/React.createElement("div", {
     style: {
@@ -1229,8 +1244,10 @@ const {
    16px radius, rgba(255,255,255,.05) fill, 40px padding, 24px gap. Content,
    top to bottom, all optional: a lime icon (64px), a lime figure (Bold 130 /
    0.9, hero tracking), a title (SemiBold 40, lime or white), body copy and a
-   list of items with lime dots (Regular 32 / 1.1, white). */
+   list of items with lime dots (Regular 32 / 1.1, white). `ground="light"`
+   swaps the glass for a solid oxford-blue fill on white grounds. */
 function GlassPanel({
+  ground = 'dark',
   icon,
   value,
   title,
@@ -1259,7 +1276,7 @@ function GlassPanel({
   return /*#__PURE__*/React.createElement("div", _extends({
     style: {
       borderRadius: u(16),
-      background: 'var(--surface-row-glass)',
+      background: ground === 'light' ? 'var(--ke-oxford-blue)' : 'var(--surface-row-glass)',
       padding: u(40),
       display: 'flex',
       flexDirection: 'column',
@@ -1335,11 +1352,17 @@ try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 /* Content row on a dark ground: 16px radius, rgba(255,255,255,.05) fill,
    30px padding, Nunito Sans Regular 32px / 1.1 at the deck tracking. The only
-   list style of the system: lists always sit on navy, never on light grounds.
-   `caption` adds a second, 60%-opacity line (e.g. an audience and its benefit). */
+   list style of the system. `caption` adds a second, 60%-opacity line (e.g. an
+   audience and its benefit). `ground="light"` is the same row on a white
+   ground: a solid oxford-blue fill (the 2025 deck's white slides, re-set in the
+   brand's core colours). `ground="lime"`: a #DEFF66 row with oxford-blue type
+   on a pale-lime panel. `variant="outline"`: no fill, a 2px white 60% outline
+   (2025 deck, on navy panels next to a photo). */
 function GlassRow({
   children,
   caption,
+  ground = 'dark',
+  variant = 'fill',
   size = 32,
   ink = 'var(--ke-white)',
   scale = 1,
@@ -1347,6 +1370,7 @@ function GlassRow({
   ...rest
 }) {
   const u = n => n * scale;
+  const tint = ground === 'lime' ? 'var(--ke-oxford-blue)' : ink;
   const t = {
     textBox: 'trim-both cap alphabetic',
     fontFamily: 'var(--font-deck)',
@@ -1354,13 +1378,14 @@ function GlassRow({
     fontSize: u(size),
     lineHeight: 1.1,
     letterSpacing: 'var(--tracking-deck)',
-    color: ink,
+    color: tint,
     textWrap: 'pretty'
   };
   return /*#__PURE__*/React.createElement("div", _extends({
     style: {
       borderRadius: u(16),
-      background: 'var(--surface-row-glass)',
+      background: variant === 'outline' ? 'transparent' : ground === 'light' ? 'var(--ke-oxford-blue)' : ground === 'lime' ? 'var(--ke-lime-200)' : 'var(--surface-row-glass)',
+      boxShadow: variant === 'outline' ? `inset 0 0 0 ${Math.max(1, u(2))}px rgba(255,255,255,.6)` : 'none',
       padding: u(30),
       display: 'flex',
       flexDirection: caption ? 'column' : 'row',
@@ -1383,6 +1408,115 @@ function GlassRow({
 }
 Object.assign(__ds_scope, { GlassRow, __ds_default_components_deck_GlassRow: GlassRow });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/deck/GlassRow.jsx", error: String((e && e.message) || e) }); }
+
+// components/deck/NavyCard.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+const {
+  Icon
+} = __ds_scope;
+/* Navy card on a white ground (English deck "Who we are" slide): 30px radius,
+   the deck gradient with the tiled-mark watermark at 12% and a soft lime glow,
+   60px padding. Lime ExtraBold uppercase title (48px), white body (32px), an
+   optional large lime Huge-icons glyph (240px) in the right or bottom-right
+   corner. Cards sit 10px apart and may bleed off the slide edge. */
+function NavyCard({
+  title,
+  children,
+  icon,
+  iconSize = 240,
+  iconPlace = 'right',
+  scale = 1,
+  style,
+  ...rest
+}) {
+  const u = n => n * scale;
+  const t = {
+    textBox: 'trim-both cap alphabetic',
+    fontFamily: 'var(--font-deck)',
+    letterSpacing: 'var(--tracking-deck)',
+    margin: 0
+  };
+  const iconPos = iconPlace === 'bottom-right' ? {
+    right: u(40),
+    bottom: u(40)
+  } : {
+    right: u(54),
+    top: '50%',
+    transform: 'translateY(-50%)'
+  };
+  return /*#__PURE__*/React.createElement("div", _extends({
+    style: {
+      position: 'relative',
+      overflow: 'hidden',
+      borderRadius: u(30),
+      background: 'var(--surface-deck)',
+      padding: u(60),
+      boxSizing: 'border-box',
+      display: 'flex',
+      flexDirection: 'column',
+      gap: u(30),
+      color: 'var(--ke-white)',
+      ...style
+    }
+  }, rest), /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      inset: 0,
+      background: `url(${NavyCard.watermark}) 0 0 / ${u(2808)}px auto repeat`,
+      opacity: 0.12,
+      mixBlendMode: 'overlay',
+      pointerEvents: 'none'
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      right: '-20%',
+      top: '-40%',
+      width: '60%',
+      aspectRatio: '1',
+      borderRadius: '50%',
+      background: 'var(--ke-lime)',
+      filter: `blur(${u(200)}px)`,
+      opacity: 0.18,
+      pointerEvents: 'none'
+    }
+  }), title ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      ...t,
+      position: 'relative',
+      fontWeight: 800,
+      fontSize: u(48),
+      lineHeight: 1,
+      textTransform: 'uppercase',
+      color: 'var(--ke-lime)'
+    }
+  }, title) : null, children ? /*#__PURE__*/React.createElement("div", {
+    style: {
+      ...t,
+      position: 'relative',
+      fontWeight: 400,
+      fontSize: u(32),
+      lineHeight: 1.1,
+      maxWidth: icon ? `calc(100% - ${u(iconSize + 60)}px)` : undefined,
+      textWrap: 'pretty'
+    }
+  }, children) : null, icon ? /*#__PURE__*/React.createElement(Icon, {
+    name: icon,
+    size: u(iconSize),
+    style: {
+      position: 'absolute',
+      color: 'var(--ke-lime)',
+      ...iconPos
+    }
+  }) : null);
+}
+/* Watermark tile; override when the page is not served from the repo root's depth of two. */
+NavyCard.watermark = new URL('assets/patterns/pattern-deck-tile-lime.svg', document.currentScript ? document.currentScript.src.replace(/_ds_bundle\.js.*$/, '') : location.href).href;
+Object.assign(__ds_scope, { NavyCard, __ds_default_components_deck_NavyCard: NavyCard });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/deck/NavyCard.jsx", error: String((e && e.message) || e) }); }
 
 // components/release/ReleaseCover.jsx
 try { (() => {
@@ -1501,6 +1635,56 @@ function StreamingCard({
 }
 Object.assign(__ds_scope, { StreamingCard, __ds_default_components_release_StreamingCard: StreamingCard });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/release/StreamingCard.jsx", error: String((e && e.message) || e) }); }
+
+// components/social/HighlightTitle.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/* Thumbnail title on a full-bleed bar (YouTube thumbnails): a lime or white
+   bar runs from the left edge to ~75% of the frame; inside, a Light first line
+   and a Bold second line in near-black. A cut-out subject may overlap the
+   bar's right end. */
+function HighlightTitle({
+  light,
+  bold,
+  bar = 'var(--ke-lime)',
+  ink = 'var(--ke-near-black)',
+  width = 980,
+  size = 72,
+  style,
+  ...rest
+}) {
+  return /*#__PURE__*/React.createElement("div", _extends({
+    style: {
+      background: bar,
+      width,
+      boxSizing: 'border-box',
+      padding: `${size * 0.42}px ${size}px ${size * 0.42}px 72px`,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: size * 0.3,
+      color: ink,
+      ...style
+    }
+  }, rest), light ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 300,
+      fontSize: size,
+      lineHeight: 1
+    }
+  }, light) : null, bold ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 700,
+      fontSize: size,
+      lineHeight: 1
+    }
+  }, bold) : null);
+}
+Object.assign(__ds_scope, { HighlightTitle, __ds_default_components_social_HighlightTitle: HighlightTitle });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/HighlightTitle.jsx", error: String((e && e.message) || e) }); }
 
 // components/social/IconBadgePost.jsx
 try { (() => {
@@ -1683,6 +1867,40 @@ function MediaFrame({
 Object.assign(__ds_scope, { MediaFrame, __ds_default_components_social_MediaFrame: MediaFrame });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/MediaFrame.jsx", error: String((e && e.message) || e) }); }
 
+// components/social/OutlineText.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/* Outlined display type from the social posts: transparent fill, a stroke in
+   white or lime ("2023" next to a solid "TOUR"; the KEY / КОНКУРС word walls).
+   Nunito Sans; `stroke` is in px at the rendered size. */
+function OutlineText({
+  children,
+  color = 'var(--ke-white)',
+  stroke = 3,
+  size = 120,
+  weight = 600,
+  fill = 'transparent',
+  style,
+  ...rest
+}) {
+  return /*#__PURE__*/React.createElement("span", _extends({
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: weight,
+      fontSize: size,
+      lineHeight: 1,
+      color: fill,
+      WebkitTextStroke: `${stroke}px ${color}`,
+      paintOrder: 'stroke fill',
+      whiteSpace: 'nowrap',
+      ...style
+    }
+  }, rest), children);
+}
+Object.assign(__ds_scope, { OutlineText, __ds_default_components_social_OutlineText: OutlineText });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/OutlineText.jsx", error: String((e && e.message) || e) }); }
+
 // components/social/PostFrame.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
@@ -1781,6 +1999,294 @@ function PostFrame({
 Object.assign(__ds_scope, { PostFrame, __ds_default_components_social_PostFrame: PostFrame });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/PostFrame.jsx", error: String((e && e.message) || e) }); }
 
+// components/social/Sticker.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+const {
+  useId
+} = React;
+/* Sticker set from the announcement carousel. `burst`: a lime 24-point seal
+   with text running round its edge; `circle`: an oxford-blue disc with the same
+   circular text; `pill`: a rounded plate (near-black with lime type, or white
+   with navy) set at a slight angle. Stack two or three, overlapping, on a white
+   post — never more than one stack per artwork. */
+function Sticker({
+  shape = 'burst',
+  text = 'JAŃA',
+  label,
+  size = 320,
+  rotate = 0,
+  background,
+  ink,
+  style,
+  ...rest
+}) {
+  const id = useId().replace(/:/g, '');
+  if (shape === 'pill') {
+    return /*#__PURE__*/React.createElement("span", _extends({
+      style: {
+        display: 'inline-flex',
+        flexDirection: 'column',
+        padding: `${size * 0.09}px ${size * 0.14}px`,
+        borderRadius: size * 0.08,
+        background: background || 'var(--ke-near-black)',
+        color: ink || 'var(--ke-lime)',
+        transform: `rotate(${rotate}deg)`,
+        textBox: 'trim-both cap alphabetic',
+        fontFamily: 'var(--font-display)',
+        fontWeight: 800,
+        fontSize: size * 0.16,
+        lineHeight: 1.05,
+        textTransform: 'uppercase',
+        whiteSpace: 'pre-line',
+        ...style
+      }
+    }, rest), text);
+  }
+  const burst = shape === 'burst';
+  const pts = [];
+  for (let i = 0; i < 48; i++) {
+    const a = Math.PI * 2 * i / 48;
+    const r = i % 2 ? 0.43 : 0.5;
+    pts.push(`${50 + r * 100 * Math.cos(a)},${50 + r * 100 * Math.sin(a)}`);
+  }
+  const bg = background || (burst ? 'var(--ke-lime)' : 'var(--ke-oxford-blue)');
+  const fg = ink || (burst ? 'var(--ke-oxford-blue)' : 'var(--ke-white)');
+  const ring = (text + ' · ').repeat(4);
+  return /*#__PURE__*/React.createElement("svg", _extends({
+    viewBox: "0 0 100 100",
+    width: size,
+    height: size,
+    style: {
+      transform: `rotate(${rotate}deg)`,
+      overflow: 'visible',
+      ...style
+    }
+  }, rest), /*#__PURE__*/React.createElement("defs", null, /*#__PURE__*/React.createElement("path", {
+    id: id,
+    d: "M50,50 m-33,0 a33,33 0 1,1 66,0 a33,33 0 1,1 -66,0"
+  })), burst ? /*#__PURE__*/React.createElement("polygon", {
+    points: pts.join(' '),
+    fill: bg
+  }) : /*#__PURE__*/React.createElement("circle", {
+    cx: "50",
+    cy: "50",
+    r: "48",
+    fill: bg
+  }), /*#__PURE__*/React.createElement("text", {
+    fill: fg,
+    style: {
+      fontFamily: 'var(--font-display)',
+      fontWeight: 800,
+      fontSize: 9.5,
+      letterSpacing: 1.2,
+      textTransform: 'uppercase'
+    }
+  }, /*#__PURE__*/React.createElement("textPath", {
+    href: `#${id}`,
+    startOffset: "0"
+  }, ring)), label ? /*#__PURE__*/React.createElement("text", {
+    x: "50",
+    y: "54",
+    textAnchor: "middle",
+    fill: fg,
+    style: {
+      fontFamily: 'var(--font-display)',
+      fontWeight: 800,
+      fontSize: 12
+    }
+  }, label) : null);
+}
+Object.assign(__ds_scope, { Sticker, __ds_default_components_social_Sticker: Sticker });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/Sticker.jsx", error: String((e && e.message) || e) }); }
+
+// components/social/Swash.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/* Hand-drawn lime underline from the backstage post: a single loose stroke
+   under the last line of a headline, ending in a small loop. Width follows
+   the line it underlines. */
+function Swash({
+  width = 640,
+  color = 'var(--ke-lime)',
+  strokeWidth = 4,
+  style,
+  ...rest
+}) {
+  return /*#__PURE__*/React.createElement("svg", _extends({
+    "aria-hidden": "true",
+    viewBox: "0 0 640 40",
+    width: width,
+    height: width / 16,
+    preserveAspectRatio: "none",
+    style: {
+      overflow: 'visible',
+      ...style
+    }
+  }, rest), /*#__PURE__*/React.createElement("path", {
+    d: "M4 30 C 90 12, 230 6, 360 14 S 560 30, 610 18 C 628 13, 632 4, 620 6 C 608 8, 612 22, 636 20",
+    fill: "none",
+    stroke: color,
+    strokeWidth: strokeWidth,
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    vectorEffect: "non-scaling-stroke"
+  }));
+}
+Object.assign(__ds_scope, { Swash, __ds_default_components_social_Swash: Swash });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/Swash.jsx", error: String((e && e.message) || e) }); }
+
+// components/social/Ticker.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/* Repeated-word ticker from the posts and stories ("backstage backstage …",
+   "snippet snippet …"): one word in Nunito Sans Black, lime fill with a dark
+   stroke so it reads on any photo, repeated across the full width and cropped
+   at both edges. Lay it along the bottom edge or across the photo. */
+function Ticker({
+  word = 'backstage',
+  size = 64,
+  fill = 'var(--ke-lime)',
+  stroke = 'var(--ke-near-black)',
+  strokeWidth,
+  gap = 0.6,
+  count = 8,
+  style,
+  ...rest
+}) {
+  const sw = strokeWidth ?? Math.max(2, size * 0.09);
+  return /*#__PURE__*/React.createElement("div", _extends({
+    "aria-hidden": "true",
+    style: {
+      display: 'flex',
+      gap: size * gap,
+      whiteSpace: 'nowrap',
+      overflow: 'hidden',
+      ...style
+    }
+  }, rest), Array.from({
+    length: count
+  }, (_, i) => /*#__PURE__*/React.createElement("span", {
+    key: i,
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 900,
+      fontSize: size,
+      lineHeight: 1,
+      letterSpacing: '-0.02em',
+      color: fill,
+      WebkitTextStroke: `${sw}px ${stroke}`,
+      paintOrder: 'stroke fill',
+      flexShrink: 0
+    }
+  }, word)));
+}
+Object.assign(__ds_scope, { Ticker, __ds_default_components_social_Ticker: Ticker });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/Ticker.jsx", error: String((e && e.message) || e) }); }
+
+// components/social/VinylMockup.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/* Release package mock-up from the "new releases" post: the square cover, an
+   inner sleeve with the tracklist half pulled out, and a black vinyl with a
+   lime label sliding out to the right. Pass the cover as children (usually a
+   ReleaseCover). Width = the cover edge; the whole object is ~1.75× wide. */
+function VinylMockup({
+  size = 440,
+  tracks = ['TRACK', 'TRACK', 'TRACK', 'TRACK', 'TRACK', 'TRACK'],
+  label = 'var(--ke-lime)',
+  children,
+  style,
+  ...rest
+}) {
+  const u = size / 440;
+  return /*#__PURE__*/React.createElement("div", _extends({
+    style: {
+      position: 'relative',
+      width: size * 1.78,
+      height: size,
+      ...style
+    }
+  }, rest), /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      left: size * 0.78,
+      top: -size * 0.01,
+      width: size * 1.02,
+      height: size * 1.02,
+      borderRadius: '50%',
+      background: 'repeating-radial-gradient(circle, #111 0 2px, #1c1c1c 2px 4px)',
+      boxShadow: 'inset 0 0 0 1px #000'
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      inset: '33%',
+      borderRadius: '50%',
+      background: label
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      inset: '49%',
+      borderRadius: '50%',
+      background: '#111'
+    }
+  })), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: size * 0.5,
+      top: size * 0.02,
+      width: size * 0.96,
+      height: size * 0.96,
+      background: 'var(--ke-off-white)',
+      boxSizing: 'border-box',
+      padding: 28 * u,
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'flex-end'
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 700,
+      fontSize: 30 * u,
+      color: 'var(--ke-near-black)'
+    }
+  }, "TRACKLIST"), /*#__PURE__*/React.createElement("div", {
+    style: {
+      marginTop: 'auto',
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 6 * u,
+      alignItems: 'flex-end'
+    }
+  }, tracks.map((t, i) => /*#__PURE__*/React.createElement("span", {
+    key: i,
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontSize: 18 * u,
+      color: 'var(--ke-near-black)'
+    }
+  }, String(i + 1).padStart(2, '0'), " ", /*#__PURE__*/React.createElement("b", null, t))))), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 0,
+      top: 0,
+      width: size,
+      height: size,
+      overflow: 'hidden',
+      boxShadow: '12px 0 24px rgba(0,0,0,.18)'
+    }
+  }, children));
+}
+Object.assign(__ds_scope, { VinylMockup, __ds_default_components_social_VinylMockup: VinylMockup });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/social/VinylMockup.jsx", error: String((e && e.message) || e) }); }
+
 __ds_ns.Logo = __ds_scope.Logo;
 __ds_ns.PatternField = __ds_scope.PatternField;
 __ds_ns.Photo = __ds_scope.Photo;
@@ -1796,19 +2302,30 @@ __ds_ns.HandlePill = __ds_scope.HandlePill;
 __ds_ns.DeckHeader = __ds_scope.DeckHeader;
 __ds_ns.GlassPanel = __ds_scope.GlassPanel;
 __ds_ns.GlassRow = __ds_scope.GlassRow;
+__ds_ns.NavyCard = __ds_scope.NavyCard;
 __ds_ns.ReleaseCover = __ds_scope.ReleaseCover;
 __ds_ns.StreamingCard = __ds_scope.StreamingCard;
+__ds_ns.HighlightTitle = __ds_scope.HighlightTitle;
 __ds_ns.IconBadgePost = __ds_scope.IconBadgePost;
 __ds_ns.Tag = __ds_scope.Tag;
 __ds_ns.MediaFrame = __ds_scope.MediaFrame;
+__ds_ns.OutlineText = __ds_scope.OutlineText;
 __ds_ns.PostFrame = __ds_scope.PostFrame;
+__ds_ns.Sticker = __ds_scope.Sticker;
+__ds_ns.Swash = __ds_scope.Swash;
+__ds_ns.Ticker = __ds_scope.Ticker;
+__ds_ns.VinylMockup = __ds_scope.VinylMockup;
 
 // slides/DeckSlides.jsx
 try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
 const {
   Photo,
   DeckHeader,
-  GlassRow
+  GlassRow,
+  NavyCard,
+  Icon,
+  HandlePill
 } = window.KeyEntertainmentDesignSystem_27049e;
 const DECK_PHOTO = '../assets/images/photo-placeholder.svg';
 const DECK_PATTERNS = '../assets/patterns/';
@@ -1864,14 +2381,13 @@ const deckBodyLight = {
   margin: 0
 };
 
-/* Mission: navy text half (lime title, glass rows for the audiences) + duotone
-   photo half. */
+/* Mission (2025 deck layout in core colours): white text half with oxford-blue
+   rows, duotone photo half. */
 function MissionSlide({
   scale = 1
 }) {
   return /*#__PURE__*/React.createElement(Canvas, {
-    scale: scale,
-    background: "var(--surface-deck)"
+    scale: scale
   }, /*#__PURE__*/React.createElement(Photo, {
     src: DECK_PHOTO,
     treatment: "duotone",
@@ -1882,19 +2398,6 @@ function MissionSlide({
       width: 960,
       height: 1080
     }
-  }), /*#__PURE__*/React.createElement("img", {
-    "aria-hidden": "true",
-    src: DECK_PATTERNS + 'pattern-deck-tile-lime.svg',
-    alt: "",
-    style: {
-      position: 'absolute',
-      left: 0,
-      top: 0,
-      width: 2808,
-      opacity: 0.12,
-      mixBlendMode: 'overlay',
-      clipPath: 'inset(0 1848px 0 0)'
-    }
   }), /*#__PURE__*/React.createElement("div", {
     style: {
       position: 'absolute',
@@ -1903,11 +2406,12 @@ function MissionSlide({
       width: 1800
     }
   }, /*#__PURE__*/React.createElement(DeckHeader, {
+    ground: "photo",
     handle: "@account"
   })), /*#__PURE__*/React.createElement("h2", {
     style: {
       ...deckTitleLight,
-      color: 'var(--ke-lime)',
+      color: 'var(--ke-oxford-blue)',
       width: 840
     }
   }, "\u041D\u0430\u0448\u0430 \u043C\u0438\u0441\u0441\u0438\u044F"), /*#__PURE__*/React.createElement("p", {
@@ -1917,7 +2421,7 @@ function MissionSlide({
       left: 60,
       top: 300,
       width: 840,
-      color: 'var(--ke-white)'
+      color: 'var(--ke-oxford-blue)'
     }
   }, "\u041C\u044B \u0441\u043E\u0437\u0434\u0430\u0451\u043C \u043D\u0435 \u043F\u0440\u043E\u0441\u0442\u043E \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432 \u2014", /*#__PURE__*/React.createElement("br", null), "\u043C\u044B \u0441\u043E\u0437\u0434\u0430\u0451\u043C \u0431\u0440\u0435\u043D\u0434\u044B."), /*#__PURE__*/React.createElement("div", {
     style: {
@@ -1933,8 +2437,7 @@ function MissionSlide({
     style: {
       ...deckBodyLight,
       fontSize: 32,
-      color: 'var(--ke-white)',
-      opacity: 0.75
+      color: 'var(--ke-oxford-blue)'
     }
   }, "Key Entertainment \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442 \u043D\u043E\u0432\u044B\u0435 \u0432\u043E\u0437\u043C\u043E\u0436\u043D\u043E\u0441\u0442\u0438 \u0434\u043B\u044F:"), /*#__PURE__*/React.createElement("div", {
     style: {
@@ -1943,10 +2446,13 @@ function MissionSlide({
       gap: 10
     }
   }, /*#__PURE__*/React.createElement(GlassRow, {
+    ground: "light",
     caption: "\u0441\u0442\u0430\u0440\u0442 \u0438 \u0431\u044B\u0441\u0442\u0440\u044B\u0439 \u0440\u043E\u0441\u0442"
   }, "\u043D\u0430\u0447\u0438\u043D\u0430\u044E\u0449\u0438\u0445 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432"), /*#__PURE__*/React.createElement(GlassRow, {
+    ground: "light",
     caption: "\u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0438 \u043D\u043E\u0432\u044B\u0435 \u0440\u044B\u043D\u043A\u0438"
   }, "\u0441\u043E\u0441\u0442\u043E\u044F\u0432\u0448\u0438\u0445\u0441\u044F \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432"), /*#__PURE__*/React.createElement(GlassRow, {
+    ground: "light",
     caption: "\u043F\u0440\u043E\u0437\u0440\u0430\u0447\u043D\u044B\u0435 \u0438 \u043F\u0440\u043E\u0433\u043D\u043E\u0437\u0438\u0440\u0443\u0435\u043C\u044B\u0435 \u0432\u043B\u043E\u0436\u0435\u043D\u0438\u044F"
   }, "\u0438\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u043E\u0432 \u0438 \u043F\u0430\u0440\u0442\u043D\u0451\u0440\u043E\u0432"))));
 }
@@ -2016,10 +2522,434 @@ function PhotoBandSlide({
     }
   }, "\u041A\u0442\u043E \u043C\u044B \u0438 \u0437\u0430\u0447\u0435\u043C \u043C\u044B \u043D\u0443\u0436\u043D\u044B"));
 }
+
+/* Who we are (English deck, white): title and intro top-left, then a bento of
+   navy cards bleeding off the right and bottom edges. */
+function AboutSlide({
+  scale = 1,
+  title = 'Кто мы',
+  intro = 'Key Entertainment — команда с более чем 10-летним опытом: эксперты в музыке, брендинге, PR и маркетинге. Мы соединяем артистов, компании и площадки и превращаем проекты в системный инструмент роста, репутации и прибыли.',
+  mission = 'создать прозрачную систему сотрудничества артистов, брендов и площадок, где каждый получает рост, прибыль и репутацию.',
+  goal = 'повышать ценность и капитализацию бренда артиста.',
+  history = 'Компания основана в 2015 году. За 10 лет — путь от сети музыкальных студий в шести городах Казахстана до крупной продюсерской и коммуникационной структуры.'
+}) {
+  return /*#__PURE__*/React.createElement(Canvas, {
+    scale: scale
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 60,
+      top: 60,
+      width: 1800
+    }
+  }, /*#__PURE__*/React.createElement(DeckHeader, {
+    ground: "light",
+    section: "Key Entertainment",
+    folio: "01",
+    handle: "@account"
+  })), /*#__PURE__*/React.createElement("h2", {
+    style: {
+      ...deckTitleLight,
+      color: 'var(--ke-oxford-blue)',
+      width: 700
+    }
+  }, title), /*#__PURE__*/React.createElement("p", {
+    style: {
+      ...deckBodyLight,
+      fontSize: 32,
+      position: 'absolute',
+      left: 60,
+      top: 307,
+      width: 684,
+      color: 'var(--ke-oxford-blue)'
+    }
+  }, intro), /*#__PURE__*/React.createElement(NavyCard, {
+    title: "\u041C\u0438\u0441\u0441\u0438\u044F",
+    icon: "HugeIconInterfaceSolidGlobe",
+    style: {
+      position: 'absolute',
+      left: 814,
+      top: 180,
+      width: 1136,
+      height: 391
+    }
+  }, mission), /*#__PURE__*/React.createElement(NavyCard, {
+    title: "\u041D\u0430\u0448\u0430 \u0446\u0435\u043B\u044C",
+    icon: "HugeIconBusinessSolidTarget",
+    iconPlace: "bottom-right",
+    style: {
+      position: 'absolute',
+      left: -30,
+      top: 581,
+      width: 834,
+      height: 529,
+      paddingLeft: 90
+    }
+  }, goal), /*#__PURE__*/React.createElement(NavyCard, {
+    title: "\u0418\u0441\u0442\u043E\u0440\u0438\u044F",
+    style: {
+      position: 'absolute',
+      left: 814,
+      top: 581,
+      width: 1136,
+      height: 529
+    }
+  }, history));
+}
+
+/* Section intro (English deck, white): title, two-column intro, then a
+   full-bleed `mono` photo band filling the lower half. */
+function PhotoIntroSlide({
+  scale = 1,
+  section = 'Key Booking Agency',
+  folio = '16',
+  title = 'Key Booking Agency',
+  left = 'Key Booking Agency — новая система управления, в которой партнёры получают полный цикл услуг в одной структуре.',
+  right = 'Мы объединяем интересы артистов, организаторов и брендов и создаём эффективные события любого масштаба: от концепции и логистики до аналитики и финансов.'
+}) {
+  return /*#__PURE__*/React.createElement(Canvas, {
+    scale: scale
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 60,
+      top: 60,
+      width: 1800
+    }
+  }, /*#__PURE__*/React.createElement(DeckHeader, {
+    ground: "light",
+    section: section,
+    folio: folio,
+    handle: "@account"
+  })), /*#__PURE__*/React.createElement("h2", {
+    style: {
+      ...deckTitleLight,
+      color: 'var(--ke-oxford-blue)',
+      width: 1800
+    }
+  }, title), /*#__PURE__*/React.createElement("p", {
+    style: {
+      ...deckBodyLight,
+      fontSize: 32,
+      position: 'absolute',
+      left: 60,
+      top: 307,
+      width: 580,
+      color: 'var(--ke-oxford-blue)'
+    }
+  }, left), /*#__PURE__*/React.createElement("p", {
+    style: {
+      ...deckBodyLight,
+      fontSize: 32,
+      position: 'absolute',
+      left: 714,
+      top: 307,
+      width: 1146,
+      color: 'var(--ke-oxford-blue)'
+    }
+  }, right), /*#__PURE__*/React.createElement(Photo, {
+    src: DECK_PHOTO,
+    treatment: "mono",
+    style: {
+      position: 'absolute',
+      left: 0,
+      top: 494,
+      width: 1920,
+      height: 586
+    }
+  }));
+}
+
+/* Audience page (English deck, white): a light card with an icon tile,
+   heading, oxford-blue chips and a result line, beside a mosaic of `mono`
+   photo tiles (16px radius, 12px gaps). */
+function MosaicSlide({
+  scale = 1,
+  section = 'Key Booking Agency',
+  folio = '19',
+  title = 'Для кого?',
+  heading = 'Организаторам и компаниям',
+  body = 'Сервис для тех, кто проводит события любого масштаба — от частных мероприятий до больших фестивалей и корпоративов.',
+  chips = ['подбор и букинг артистов', 'райдер и логистика', 'договоры и документы', 'PR и контент после события', 'координация на площадке и аналитика'],
+  result = 'решение под ключ без лишних рисков и бюрократии.'
+}) {
+  const tile = (x, y, w, h) => /*#__PURE__*/React.createElement(Photo, {
+    key: x + '-' + y,
+    src: DECK_PHOTO,
+    treatment: "mono",
+    style: {
+      position: 'absolute',
+      left: x,
+      top: y,
+      width: w,
+      height: h,
+      borderRadius: 16
+    }
+  });
+  const t = {
+    textBox: 'trim-both cap alphabetic',
+    fontFamily: 'var(--font-deck)',
+    letterSpacing: 'var(--tracking-deck)',
+    color: 'var(--ke-oxford-blue)',
+    margin: 0
+  };
+  return /*#__PURE__*/React.createElement(Canvas, {
+    scale: scale
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 60,
+      top: 60,
+      width: 1800
+    }
+  }, /*#__PURE__*/React.createElement(DeckHeader, {
+    ground: "light",
+    section: section,
+    folio: folio,
+    handle: "@account"
+  })), /*#__PURE__*/React.createElement("h2", {
+    style: {
+      ...deckTitleLight,
+      color: 'var(--ke-oxford-blue)',
+      width: 1800
+    }
+  }, title), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 60,
+      top: 326,
+      width: 894,
+      height: 694,
+      borderRadius: 16,
+      background: 'var(--ke-blue-50)',
+      padding: 30,
+      boxSizing: 'border-box',
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 30
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      gap: 30
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      width: 220,
+      height: 220,
+      flexShrink: 0,
+      borderRadius: 16,
+      background: 'var(--ke-blue-100)',
+      display: 'grid',
+      placeItems: 'center'
+    }
+  }, /*#__PURE__*/React.createElement(Icon, {
+    name: "HugeIconInterfaceSolidHome",
+    size: 110,
+    style: {
+      color: 'var(--ke-oxford-blue)',
+      opacity: 0.4
+    }
+  })), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 24,
+      paddingTop: 20
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: {
+      ...t,
+      fontWeight: 600,
+      fontSize: 36
+    }
+  }, heading), /*#__PURE__*/React.createElement("p", {
+    style: {
+      ...t,
+      fontSize: 28,
+      lineHeight: 1.15
+    }
+  }, body))), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      flexWrap: 'wrap',
+      gap: 8
+    }
+  }, chips.map(c => /*#__PURE__*/React.createElement(GlassRow, {
+    key: c,
+    ground: "light",
+    size: 26,
+    scale: 0.8,
+    style: {
+      borderRadius: 8
+    }
+  }, c))), /*#__PURE__*/React.createElement("p", {
+    style: {
+      ...t,
+      fontSize: 28,
+      lineHeight: 1.15,
+      marginTop: 'auto'
+    }
+  }, /*#__PURE__*/React.createElement("b", {
+    style: {
+      fontWeight: 700
+    }
+  }, "\u0420\u0435\u0437\u0443\u043B\u044C\u0442\u0430\u0442:"), " ", result)), [tile(966, 326, 290, 290), tile(966, 628, 290, 392), tile(1268, 326, 290, 400), tile(1268, 738, 290, 282), tile(1570, 326, 290, 222), tile(1570, 560, 290, 222), tile(1570, 794, 290, 226)]);
+}
+
+/* Split (2025 deck): a coloured text panel on the left half, a tinted photo on
+   the right. Three tones, each with its own photo treatment and rows:
+   navy  — lime title, white copy, outlined rows; cobalt `mono` photo with a
+           thin lime line traced along a contour of the image.
+   lime  — oxford-blue title and copy, solid oxford-blue rows; `lime` photo.
+   pale  — #F4FFCC panel, oxford-blue type, #DEFF66 rows; cobalt `mono` photo. */
+const SPLIT = {
+  navy: {
+    bg: 'var(--surface-deck)',
+    title: 'var(--ke-lime)',
+    ink: 'var(--ke-white)',
+    photo: 'mono',
+    header: 'dark',
+    row: {
+      variant: 'outline'
+    },
+    foot: 'var(--ke-lime)'
+  },
+  lime: {
+    bg: 'var(--ke-lime)',
+    title: 'var(--ke-oxford-blue)',
+    ink: 'var(--ke-oxford-blue)',
+    photo: 'lime',
+    header: 'light',
+    row: {
+      ground: 'light'
+    },
+    foot: 'var(--ke-oxford-blue)'
+  },
+  pale: {
+    bg: 'var(--ke-lime-100)',
+    title: 'var(--ke-oxford-blue)',
+    ink: 'var(--ke-oxford-blue)',
+    photo: 'mono',
+    header: 'light',
+    row: {
+      ground: 'lime'
+    },
+    foot: 'var(--ke-oxford-blue)'
+  }
+};
+function SplitSlide({
+  scale = 1,
+  tone = 'navy',
+  title = 'Почему дистрибуции недостаточно?',
+  intro = 'Сегодня мало просто загрузить трек в Apple Music или Spotify. Артисту нужны данные, которые формируют его ценность:',
+  rows = [['где и кто слушает'], ['сколько создаётся контента под трек'], ['кто использует музыку', 'блогеры, бренды, инфлюенсеры']],
+  foot = 'Эта аналитика — основа рекламных контрактов, инвестиций и выхода на международные сцены.'
+}) {
+  const k = SPLIT[tone];
+  return /*#__PURE__*/React.createElement(Canvas, {
+    scale: scale,
+    background: k.bg
+  }, /*#__PURE__*/React.createElement(Photo, {
+    src: DECK_PHOTO,
+    treatment: k.photo,
+    style: {
+      position: 'absolute',
+      right: 0,
+      top: 0,
+      width: 960,
+      height: 1080
+    }
+  }), tone === 'navy' ? /*#__PURE__*/React.createElement("svg", {
+    "aria-hidden": "true",
+    viewBox: "0 0 960 1080",
+    style: {
+      position: 'absolute',
+      right: 0,
+      top: 0,
+      width: 960,
+      height: 1080
+    }
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M0 610 C 260 560, 640 560, 960 640",
+    fill: "none",
+    stroke: "var(--ke-lime)",
+    strokeWidth: "3"
+  })) : null, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 60,
+      top: 60,
+      width: 1800
+    }
+  }, /*#__PURE__*/React.createElement(DeckHeader, {
+    ground: k.header === 'dark' ? 'dark' : 'light',
+    handle: ""
+  })), /*#__PURE__*/React.createElement(HandlePill, {
+    color: "var(--ke-lime)",
+    style: {
+      position: 'absolute',
+      right: 60,
+      top: 60
+    }
+  }, "@account"), /*#__PURE__*/React.createElement("h2", {
+    style: {
+      ...deckTitleLight,
+      top: 190,
+      color: k.title,
+      width: 840
+    }
+  }, title), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 60,
+      top: 460,
+      width: 840,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 30
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: {
+      ...deckBodyLight,
+      fontSize: 32,
+      color: k.ink
+    }
+  }, intro), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 10
+    }
+  }, rows.map(([r, c]) => /*#__PURE__*/React.createElement(GlassRow, _extends({
+    key: r
+  }, k.row, {
+    caption: c,
+    size: 28,
+    style: {
+      padding: 22
+    }
+  }), r)))), /*#__PURE__*/React.createElement("p", {
+    style: {
+      ...deckBodyLight,
+      fontSize: 30,
+      fontWeight: tone === 'navy' ? 400 : 700,
+      position: 'absolute',
+      left: 60,
+      bottom: 60,
+      width: 840,
+      color: k.foot
+    }
+  }, foot));
+}
 Object.assign(window, {
   Canvas,
+  AboutSlide,
   MissionSlide,
-  PhotoBandSlide
+  PhotoBandSlide,
+  PhotoIntroSlide,
+  MosaicSlide,
+  SplitSlide
 });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "slides/DeckSlides.jsx", error: String((e && e.message) || e) }); }
 
@@ -2397,10 +3327,12 @@ function StatSlide({
   }, t))) : null)));
 }
 
-/* Comparison. Two columns, each a lime icon + two-line white heading over
-   glass rows (replaces the 2025 deck's pastel cards). */
+/* Comparison. Two columns, each an icon + two-line heading over rows
+   (replaces the 2025 deck's pastel cards). `ground="light"`: white slide,
+   oxford-blue icons and headings, solid oxford-blue rows. */
 function CompareSlide({
   scale = 1,
+  ground = 'dark',
   section = 'PR',
   folio = '07',
   title = 'Системный PR',
@@ -2415,6 +3347,8 @@ function CompareSlide({
     items: ['кризис превращается в рост', 'репутация работает как капитал', 'интерес к артисту поддерживается даже без релизов']
   }
 }) {
+  const light = ground === 'light';
+  const ink = light ? 'var(--ke-oxford-blue)' : 'var(--ke-white)';
   const Col = ({
     c
   }) => /*#__PURE__*/React.createElement("div", {
@@ -2435,7 +3369,7 @@ function CompareSlide({
     name: c.icon,
     size: 82,
     style: {
-      color: 'var(--ke-lime)',
+      color: light ? ink : 'var(--ke-lime)',
       flexShrink: 0
     }
   }), /*#__PURE__*/React.createElement("span", {
@@ -2443,16 +3377,21 @@ function CompareSlide({
       ...deckBody,
       fontWeight: 600,
       fontSize: 48,
-      lineHeight: 1
+      lineHeight: 1,
+      color: ink
     }
   }, c.head[0], /*#__PURE__*/React.createElement("br", null), c.head[1])), c.items.map(t => /*#__PURE__*/React.createElement(GlassRow, {
-    key: t
+    key: t,
+    ground: ground
   }, t)));
   return /*#__PURE__*/React.createElement(Slide, {
-    scale: scale
+    scale: scale,
+    theme: light ? 'light' : 'deck',
+    pattern: !light
   }, /*#__PURE__*/React.createElement(DeckHeader, {
     section: section,
-    folio: folio
+    folio: folio,
+    ground: light ? 'light' : 'dark'
   }), /*#__PURE__*/React.createElement("div", {
     style: {
       marginTop: 80,
@@ -2461,7 +3400,10 @@ function CompareSlide({
       gap: 60
     }
   }, /*#__PURE__*/React.createElement("h2", {
-    style: deckTitle
+    style: {
+      ...deckTitle,
+      color: light ? ink : 'var(--ke-lime)'
+    }
   }, title), /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'flex',
@@ -3516,10 +4458,10 @@ function BusinessCardFront({
     show: show,
     label: "Business card 50 \xD7 90 mm \xB7 front"
   }, /*#__PURE__*/React.createElement(Pattern2, {
-    file: "pattern-2-lavender.svg",
+    file: "pattern-2-navy.svg",
     style: {
       backgroundSize: '57.528px 28.764px',
-      opacity: 0.8
+      opacity: 0.07
     }
   }), /*#__PURE__*/React.createElement("div", {
     style: {
@@ -3635,7 +4577,7 @@ function Badge({
     label: "Badge 86 \xD7 54 mm"
   }, /*#__PURE__*/React.createElement(MaskPattern, {
     file: "pattern-3.svg",
-    color: "var(--ke-lavender)",
+    color: "rgba(12,35,80,.07)",
     style: {
       right: -120,
       top: -40,
@@ -3699,7 +4641,8 @@ function Letterhead({
       right: 0,
       bottom: 0,
       height: 210,
-      background: 'url(../../assets/patterns/pattern-2-lavender.svg) 0 0 / 57.528px 28.764px repeat'
+      background: 'url(../../assets/patterns/pattern-2-navy.svg) 0 0 / 57.528px 28.764px repeat',
+      opacity: 0.07
     }
   }), /*#__PURE__*/React.createElement("div", {
     style: {
@@ -3783,87 +4726,924 @@ Object.assign(window, {
 });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/formats/Formats.jsx", error: String((e && e.message) || e) }); }
 
-// ui_kits/social/Screens.jsx
+// ui_kits/social/Posts.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+const {
+  Logo,
+  Photo,
+  Tag,
+  OutlineText,
+  Ticker,
+  Sticker,
+  Swash,
+  VinylMockup,
+  HighlightTitle,
+  ReleaseCover
+} = window.KeyEntertainmentDesignSystem_27049e;
+
+/* Instagram posts, stories and YouTube thumbnails rebuilt from the brand
+   file's social pages. Every artwork is authored at true size (1080×1080,
+   1080×1920, 1280×720) and scaled for preview. Photos and cut-outs are
+   placeholders: swap in the label's own photography (cut-outs = PNG with the
+   background removed). */
+const SOC_IMG = '../../assets/images/photo-placeholder.svg';
+const SOC_CUT = '../../assets/images/cutout-placeholder.svg';
+const SOC_PAT = '../../assets/patterns/';
+function Art({
+  w = 1080,
+  h = 1080,
+  bg = 'var(--ke-white)',
+  scale = 1,
+  children
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      width: w * scale,
+      height: h * scale,
+      flexShrink: 0,
+      overflow: 'hidden'
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'relative',
+      width: w,
+      height: h,
+      background: bg,
+      overflow: 'hidden',
+      transform: `scale(${scale})`,
+      transformOrigin: 'top left'
+    }
+  }, children));
+}
+/* A pattern SVG used as a mask, so it can take any colour. */
+function SocMask({
+  file,
+  color,
+  size,
+  style
+}) {
+  const m = `url(${SOC_PAT}${file}) left top / ${size || 'auto'} repeat`;
+  return /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      background: color,
+      WebkitMask: m,
+      mask: m,
+      ...style
+    }
+  });
+}
+const sT = (size, weight = 400, color = 'var(--ke-white)', extra) => ({
+  textBox: 'trim-both cap alphabetic',
+  fontFamily: 'var(--font-display)',
+  fontSize: size,
+  fontWeight: weight,
+  lineHeight: 1.05,
+  color,
+  margin: 0,
+  ...extra
+});
+const LogoAt = ({
+  ground = 'white',
+  top = 65,
+  left = 65
+}) => {
+  const pair = {
+    white: ['var(--ke-logo-ink)', 'var(--ke-oxford-blue)'],
+    dark: ['var(--ke-white)', 'var(--ke-lime)'],
+    photo: ['var(--ke-white)', 'var(--ke-white)']
+  }[ground];
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left,
+      top
+    }
+  }, /*#__PURE__*/React.createElement(Logo, {
+    height: 82.7,
+    color: pair[0],
+    markColor: pair[1]
+  }));
+};
+const Cutout = ({
+  style
+}) => /*#__PURE__*/React.createElement("img", {
+  src: SOC_CUT,
+  alt: "",
+  style: {
+    position: 'absolute',
+    objectFit: 'contain',
+    objectPosition: 'bottom',
+    ...style
+  }
+});
+
+/* 1 · Challenge — white, faint chevrons, cut-out rising from the bottom edge. */
+function PostChallenge({
+  scale
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    scale: scale
+  }, /*#__PURE__*/React.createElement(SocMask, {
+    file: "pattern-4.svg",
+    color: "rgba(12,35,80,.045)",
+    size: "1080px auto",
+    style: {
+      left: 0,
+      right: 0,
+      top: 560,
+      bottom: 0
+    }
+  }), /*#__PURE__*/React.createElement(LogoAt, null), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 65,
+      top: 225,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 40
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: sT(112, 400, 'var(--ke-navy-deep)', {
+      whiteSpace: 'pre-line'
+    })
+  }, 'Музыкальный\nЧеллендж'), /*#__PURE__*/React.createElement("p", {
+    style: sT(44, 400, 'var(--ke-near-black)')
+  }, "\u043D\u0430\u043F\u0438\u0448\u0438 \u0440\u0435\u043C\u0438\u043A\u0441 \u043D\u0430 \u043F\u0435\u0441\u043D\u044E ", /*#__PURE__*/React.createElement("b", {
+    style: {
+      fontWeight: 700
+    }
+  }, "Puerto-Rico"))), /*#__PURE__*/React.createElement(Cutout, {
+    style: {
+      left: 260,
+      bottom: 0,
+      width: 560,
+      height: 520
+    }
+  }));
+}
+/* 2 · Photo report — B&W photo sinking into black, mark top-centre, giant word. */
+function PostReport({
+  scale
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    scale: scale,
+    bg: "var(--ke-near-black)"
+  }, /*#__PURE__*/React.createElement(Photo, {
+    src: SOC_IMG,
+    treatment: "bw",
+    fade: "black",
+    style: {
+      position: 'absolute',
+      inset: 0
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 0,
+      right: 0,
+      top: 65,
+      display: 'flex',
+      justifyContent: 'center'
+    }
+  }, /*#__PURE__*/React.createElement(Logo, {
+    variant: "mark",
+    height: 90,
+    color: "var(--ke-white)"
+  })), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 65,
+      right: 40,
+      bottom: 70,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 44
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: sT(52)
+  }, "\u043A\u043E\u043D\u0446\u0435\u0440\u0442 Coolness Idea"), /*#__PURE__*/React.createElement("p", {
+    style: sT(150, 500, 'var(--ke-white)', {
+      textTransform: 'uppercase',
+      letterSpacing: '-0.02em'
+    })
+  }, "\u0424\u043E\u0442\u043E\u043E\u0442\u0447\u0451\u0442")));
+}
+/* 3 · Industry news — white, chevrons, lime "swipe" pill, object mock-up. */
+function PostNews({
+  scale
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    scale: scale
+  }, /*#__PURE__*/React.createElement(SocMask, {
+    file: "pattern-4.svg",
+    color: "rgba(12,35,80,.045)",
+    size: "1080px auto",
+    style: {
+      left: 0,
+      right: 0,
+      top: 560,
+      bottom: 0
+    }
+  }), /*#__PURE__*/React.createElement(LogoAt, null), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 65,
+      top: 225,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 36,
+      alignItems: 'flex-start'
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: sT(104, 400, 'var(--ke-navy-deep)')
+  }, "\u041D\u043E\u0432\u043E\u0441\u0442\u0438 \u0438\u043D\u0434\u0443\u0441\u0442\u0440\u0438\u0438"), /*#__PURE__*/React.createElement("p", {
+    style: sT(104, 300, 'var(--ke-near-black)')
+  }, "\u0421\u0435\u043D\u0442\u044F\u0431\u0440\u044C 2025"), /*#__PURE__*/React.createElement(Tag, {
+    style: {
+      marginTop: 20
+    }
+  }, "\u043B\u0438\u0441\u0442\u0430\u0439\u0442\u0435 \u043A\u0430\u0440\u0443\u0441\u0435\u043B\u044C \u2192")), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 380,
+      top: 560,
+      width: 520,
+      height: 380,
+      transform: 'rotate(-8deg) skewX(6deg)',
+      boxShadow: 'var(--shadow-device)',
+      background: 'var(--ke-white)',
+      padding: 22,
+      boxSizing: 'border-box'
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: sT(34, 800, 'var(--ke-near-black)', {
+      fontStyle: 'italic',
+      marginBottom: 16
+    })
+  }, "The Key Telegraph"), /*#__PURE__*/React.createElement(Photo, {
+    src: SOC_IMG,
+    treatment: "none",
+    style: {
+      width: '100%',
+      height: 280
+    }
+  })));
+}
+/* 4 · Success story — B&W portrait, light kicker, giant lime name. */
+function PostStory({
+  scale
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    scale: scale,
+    bg: "var(--ke-near-black)"
+  }, /*#__PURE__*/React.createElement(Photo, {
+    src: SOC_IMG,
+    treatment: "bw",
+    fade: "black",
+    style: {
+      position: 'absolute',
+      inset: 0
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 65,
+      top: 65
+    }
+  }, /*#__PURE__*/React.createElement(Logo, {
+    variant: "mark",
+    height: 82.7,
+    color: "var(--ke-white)"
+  })), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 65,
+      right: 40,
+      bottom: 70,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 44
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: sT(76, 300)
+  }, "\u0438\u0441\u0442\u043E\u0440\u0438\u044F \u0443\u0441\u043F\u0435\u0445\u0430"), /*#__PURE__*/React.createElement("p", {
+    style: sT(150, 600, 'var(--ke-lime)', {
+      textTransform: 'uppercase'
+    })
+  }, "Qarakesek")));
+}
+/* 5 · Contest — navy-deep, outlined word wall behind a product cut-out. */
+function PostContest({
+  scale
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    scale: scale,
+    bg: "var(--ke-navy-deep)"
+  }, /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      left: -20,
+      top: 120,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 18
+    }
+  }, [0, 1, 2, 3, 4].map(r => /*#__PURE__*/React.createElement(OutlineText, {
+    key: r,
+    size: 230,
+    stroke: 2,
+    color: "rgba(255,255,255,.14)",
+    weight: 400
+  }, 'КОНКУРС'))), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 0,
+      right: 0,
+      top: 65,
+      display: 'flex',
+      justifyContent: 'center'
+    }
+  }, /*#__PURE__*/React.createElement(Logo, {
+    height: 82.7,
+    color: "var(--ke-white)",
+    markColor: "var(--ke-lime)"
+  })), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 0,
+      right: 0,
+      top: 230,
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'center',
+      gap: 30
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: sT(104, 300)
+  }, "\u0412\u044B\u0438\u0433\u0440\u0430\u0439"), /*#__PURE__*/React.createElement("p", {
+    style: sT(104, 700)
+  }, "\u0444\u0438\u0440\u043C\u0435\u043D\u043D\u044B\u0439 \u043C\u0435\u0440\u0447")), /*#__PURE__*/React.createElement(Cutout, {
+    style: {
+      left: 290,
+      bottom: -20,
+      width: 500,
+      height: 560
+    }
+  }));
+}
+/* 6 · Tour — B&W live photo, lime name, TOUR solid + year outlined. */
+function PostTour({
+  scale
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    scale: scale,
+    bg: "var(--ke-near-black)"
+  }, /*#__PURE__*/React.createElement(Photo, {
+    src: SOC_IMG,
+    treatment: "bw",
+    fade: "black",
+    style: {
+      position: 'absolute',
+      inset: 0
+    }
+  }), /*#__PURE__*/React.createElement(LogoAt, {
+    ground: "photo"
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 65,
+      right: 40,
+      bottom: 70,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 36
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: sT(150, 600, 'var(--ke-lime)', {
+      textTransform: 'uppercase'
+    })
+  }, "Qarakesek"), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      gap: 60,
+      alignItems: 'baseline'
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: sT(150, 700, 'var(--ke-white)', {
+      textTransform: 'uppercase'
+    })
+  }, "Tour"), /*#__PURE__*/React.createElement(OutlineText, {
+    size: 150,
+    stroke: 3,
+    weight: 500
+  }, "2025"))));
+}
+/* 7 · Interview — navy-deep + Pattern 2 field, photo band, cut-out breaking out of it. */
+function PostInterview({
+  scale
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    scale: scale,
+    bg: "var(--ke-navy-deep)"
+  }, /*#__PURE__*/React.createElement(SocMask, {
+    file: "pattern-2.svg",
+    color: "rgba(255,255,255,.07)",
+    size: "115.056px 57.528px",
+    style: {
+      left: 0,
+      right: 0,
+      top: 460,
+      height: 260
+    }
+  }), /*#__PURE__*/React.createElement(Photo, {
+    src: SOC_IMG,
+    treatment: "none",
+    style: {
+      position: 'absolute',
+      left: 0,
+      right: 0,
+      bottom: 0,
+      height: 340
+    }
+  }), /*#__PURE__*/React.createElement(Cutout, {
+    style: {
+      right: 20,
+      bottom: 0,
+      width: 560,
+      height: 980
+    }
+  }), /*#__PURE__*/React.createElement(LogoAt, {
+    ground: "dark"
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 65,
+      top: 225,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 34
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: sT(104, 300)
+  }, "\u0418\u043D\u0442\u0435\u0440\u0432\u044C\u044E"), /*#__PURE__*/React.createElement("p", {
+    style: sT(104, 700)
+  }, "Kalifarniya")));
+}
+/* 8 · Backstage — B&W studio, Light + Bold headline, lime swash, ticker at the foot. */
+function PostBackstage({
+  scale
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    scale: scale,
+    bg: "var(--ke-near-black)"
+  }, /*#__PURE__*/React.createElement(Photo, {
+    src: SOC_IMG,
+    treatment: "bw",
+    style: {
+      position: 'absolute',
+      inset: 0
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      inset: 0,
+      background: 'linear-gradient(180deg, rgba(13,13,13,.9) 0%, rgba(13,13,13,.35) 45%, rgba(13,13,13,.2) 100%)'
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 0,
+      right: 0,
+      top: 65,
+      display: 'flex',
+      justifyContent: 'center'
+    }
+  }, /*#__PURE__*/React.createElement(Logo, {
+    height: 82.7,
+    color: "var(--ke-white)",
+    markColor: "var(--ke-lime)"
+  })), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 0,
+      right: 0,
+      top: 230,
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'center',
+      gap: 32
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: sT(96, 300)
+  }, "\u041A\u0430\u043A \u0437\u0430\u043F\u0438\u0441\u044B\u0432\u0430\u043B\u0441\u044F \u0442\u0440\u0435\u043A"), /*#__PURE__*/React.createElement("p", {
+    style: sT(96, 700)
+  }, "Puerto-Rico?"), /*#__PURE__*/React.createElement(Swash, {
+    width: 640,
+    style: {
+      marginTop: 6
+    }
+  })), /*#__PURE__*/React.createElement(Ticker, {
+    word: "backstage",
+    size: 68,
+    style: {
+      position: 'absolute',
+      left: -60,
+      right: 0,
+      bottom: 48
+    }
+  }));
+}
+/* 9 · New releases — navy-deep, Pattern 2 band, release mock-up. */
+function PostReleases({
+  scale
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    scale: scale,
+    bg: "var(--ke-navy-deep)"
+  }, /*#__PURE__*/React.createElement(SocMask, {
+    file: "pattern-2.svg",
+    color: "rgba(255,255,255,.07)",
+    size: "115.056px 57.528px",
+    style: {
+      left: 0,
+      right: 0,
+      top: 0,
+      height: 440
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      left: 120,
+      right: 0,
+      top: 440,
+      bottom: 0,
+      background: 'var(--ke-oxford-blue)',
+      opacity: 0.35
+    }
+  }), /*#__PURE__*/React.createElement(LogoAt, {
+    ground: "dark"
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 65,
+      top: 225,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 34,
+      alignItems: 'flex-start'
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: sT(104, 400)
+  }, "\u041D\u043E\u0432\u044B\u0435 \u0440\u0435\u043B\u0438\u0437\u044B"), /*#__PURE__*/React.createElement("p", {
+    style: sT(104, 300)
+  }, "\u044D\u0442\u043E\u0433\u043E \u043C\u0435\u0441\u044F\u0446\u0430"), /*#__PURE__*/React.createElement(Tag, {
+    style: {
+      marginTop: 14
+    }
+  }, "\u043B\u0438\u0441\u0442\u0430\u0439\u0442\u0435 \u043A\u0430\u0440\u0443\u0441\u0435\u043B\u044C \u2192")), /*#__PURE__*/React.createElement(VinylMockup, {
+    size: 440,
+    style: {
+      position: 'absolute',
+      left: 65,
+      bottom: 0
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      width: 440,
+      height: 440,
+      background: 'var(--ke-lime)',
+      position: 'relative',
+      overflow: 'hidden'
+    }
+  }, /*#__PURE__*/React.createElement(SocMask, {
+    file: "pattern-3.svg",
+    color: "var(--ke-lime-deep)",
+    size: "900px auto",
+    style: {
+      inset: 0,
+      opacity: 0.6
+    }
+  }))));
+}
+
+/* Stories 1080×1920 — snippet: photo sinking into black, lime pill or ticker, lime name + white track. */
+function StorySnippet({
+  scale,
+  ticker = false,
+  color = false
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    w: 1080,
+    h: 1920,
+    scale: scale,
+    bg: "var(--ke-near-black)"
+  }, /*#__PURE__*/React.createElement(Photo, {
+    src: SOC_IMG,
+    treatment: color ? 'none' : 'bw',
+    fade: "black",
+    style: {
+      position: 'absolute',
+      inset: 0
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 65,
+      top: 485
+    }
+  }, /*#__PURE__*/React.createElement(Logo, {
+    height: 82.7,
+    color: "var(--ke-white)",
+    markColor: "var(--ke-lime)"
+  })), ticker ? /*#__PURE__*/React.createElement(Ticker, {
+    word: "snippet",
+    size: 60,
+    style: {
+      position: 'absolute',
+      left: -30,
+      right: 0,
+      top: 1020
+    }
+  }) : null, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 65,
+      right: 40,
+      top: ticker ? 1150 : 1040,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 44,
+      alignItems: 'flex-start'
+    }
+  }, ticker ? null : /*#__PURE__*/React.createElement(Tag, null, "snippet"), /*#__PURE__*/React.createElement("p", {
+    style: sT(150, 700, 'var(--ke-lime)', {
+      textTransform: 'uppercase'
+    })
+  }, "AyaFunk"), /*#__PURE__*/React.createElement("p", {
+    style: sT(150, 500, 'var(--ke-white)', {
+      textTransform: 'uppercase'
+    })
+  }, "Enbek")));
+}
+/* Announcement — white, sticker stack, bilingual title. */
+function StoryAnnouncement({
+  scale
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    w: 1080,
+    h: 1080,
+    scale: scale
+  }, /*#__PURE__*/React.createElement(SocMask, {
+    file: "pattern-3.svg",
+    color: "rgba(12,35,80,.05)",
+    size: "1080px auto",
+    style: {
+      inset: 0
+    }
+  }), /*#__PURE__*/React.createElement(LogoAt, null), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 65,
+      top: 225,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 30
+    }
+  }, /*#__PURE__*/React.createElement("p", {
+    style: sT(96, 600, 'var(--ke-navy-deep)')
+  }, "Habarlandyr\xFD"), /*#__PURE__*/React.createElement("p", {
+    style: sT(96, 300, 'var(--ke-near-black)')
+  }, "\u041E\u0431\u0440\u0430\u0449\u0435\u043D\u0438\u0435")), /*#__PURE__*/React.createElement(Sticker, {
+    shape: "burst",
+    text: "Ja\u0144arty",
+    size: 330,
+    rotate: 14,
+    style: {
+      position: 'absolute',
+      left: 640,
+      top: 380
+    }
+  }), /*#__PURE__*/React.createElement(Sticker, {
+    shape: "pill",
+    text: 'Jańa\nmúmkindikter',
+    size: 460,
+    rotate: -3,
+    style: {
+      position: 'absolute',
+      left: 360,
+      top: 600
+    }
+  }), /*#__PURE__*/React.createElement(Sticker, {
+    shape: "circle",
+    text: "\u041E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435",
+    size: 330,
+    style: {
+      position: 'absolute',
+      left: 30,
+      top: 680
+    }
+  }), /*#__PURE__*/React.createElement(Sticker, {
+    shape: "pill",
+    text: 'Новые\nвозможности',
+    background: "var(--ke-blue-100)",
+    ink: "var(--ke-oxford-blue)",
+    size: 460,
+    rotate: 2,
+    style: {
+      position: 'absolute',
+      left: 200,
+      top: 830
+    }
+  }));
+}
+
+/* Thumbnails 1280×720 — title on a full-bleed bar. */
+function ThumbBackstage({
+  scale
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    w: 1280,
+    h: 720,
+    scale: scale,
+    bg: "var(--ke-near-black)"
+  }, /*#__PURE__*/React.createElement(Photo, {
+    src: SOC_IMG,
+    treatment: "bw",
+    style: {
+      position: 'absolute',
+      inset: 0
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      inset: 0,
+      background: 'rgba(13,13,13,.35)'
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 72,
+      top: 72
+    }
+  }, /*#__PURE__*/React.createElement(Logo, {
+    height: 72,
+    color: "var(--ke-white)",
+    markColor: "var(--ke-lime)"
+  })), /*#__PURE__*/React.createElement("p", {
+    style: sT(44, 900, 'var(--ke-white)', {
+      position: 'absolute',
+      right: 72,
+      top: 92,
+      WebkitTextStroke: '6px var(--ke-near-black)',
+      paintOrder: 'stroke fill'
+    })
+  }, "backstage"), /*#__PURE__*/React.createElement(HighlightTitle, {
+    light: "\u041A\u0430\u043A \u0437\u0430\u043F\u0438\u0441\u044B\u0432\u0430\u043B\u0441\u044F \u0442\u0440\u0435\u043A",
+    bold: "Puerto-Rico?",
+    width: 1000,
+    size: 76,
+    style: {
+      position: 'absolute',
+      left: 0,
+      bottom: 64
+    }
+  }));
+}
+function ThumbInterview({
+  scale
+}) {
+  return /*#__PURE__*/React.createElement(Art, {
+    w: 1280,
+    h: 720,
+    scale: scale,
+    bg: "var(--ke-navy-deep)"
+  }, /*#__PURE__*/React.createElement(SocMask, {
+    file: "pattern-2.svg",
+    color: "rgba(255,255,255,.07)",
+    size: "115.056px 57.528px",
+    style: {
+      left: 0,
+      right: 0,
+      top: 240,
+      height: 220
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 72,
+      top: 72
+    }
+  }, /*#__PURE__*/React.createElement(Logo, {
+    height: 72,
+    color: "var(--ke-white)",
+    markColor: "var(--ke-lime)"
+  })), /*#__PURE__*/React.createElement(HighlightTitle, {
+    bar: "var(--ke-white)",
+    light: "\u0418\u043D\u0442\u0435\u0440\u0432\u044C\u044E",
+    bold: "Kalifarniya",
+    width: 900,
+    size: 76,
+    style: {
+      position: 'absolute',
+      left: 0,
+      bottom: 64
+    }
+  }), /*#__PURE__*/React.createElement(Cutout, {
+    style: {
+      right: 40,
+      bottom: 0,
+      width: 520,
+      height: 700
+    }
+  }));
+}
+const SOCIAL_POSTS = [{
+  name: 'Challenge',
+  note: 'White · chevrons · cut-out from the bottom edge',
+  C: PostChallenge
+}, {
+  name: 'Photo report',
+  note: 'B&W photo into black · mark top-centre · giant word',
+  C: PostReport
+}, {
+  name: 'Industry news',
+  note: 'White · chevrons · lime swipe pill · object mock-up',
+  C: PostNews
+}, {
+  name: 'Success story',
+  note: 'B&W portrait · light kicker · lime name',
+  C: PostStory
+}, {
+  name: 'Contest',
+  note: 'Navy-deep · outlined word wall · product cut-out',
+  C: PostContest
+}, {
+  name: 'Tour',
+  note: 'B&W live · lime name · TOUR solid + year outlined',
+  C: PostTour
+}, {
+  name: 'Interview',
+  note: 'Navy-deep · Pattern 2 · cut-out breaking out of a photo band',
+  C: PostInterview
+}, {
+  name: 'Backstage',
+  note: 'B&W studio · Light + Bold · lime swash · ticker',
+  C: PostBackstage
+}, {
+  name: 'New releases',
+  note: 'Navy-deep · Pattern 2 band · vinyl mock-up',
+  C: PostReleases
+}];
+const SOCIAL_STORIES = [{
+  name: 'Snippet',
+  C: p => /*#__PURE__*/React.createElement(StorySnippet, p)
+}, {
+  name: 'Snippet · ticker',
+  C: p => /*#__PURE__*/React.createElement(StorySnippet, _extends({}, p, {
+    ticker: true,
+    color: true
+  }))
+}];
+Object.assign(window, {
+  SOCIAL_POSTS,
+  SOCIAL_STORIES,
+  StoryAnnouncement,
+  ThumbBackstage,
+  ThumbInterview,
+  PostChallenge,
+  PostReport,
+  PostNews,
+  PostStory,
+  PostContest,
+  PostTour,
+  PostInterview,
+  PostBackstage,
+  PostReleases,
+  StorySnippet
+});
+})(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/social/Posts.jsx", error: String((e && e.message) || e) }); }
+
+// ui_kits/social/Screens.jsx
+try { (() => {
 const {
   useState
 } = React;
 const {
   Logo,
-  PostFrame,
-  MediaFrame,
   Tag,
   Icon
 } = window.KeyEntertainmentDesignSystem_27049e;
 const IMG = '../../assets/images/photo-placeholder.svg';
 const PORTRAIT = '../../assets/images/photo-placeholder.svg';
 
-// The nine post designs the brand file ships, in feed order.
-const POSTS = [{
-  kind: 'photo',
-  image: IMG,
-  tag: 'new release',
-  title: 'AyaFunk\nENBEK'
-}, {
-  kind: 'flat',
-  background: 'var(--ke-lime)',
-  ink: 'var(--ke-black)',
-  title: 'snippet\nout now',
-  tag: 'snippet'
-}, {
-  kind: 'icon',
-  icon: 'TablerIconBrandSpotify',
-  background: 'var(--ke-oxford-blue)',
-  ring: 'var(--ke-lime)'
-}, {
-  kind: 'photo',
-  image: PORTRAIT,
-  tag: 'backstage',
-  title: 'studio\nday 04'
-}, {
-  kind: 'icon',
-  icon: 'TablerIconBrandVk',
-  background: 'var(--ke-lime-deep)',
-  ring: 'var(--ke-lime-bright)'
-}, {
-  kind: 'flat',
-  background: 'var(--ke-oxford-blue)',
-  ink: 'var(--ke-lime)',
-  title: 'booking\nopen',
-  tag: 'booking'
-}, {
-  kind: 'icon',
-  icon: 'TablerIconMusic',
-  background: 'var(--ke-tropical-indigo)',
-  ring: 'var(--ke-white)'
-}, {
-  kind: 'photo',
-  image: IMG,
-  tag: 'live',
-  title: 'ALMATY\n21.09'
-}, {
-  kind: 'flat',
-  background: 'var(--ke-near-black)',
-  ink: 'var(--ke-white)',
-  title: '0%\ndistribution',
-  tag: 'distribution'
-}];
-const STORIES = [{
-  image: IMG,
-  tag: 'snippet',
-  title: 'AyaFunk\nENBEK'
-}, {
-  image: PORTRAIT,
-  tag: 'backstage',
-  title: 'mixing\nsession'
-}, {
-  background: 'var(--ke-lime)',
-  ink: 'var(--ke-black)',
-  tag: 'link in bio',
-  title: 'submit\nyour demo'
-}];
-
+// Posts, stories and thumbnails live in Posts.jsx (SOCIAL_POSTS, SOCIAL_STORIES).
 /* The icon-badge post: one glyph blown up inside a ring, exactly as the file draws it. */
 function IconPost({
   icon,
@@ -3913,17 +5693,9 @@ function Post({
   p,
   scale
 }) {
-  if (p.kind === 'icon') return /*#__PURE__*/React.createElement(IconPost, _extends({}, p, {
+  const C = p.C;
+  return /*#__PURE__*/React.createElement(C, {
     scale: scale
-  }));
-  return /*#__PURE__*/React.createElement(PostFrame, {
-    scale: scale,
-    image: p.image,
-    background: p.background,
-    ink: p.ink,
-    tag: p.tag,
-    title: p.title,
-    titleSize: 110
   });
 }
 function ProfileHeader({
@@ -3945,7 +5717,7 @@ function ProfileHeader({
       borderRadius: '50%',
       border: 'none',
       padding: 4,
-      background: 'linear-gradient(135deg,var(--ke-lime),var(--ke-tropical-indigo))',
+      background: 'linear-gradient(135deg,var(--ke-lime),var(--ke-oxford-blue))',
       cursor: 'pointer',
       flexShrink: 0
     }
@@ -4037,7 +5809,7 @@ function FeedGrid({
       gridTemplateColumns: 'repeat(3, 1fr)',
       gap: 6
     }
-  }, POSTS.map((p, i) => /*#__PURE__*/React.createElement("button", {
+  }, window.SOCIAL_POSTS.map((p, i) => /*#__PURE__*/React.createElement("button", {
     key: i,
     onClick: () => onSelect(i),
     style: {
@@ -4059,7 +5831,7 @@ function PostDetail({
   index,
   onBack
 }) {
-  const p = POSTS[index];
+  const p = window.SOCIAL_POSTS[index];
   return /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'flex',
@@ -4086,13 +5858,14 @@ function PostDetail({
       textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)'
     }
-  }, "account"), " ", p.tag ? `#${p.tag} ` : '', "Out now on all platforms. Distribution by Key Entertainment."));
+  }, p.name), " \u2014 ", p.note));
 }
 function StoryPlayer({
   onBack
 }) {
   const [i, setI] = useState(0);
-  const s = STORIES[i];
+  const list = window.SOCIAL_STORIES;
+  const S = list[i].C;
   return /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'flex',
@@ -4105,16 +5878,17 @@ function StoryPlayer({
     style: btn
   }, "\u2190 back to feed"), /*#__PURE__*/React.createElement("div", {
     style: {
+      display: 'flex',
+      gap: 16,
+      alignItems: 'flex-start',
+      flexWrap: 'wrap'
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
       position: 'relative'
     }
-  }, /*#__PURE__*/React.createElement(PostFrame, {
-    format: "story",
-    scale: 0.32,
-    image: s.image,
-    background: s.background,
-    ink: s.ink,
-    tag: s.tag,
-    title: s.title
+  }, /*#__PURE__*/React.createElement(S, {
+    scale: 0.32
   }), /*#__PURE__*/React.createElement("div", {
     style: {
       position: 'absolute',
@@ -4124,7 +5898,7 @@ function StoryPlayer({
       display: 'flex',
       gap: 4
     }
-  }, STORIES.map((_, k) => /*#__PURE__*/React.createElement("div", {
+  }, list.map((_, k) => /*#__PURE__*/React.createElement("div", {
     key: k,
     style: {
       flex: 1,
@@ -4140,83 +5914,61 @@ function StoryPlayer({
     },
     "aria-label": "Previous"
   }), /*#__PURE__*/React.createElement("button", {
-    onClick: () => setI(Math.min(STORIES.length - 1, i + 1)),
+    onClick: () => setI(Math.min(list.length - 1, i + 1)),
     style: {
       ...tapZone,
       right: 0
     },
     "aria-label": "Next"
-  })), /*#__PURE__*/React.createElement("span", {
+  })), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 8
+    }
+  }, /*#__PURE__*/React.createElement(StoryAnnouncement, {
+    scale: 0.3
+  }), /*#__PURE__*/React.createElement("span", {
     style: {
       textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontSize: 12,
       color: 'var(--text-muted)'
     }
-  }, "Tap the left / right half to move through the set \xB7 ", i + 1, " of ", STORIES.length));
+  }, "Announcement carousel \xB7 sticker stack"))), /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontSize: 12,
+      color: 'var(--text-muted)'
+    }
+  }, list[i].name, " \xB7 tap the left / right half to move through the set \xB7 ", i + 1, " of ", list.length));
 }
 function ThumbnailSet() {
-  const thumbs = [{
-    image: IMG,
-    tag: 'backstage',
-    title: 'Как записывался трек Puerto-Rico?'
-  }, {
-    image: PORTRAIT,
-    tag: 'interview',
-    title: 'AyaFunk о новом альбоме'
-  }, {
-    image: IMG,
-    tag: 'live',
-    title: 'Key Live · Almaty 2024'
-  }];
+  const thumbs = [['Backstage · lime bar on B&W', ThumbBackstage], ['Interview · white bar on navy-deep, cut-out', ThumbInterview]];
   return /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'flex',
       flexDirection: 'column',
       gap: 18
     }
-  }, thumbs.map((t, i) => /*#__PURE__*/React.createElement("div", {
-    key: i,
-    style: {
-      display: 'flex',
-      gap: 16,
-      alignItems: 'flex-start'
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      width: 384,
-      height: 216,
-      overflow: 'hidden',
-      flexShrink: 0
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      transform: 'scale(0.3)',
-      transformOrigin: 'top left'
-    }
-  }, /*#__PURE__*/React.createElement(MediaFrame, t))), /*#__PURE__*/React.createElement("div", {
+  }, thumbs.map(([label, T]) => /*#__PURE__*/React.createElement("div", {
+    key: label,
     style: {
       display: 'flex',
       flexDirection: 'column',
-      gap: 6,
-      paddingTop: 4
+      gap: 8
     }
-  }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      textBox: 'trim-both cap alphabetic',
-      fontFamily: 'var(--font-display)',
-      fontWeight: 700,
-      fontSize: 16,
-      color: 'var(--ke-oxford-blue)'
-    }
-  }, t.title), /*#__PURE__*/React.createElement("span", {
+  }, /*#__PURE__*/React.createElement(T, {
+    scale: 0.5
+  }), /*#__PURE__*/React.createElement("span", {
     style: {
       textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontSize: 13,
       color: 'var(--text-muted)'
     }
-  }, "Key Entertainment \xB7 1280 \xD7 720")))));
+  }, label, " \xB7 1280 \xD7 720"))));
 }
 function Banner() {
   return /*#__PURE__*/React.createElement("div", {
@@ -4305,8 +6057,6 @@ const tapZone = {
   cursor: 'pointer'
 };
 Object.assign(window, {
-  POSTS,
-  STORIES,
   Post,
   IconPost,
   FeedGrid,
@@ -4332,6 +6082,7 @@ const {
   StreamingCard,
   GlassRow,
   GlassPanel,
+  NavyCard,
   HandlePill,
   Button
 } = window.KeyEntertainmentDesignSystem_27049e;
@@ -4450,7 +6201,6 @@ function Label({
 }
 function WhoWeAre() {
   return /*#__PURE__*/React.createElement("section", {
-    id: "about",
     className: "ke-band ke-dark"
   }, /*#__PURE__*/React.createElement(Photo, {
     src: PHOTO,
@@ -4463,9 +6213,7 @@ function WhoWeAre() {
     }
   }), /*#__PURE__*/React.createElement("div", {
     className: "ke-wrap"
-  }, /*#__PURE__*/React.createElement(Label, {
-    folio: "01"
-  }, "\u041A\u0442\u043E \u043C\u044B"), /*#__PURE__*/React.createElement("p", {
+  }, /*#__PURE__*/React.createElement("p", {
     className: "ke-band-quote"
   }, "\u041C\u0443\u0437\u044B\u043A\u0430 \u2014 \u044D\u0442\u043E \u0442\u043E\u043B\u044C\u043A\u043E \u043D\u0430\u0447\u0430\u043B\u043E.", /*#__PURE__*/React.createElement("br", null), "\u0421\u0435\u0433\u043E\u0434\u043D\u044F \u043A\u0430\u0440\u044C\u0435\u0440\u0430 \u0430\u0440\u0442\u0438\u0441\u0442\u0430 = \u0431\u0438\u0437\u043D\u0435\u0441."), /*#__PURE__*/React.createElement("div", {
     className: "ke-stack",
@@ -4481,6 +6229,42 @@ function WhoWeAre() {
   }, "Key Entertainment"), " \u2014 \u0443\u043F\u0440\u0430\u0432\u043B\u044F\u044E\u0449\u0430\u044F \u043A\u043E\u043C\u043F\u0430\u043D\u0438\u044F \u0434\u043B\u044F \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432. \u041C\u044B \u0441\u043E\u043F\u0440\u043E\u0432\u043E\u0436\u0434\u0430\u0435\u043C \u043E\u0442 \u043F\u0435\u0440\u0432\u043E\u0433\u043E \u0440\u0435\u043B\u0438\u0437\u0430 \u0434\u043E \u0440\u0435\u043A\u043B\u0430\u043C\u043D\u044B\u0445 \u043A\u043E\u043D\u0442\u0440\u0430\u043A\u0442\u043E\u0432 \u0438 \u043C\u0435\u0436\u0434\u0443\u043D\u0430\u0440\u043E\u0434\u043D\u044B\u0445 \u0442\u0443\u0440\u043E\u0432."), /*#__PURE__*/React.createElement("p", {
     className: "ke-lead"
   }, "\u041D\u0430\u0448\u0430 \u0446\u0435\u043B\u044C \u2014 \u043F\u043E\u0432\u044B\u0448\u0430\u0442\u044C \u0446\u0435\u043D\u043D\u043E\u0441\u0442\u044C \u0438 \u043A\u0430\u043F\u0438\u0442\u0430\u043B\u0438\u0437\u0430\u0446\u0438\u044E \u0431\u0440\u0435\u043D\u0434\u0430 \u0430\u0440\u0442\u0438\u0441\u0442\u0430."))));
+}
+
+/* Who we are (English deck white slide): title + intro, bento of navy cards. */
+function About() {
+  const g = useGlass();
+  return /*#__PURE__*/React.createElement("section", {
+    id: "about",
+    className: "ke-section ke-light"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "ke-wrap ke-about"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "ke-about-text"
+  }, /*#__PURE__*/React.createElement(Label, {
+    folio: "01"
+  }, "\u041A\u0442\u043E \u043C\u044B"), /*#__PURE__*/React.createElement("h2", {
+    className: "ke-h1"
+  }, "\u041A\u0442\u043E \u043C\u044B"), /*#__PURE__*/React.createElement("p", {
+    className: "ke-lead"
+  }, "\u041A\u043E\u043C\u0430\u043D\u0434\u0430 \u0441 \u0431\u043E\u043B\u0435\u0435 \u0447\u0435\u043C 10-\u043B\u0435\u0442\u043D\u0438\u043C \u043E\u043F\u044B\u0442\u043E\u043C: \u044D\u043A\u0441\u043F\u0435\u0440\u0442\u044B \u0432 \u043C\u0443\u0437\u044B\u043A\u0435, \u0431\u0440\u0435\u043D\u0434\u0438\u043D\u0433\u0435, PR \u0438 \u043C\u0430\u0440\u043A\u0435\u0442\u0438\u043D\u0433\u0435. \u041C\u044B \u0441\u043E\u0435\u0434\u0438\u043D\u044F\u0435\u043C \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432, \u043A\u043E\u043C\u043F\u0430\u043D\u0438\u0438 \u0438 \u043F\u043B\u043E\u0449\u0430\u0434\u043A\u0438 \u0438 \u043F\u0440\u0435\u0432\u0440\u0430\u0449\u0430\u0435\u043C \u043F\u0440\u043E\u0435\u043A\u0442\u044B \u0432 \u0441\u0438\u0441\u0442\u0435\u043C\u043D\u044B\u0439 \u0438\u043D\u0441\u0442\u0440\u0443\u043C\u0435\u043D\u0442 \u0440\u043E\u0441\u0442\u0430, \u0440\u0435\u043F\u0443\u0442\u0430\u0446\u0438\u0438 \u0438 \u043F\u0440\u0438\u0431\u044B\u043B\u0438.")), /*#__PURE__*/React.createElement(NavyCard, {
+    className: "ke-about-mission",
+    scale: g,
+    title: "\u041C\u0438\u0441\u0441\u0438\u044F",
+    icon: "HugeIconInterfaceSolidGlobe",
+    iconSize: 200
+  }, "\u0441\u043E\u0437\u0434\u0430\u0442\u044C \u043F\u0440\u043E\u0437\u0440\u0430\u0447\u043D\u0443\u044E \u0441\u0438\u0441\u0442\u0435\u043C\u0443 \u0441\u043E\u0442\u0440\u0443\u0434\u043D\u0438\u0447\u0435\u0441\u0442\u0432\u0430 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432, \u0431\u0440\u0435\u043D\u0434\u043E\u0432 \u0438 \u043F\u043B\u043E\u0449\u0430\u0434\u043E\u043A, \u0433\u0434\u0435 \u043A\u0430\u0436\u0434\u044B\u0439 \u043F\u043E\u043B\u0443\u0447\u0430\u0435\u0442 \u0440\u043E\u0441\u0442, \u043F\u0440\u0438\u0431\u044B\u043B\u044C \u0438 \u0440\u0435\u043F\u0443\u0442\u0430\u0446\u0438\u044E."), /*#__PURE__*/React.createElement(NavyCard, {
+    className: "ke-about-goal",
+    scale: g,
+    title: "\u041D\u0430\u0448\u0430 \u0446\u0435\u043B\u044C",
+    icon: "HugeIconBusinessSolidTarget",
+    iconSize: 200,
+    iconPlace: "bottom-right"
+  }, "\u043F\u043E\u0432\u044B\u0448\u0430\u0442\u044C \u0446\u0435\u043D\u043D\u043E\u0441\u0442\u044C \u0438 \u043A\u0430\u043F\u0438\u0442\u0430\u043B\u0438\u0437\u0430\u0446\u0438\u044E \u0431\u0440\u0435\u043D\u0434\u0430 \u0430\u0440\u0442\u0438\u0441\u0442\u0430."), /*#__PURE__*/React.createElement(NavyCard, {
+    className: "ke-about-history",
+    scale: g,
+    title: "\u0418\u0441\u0442\u043E\u0440\u0438\u044F"
+  }, "\u041A\u043E\u043C\u043F\u0430\u043D\u0438\u044F \u043E\u0441\u043D\u043E\u0432\u0430\u043D\u0430 \u0432 2015 \u0433\u043E\u0434\u0443. \u0417\u0430 10 \u043B\u0435\u0442 \u2014 \u043F\u0443\u0442\u044C \u043E\u0442 \u0441\u0435\u0442\u0438 \u043C\u0443\u0437\u044B\u043A\u0430\u043B\u044C\u043D\u044B\u0445 \u0441\u0442\u0443\u0434\u0438\u0439 \u0432 \u0448\u0435\u0441\u0442\u0438 \u0433\u043E\u0440\u043E\u0434\u0430\u0445 \u041A\u0430\u0437\u0430\u0445\u0441\u0442\u0430\u043D\u0430 \u0434\u043E \u043A\u0440\u0443\u043F\u043D\u043E\u0439 \u043F\u0440\u043E\u0434\u044E\u0441\u0435\u0440\u0441\u043A\u043E\u0439 \u0438 \u043A\u043E\u043C\u043C\u0443\u043D\u0438\u043A\u0430\u0446\u0438\u043E\u043D\u043D\u043E\u0439 \u0441\u0442\u0440\u0443\u043A\u0442\u0443\u0440\u044B.")));
 }
 const LINES = [{
   icon: 'HugeIconMultimediaAndAudio',
@@ -4568,30 +6352,33 @@ function Stats() {
 function Mission() {
   const g = useGlass();
   return /*#__PURE__*/React.createElement("section", {
-    className: "ke-split"
+    className: "ke-split ke-light"
   }, /*#__PURE__*/React.createElement("div", {
     className: "ke-split-text"
   }, /*#__PURE__*/React.createElement(Label, {
     folio: "04"
-  }, "\u041C\u0438\u0441\u0441\u0438\u044F"), /*#__PURE__*/React.createElement("h2", {
+  }, "\u0414\u043B\u044F \u043A\u043E\u0433\u043E"), /*#__PURE__*/React.createElement("h2", {
     className: "ke-h1"
-  }, "\u041D\u0430\u0448\u0430 \u043C\u0438\u0441\u0441\u0438\u044F"), /*#__PURE__*/React.createElement("p", {
+  }, "\u041C\u044B \u0441\u043E\u0437\u0434\u0430\u0451\u043C \u0431\u0440\u0435\u043D\u0434\u044B"), /*#__PURE__*/React.createElement("p", {
     className: "ke-lead"
   }, "\u041C\u044B \u0441\u043E\u0437\u0434\u0430\u0451\u043C \u043D\u0435 \u043F\u0440\u043E\u0441\u0442\u043E \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432 \u2014 \u043C\u044B \u0441\u043E\u0437\u0434\u0430\u0451\u043C \u0431\u0440\u0435\u043D\u0434\u044B. Key Entertainment \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442 \u043D\u043E\u0432\u044B\u0435 \u0432\u043E\u0437\u043C\u043E\u0436\u043D\u043E\u0441\u0442\u0438 \u0434\u043B\u044F:"), /*#__PURE__*/React.createElement("div", {
     className: "ke-rows"
   }, /*#__PURE__*/React.createElement(GlassRow, {
+    ground: "light",
     scale: g,
     caption: "\u0441\u0442\u0430\u0440\u0442 \u0438 \u0431\u044B\u0441\u0442\u0440\u044B\u0439 \u0440\u043E\u0441\u0442"
   }, "\u043D\u0430\u0447\u0438\u043D\u0430\u044E\u0449\u0438\u0445 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432"), /*#__PURE__*/React.createElement(GlassRow, {
+    ground: "light",
     scale: g,
     caption: "\u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0438 \u043D\u043E\u0432\u044B\u0435 \u0440\u044B\u043D\u043A\u0438"
   }, "\u0441\u043E\u0441\u0442\u043E\u044F\u0432\u0448\u0438\u0445\u0441\u044F \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432"), /*#__PURE__*/React.createElement(GlassRow, {
+    ground: "light",
     scale: g,
     caption: "\u043F\u0440\u043E\u0437\u0440\u0430\u0447\u043D\u044B\u0435 \u0438 \u043F\u0440\u043E\u0433\u043D\u043E\u0437\u0438\u0440\u0443\u0435\u043C\u044B\u0435 \u0432\u043B\u043E\u0436\u0435\u043D\u0438\u044F"
   }, "\u0438\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u043E\u0432 \u0438 \u043F\u0430\u0440\u0442\u043D\u0451\u0440\u043E\u0432"))), /*#__PURE__*/React.createElement(Photo, {
     className: "ke-split-photo",
     src: PHOTO,
-    treatment: "duotone"
+    treatment: "mono"
   }));
 }
 function Packages() {
@@ -4748,7 +6535,7 @@ function SiteFooter() {
 function Site() {
   return /*#__PURE__*/React.createElement("div", {
     className: "ke-site"
-  }, /*#__PURE__*/React.createElement(SiteHeader, null), /*#__PURE__*/React.createElement("main", null, /*#__PURE__*/React.createElement(Hero, null), /*#__PURE__*/React.createElement(WhoWeAre, null), /*#__PURE__*/React.createElement(Deck, null, /*#__PURE__*/React.createElement(BusinessLines, null), /*#__PURE__*/React.createElement(Stats, null), /*#__PURE__*/React.createElement(Mission, null), /*#__PURE__*/React.createElement(Packages, null)), /*#__PURE__*/React.createElement(Releases, null), /*#__PURE__*/React.createElement(Deck, null, /*#__PURE__*/React.createElement(Contacts, null))), /*#__PURE__*/React.createElement(SiteFooter, null));
+  }, /*#__PURE__*/React.createElement(SiteHeader, null), /*#__PURE__*/React.createElement("main", null, /*#__PURE__*/React.createElement(Hero, null), /*#__PURE__*/React.createElement(WhoWeAre, null), /*#__PURE__*/React.createElement(About, null), /*#__PURE__*/React.createElement(Deck, null, /*#__PURE__*/React.createElement(BusinessLines, null), /*#__PURE__*/React.createElement(Stats, null)), /*#__PURE__*/React.createElement(Mission, null), /*#__PURE__*/React.createElement(Deck, null, /*#__PURE__*/React.createElement(Packages, null)), /*#__PURE__*/React.createElement(Releases, null), /*#__PURE__*/React.createElement(Deck, null, /*#__PURE__*/React.createElement(Contacts, null))), /*#__PURE__*/React.createElement(SiteFooter, null));
 }
 Object.assign(window, {
   Site,
@@ -4756,6 +6543,7 @@ Object.assign(window, {
   Hero,
   Label,
   WhoWeAre,
+  About,
   BusinessLines,
   Stats,
   Mission,

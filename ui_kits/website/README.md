@@ -4,16 +4,17 @@ A responsive landing page for Key Entertainment, assembled entirely from the des
 
 Open `index.html` over HTTP (`python3 -m http.server` from the repo root). `Site.jsx` holds the sections; `site.css` the layout and breakpoints.
 
-The page follows the English deck: a white cover, then one continuous navy deck ground (gradient, 12% mark watermark, soft lime glow) carrying every content section. Lists, figures and packages are glass; there are no pastel cards, bento grids or coloured chips.
+The page takes its language from the English deck and alternates grounds: white sections (cover, about, audiences, releases) with navy-card or oxford-blue blocks, and navy deck sections (gradient, 12% mark watermark, soft lime glow) with glass. Lists, figures and packages are glass on navy and solid oxford blue on white; there are no pastel or violet cards, bento grids or coloured chips.
 
 | Section | Built from | Source layout |
 | --- | --- | --- |
 | Header | `Logo` (navy mark + ink), nav, `HandlePill`, `Button` | Deck running header |
 | Cover | Pattern 3 navy band at 20%, KEY / ENTERTAINMENT, tagline | Deck title slide |
-| Who we are | `Photo treatment="duotone" fade`, lime headline | Deck photo band |
+| Statement band | `Photo treatment="duotone" fade`, lime headline | 2025 deck photo band |
+| About | White, title + intro, bento of `NavyCard`s | English deck "Who we are" |
 | Four lines | `GlassPanel` with Huge icons | Deck services slide |
 | Figures | `GlassPanel` lime figures + `GlassRow` list | Deck numbers slide |
-| Mission | `GlassRow`s with captions + duotone half | Deck mission split |
+| Mission | White half with oxford-blue `GlassRow`s (`ground="light"`) + duotone half | 2025 deck mission split, core colours |
 | Packages | Four `GlassPanel`s with lime names + custom `GlassRow` | Deck packages slide |
 | Releases | `ReleaseCover` at 10% radius, `StreamingCard`, on white | Release frame + end card |
 | Contacts | `GlassRow`s with lime glyphs, lime URL | Deck contact slide |

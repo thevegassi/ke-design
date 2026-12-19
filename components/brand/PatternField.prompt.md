@@ -1,7 +1,7 @@
 Wraps any block in the brand's mark-based pattern ground — use for chapter dividers, deck backgrounds and full-bleed covers.
 
 ```jsx
-<PatternField mode="wash" color="var(--ke-tropical-indigo)" style={{ background: 'var(--ke-periwinkle)', height: 540 }}>
+<PatternField mode="wash" color="var(--ke-white)" opacity={0.12} style={{ background: 'var(--surface-deck)', height: 540 }}>
   <h2>Логотип</h2>
 </PatternField>
 ```

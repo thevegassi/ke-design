@@ -121,23 +121,26 @@ function StatSlide({ scale = 1, title = 'Key in numbers', stats = [], side }) {
   );
 }
 
-/* Comparison. Two columns, each a lime icon + two-line white heading over
-   glass rows (replaces the 2025 deck's pastel cards). */
-function CompareSlide({ scale = 1, section = 'PR', folio = '07', title = 'Системный PR', left = { icon: 'HugeIconUserSolidUser', head: ['Что делает', 'PR менеджер'], items: ['контролирует повестку', 'управляет инфоповодами', 'формирует репутацию артиста'] }, right = { icon: 'HugeIconCommunicationSolidBroadcast', head: ['Зачем', 'это нужно'], items: ['кризис превращается в рост', 'репутация работает как капитал', 'интерес к артисту поддерживается даже без релизов'] } }) {
+/* Comparison. Two columns, each an icon + two-line heading over rows
+   (replaces the 2025 deck's pastel cards). `ground="light"`: white slide,
+   oxford-blue icons and headings, solid oxford-blue rows. */
+function CompareSlide({ scale = 1, ground = 'dark', section = 'PR', folio = '07', title = 'Системный PR', left = { icon: 'HugeIconUserSolidUser', head: ['Что делает', 'PR менеджер'], items: ['контролирует повестку', 'управляет инфоповодами', 'формирует репутацию артиста'] }, right = { icon: 'HugeIconCommunicationSolidBroadcast', head: ['Зачем', 'это нужно'], items: ['кризис превращается в рост', 'репутация работает как капитал', 'интерес к артисту поддерживается даже без релизов'] } }) {
+  const light = ground === 'light';
+  const ink = light ? 'var(--ke-oxford-blue)' : 'var(--ke-white)';
   const Col = ({ c }) => (
     <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 10 }}>
       <div style={{ display: 'flex', gap: 30, alignItems: 'center', paddingBottom: 30 }}>
-        <Icon name={c.icon} size={82} style={{ color: 'var(--ke-lime)', flexShrink: 0 }} />
-        <span style={{ ...deckBody, fontWeight: 600, fontSize: 48, lineHeight: 1 }}>{c.head[0]}<br />{c.head[1]}</span>
+        <Icon name={c.icon} size={82} style={{ color: light ? ink : 'var(--ke-lime)', flexShrink: 0 }} />
+        <span style={{ ...deckBody, fontWeight: 600, fontSize: 48, lineHeight: 1, color: ink }}>{c.head[0]}<br />{c.head[1]}</span>
       </div>
-      {c.items.map((t) => <GlassRow key={t}>{t}</GlassRow>)}
+      {c.items.map((t) => <GlassRow key={t} ground={ground}>{t}</GlassRow>)}
     </div>
   );
   return (
-    <Slide scale={scale}>
-      <DeckHeader section={section} folio={folio} />
+    <Slide scale={scale} theme={light ? 'light' : 'deck'} pattern={!light}>
+      <DeckHeader section={section} folio={folio} ground={light ? 'light' : 'dark'} />
       <div style={{ marginTop: 80, display: 'flex', flexDirection: 'column', gap: 60 }}>
-        <h2 style={deckTitle}>{title}</h2>
+        <h2 style={{ ...deckTitle, color: light ? ink : 'var(--ke-lime)' }}>{title}</h2>
         <div style={{ display: 'flex', gap: 30 }}><Col c={left} /><Col c={right} /></div>
       </div>
     </Slide>

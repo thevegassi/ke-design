@@ -118,7 +118,7 @@ const IconLine = ({ icon, children, size = 30 }) => (
 function BusinessCardFront({ show }) {
   return (
     <Board w={600} h={1080} show={show} label="Business card 50 × 90 mm · front">
-      <Pattern2 file="pattern-2-lavender.svg" style={{ backgroundSize: '57.528px 28.764px', opacity: 0.8 }} />
+      <Pattern2 file="pattern-2-navy.svg" style={{ backgroundSize: '57.528px 28.764px', opacity: 0.07 }} />
       <div style={{ position: 'absolute', top: 96, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}><IconLine icon="TablerIconBrandInstagram">account</IconLine></div>
       <div style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center' }}><Logo variant="mark" height={210} color="var(--ke-oxford-blue)" /></div>
       <div style={{ position: 'absolute', bottom: 96, left: 0, right: 0, display: 'flex', justifyContent: 'center' }}><IconLine icon="TablerIconMail">name@company.com</IconLine></div>
@@ -147,7 +147,7 @@ function BusinessCardBack({ show, name = 'Имя', role = 'CEO', phone = '+7 000
 function Badge({ show, name = 'Имя\nФамилия', role = 'CEO “Key Entertainment”' }) {
   return (
     <Board w={1032} h={648} show={show} label="Badge 86 × 54 mm">
-      <MaskPattern file="pattern-3.svg" color="var(--ke-lavender)" style={{ right: -120, top: -40, width: 640, height: 254, transform: 'rotate(0deg)' }} />
+      <MaskPattern file="pattern-3.svg" color="rgba(12,35,80,.07)" style={{ right: -120, top: -40, width: 640, height: 254, transform: 'rotate(0deg)' }} />
       <div style={{ position: 'absolute', left: 72, top: 150, display: 'flex', flexDirection: 'column', gap: 28 }}>
         <Logo height={66} color="var(--ke-logo-ink)" markColor="var(--ke-oxford-blue)" />
         <div style={{ ...printText, color: 'var(--ke-near-black)', fontWeight: 700, fontSize: 96, lineHeight: 1, whiteSpace: 'pre-line' }}>{name}</div>
@@ -162,7 +162,7 @@ function Letterhead({ show }) {
   const small = { ...printText, fontSize: 15, lineHeight: 1.45, color: 'var(--ke-grey-700)' };
   return (
     <Board w={1240} h={1754} show={show} label="Letterhead A4 · 210 × 297 mm">
-      <div aria-hidden="true" style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 210, background: 'url(../../assets/patterns/pattern-2-lavender.svg) 0 0 / 57.528px 28.764px repeat' }} />
+      <div aria-hidden="true" style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 210, background: 'url(../../assets/patterns/pattern-2-navy.svg) 0 0 / 57.528px 28.764px repeat', opacity: 0.07 }} />
       <div style={{ position: 'absolute', left: 118, right: 118, top: 110, display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
         <Logo height={64} color="var(--ke-logo-ink)" markColor="var(--ke-oxford-blue)" />
         <div style={{ ...small, textAlign: 'right' }}>Реквизиты компании<br />Адрес<br />name@company.com<br />www.site.kz</div>

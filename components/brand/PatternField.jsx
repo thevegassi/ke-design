@@ -6,7 +6,7 @@ import { Logo } from './Logo.jsx';
    brand patterns are artwork files in assets/patterns/.
    `mode="wash"` = one oversized mark bleeding off the left edge.
    `mode="tile"` = repeated mark grid.  */
-export function PatternField({ mode = 'wash', color = 'var(--ke-tropical-indigo)', opacity, size = 180, children, style, ...rest }) {
+export function PatternField({ mode = 'wash', color = 'var(--ke-oxford-blue)', opacity, size = 180, children, style, ...rest }) {
   const op = opacity ?? (mode === 'tile' ? 0.3 : 0.2);
   return (
     <div style={{ position: 'relative', overflow: 'hidden', ...style }} {...rest}>

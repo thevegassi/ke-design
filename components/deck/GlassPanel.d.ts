@@ -2,6 +2,8 @@ import * as React from 'react';
 
 /** Glass tile on navy — figures, services and packages. */
 export interface GlassPanelProps extends React.HTMLAttributes<HTMLDivElement> {
+  /** `dark` (default): glass on navy. `light`: solid oxford blue on a white ground. */
+  ground?: 'dark' | 'light';
   /** Icon name (lime, 64px at scale 1). */
   icon?: string;
   /** Lime figure, Bold 130px at scale 1. */

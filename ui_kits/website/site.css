@@ -51,7 +51,6 @@
 .ke-deck .ke-h3{color:var(--ke-white)}
 .ke-deck .ke-contact-url{color:var(--ke-lime)}
 .ke-deck > section + section{padding-top:0}
-.ke-deck > .ke-split + section{padding-top:var(--web-section)}
 
 /* section label (deck running header: uppercase name + folio) */
 .ke-label{display:flex;gap:16px;align-items:center;margin-bottom:clamp(24px,2.4vw,40px);font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-box:trim-both cap alphabetic}
@@ -63,6 +62,14 @@
 .ke-band .ke-label{margin-bottom:0}
 .ke-band-quote{color:var(--ke-lime);font-weight:700;font-size:clamp(28px,3.75vw,72px);line-height:1.1;letter-spacing:-0.03em;margin:0}
 .ke-band .ke-lead{color:var(--ke-white);max-width:none}
+
+/* about (English deck white slide): text + navy-card bento */
+.ke-about{display:grid;grid-template-columns:1fr 1.4fr;gap:10px}
+.ke-about-text{display:flex;flex-direction:column;gap:clamp(20px,2.4vw,40px);padding:0 clamp(0px,2vw,40px) clamp(24px,3vw,48px) 0}
+.ke-about-text .ke-label{margin-bottom:0}
+.ke-about-mission{min-height:clamp(220px,20vw,320px)}
+.ke-about-goal,.ke-about-history{min-height:clamp(240px,22vw,360px)}
+.ke-about .ke-lead{max-width:none}
 
 /* glass grids and lists */
 .ke-grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
@@ -84,7 +91,7 @@
 .ke-release-art{aspect-ratio:1;border-radius:10%;overflow:hidden;position:relative}
 .ke-release-art > div{width:100% !important;height:100% !important}
 .ke-light{background:var(--ke-white)}
-.ke-light .ke-h1{color:var(--ke-oxford-blue)}
+.ke-light .ke-h1,.ke-light .ke-lead,.ke-light .ke-label{color:var(--ke-oxford-blue)}
 .ke-release b{font-size:18px}.ke-release span{font-size:14px;color:var(--text-muted)}
 .ke-listen{display:flex;justify-content:center;margin-top:clamp(32px,4vw,56px)}
 
@@ -110,6 +117,7 @@
   .ke-burger{display:inline-flex}
   .ke-mobile-nav.open{display:flex;flex-direction:column;gap:20px;position:fixed;inset:var(--web-header-h) 0 0 0;background:var(--ke-white);padding:32px var(--web-gutter);font-weight:700;font-size:28px;z-index:9}
   .ke-stats{grid-template-columns:1fr}
+  .ke-about{grid-template-columns:1fr}
   .ke-releases{grid-template-columns:repeat(2,1fr)}
 }
 /* ≤768 */

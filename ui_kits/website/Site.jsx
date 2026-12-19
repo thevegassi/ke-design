@@ -1,5 +1,5 @@
 const { useState, useEffect } = React;
-const { Logo, Icon, Photo, TaglineLockup, ReleaseCover, StreamingCard, GlassRow, GlassPanel, HandlePill, Button } = window.KeyEntertainmentDesignSystem_27049e;
+const { Logo, Icon, Photo, TaglineLockup, ReleaseCover, StreamingCard, GlassRow, GlassPanel, NavyCard, HandlePill, Button } = window.KeyEntertainmentDesignSystem_27049e;
 
 const PHOTO = '../../assets/images/photo-placeholder.svg';
 
@@ -69,15 +69,33 @@ function Label({ children, folio }) {
 
 function WhoWeAre() {
   return (
-    <section id="about" className="ke-band ke-dark">
+    <section className="ke-band ke-dark">
       <Photo src={PHOTO} treatment="duotone" blur={7} fade style={{ position: 'absolute', inset: 0 }} />
       <div className="ke-wrap">
-        <Label folio="01">Кто мы</Label>
         <p className="ke-band-quote">Музыка — это только начало.<br />Сегодня карьера артиста = бизнес.</p>
         <div className="ke-stack" style={{ gap: 20 }}>
           <p className="ke-lead"><b style={{ fontWeight: 800 }}>Key Entertainment</b> — управляющая компания для артистов. Мы сопровождаем от первого релиза до рекламных контрактов и международных туров.</p>
           <p className="ke-lead">Наша цель — повышать ценность и капитализацию бренда артиста.</p>
         </div>
+      </div>
+    </section>
+  );
+}
+
+/* Who we are (English deck white slide): title + intro, bento of navy cards. */
+function About() {
+  const g = useGlass();
+  return (
+    <section id="about" className="ke-section ke-light">
+      <div className="ke-wrap ke-about">
+        <div className="ke-about-text">
+          <Label folio="01">Кто мы</Label>
+          <h2 className="ke-h1">Кто мы</h2>
+          <p className="ke-lead">Команда с более чем 10-летним опытом: эксперты в музыке, брендинге, PR и маркетинге. Мы соединяем артистов, компании и площадки и превращаем проекты в системный инструмент роста, репутации и прибыли.</p>
+        </div>
+        <NavyCard className="ke-about-mission" scale={g} title="Миссия" icon="HugeIconInterfaceSolidGlobe" iconSize={200}>создать прозрачную систему сотрудничества артистов, брендов и площадок, где каждый получает рост, прибыль и репутацию.</NavyCard>
+        <NavyCard className="ke-about-goal" scale={g} title="Наша цель" icon="HugeIconBusinessSolidTarget" iconSize={200} iconPlace="bottom-right">повышать ценность и капитализацию бренда артиста.</NavyCard>
+        <NavyCard className="ke-about-history" scale={g} title="История">Компания основана в 2015 году. За 10 лет — путь от сети музыкальных студий в шести городах Казахстана до крупной продюсерской и коммуникационной структуры.</NavyCard>
       </div>
     </section>
   );
@@ -129,18 +147,18 @@ function Stats() {
 function Mission() {
   const g = useGlass();
   return (
-    <section className="ke-split">
+    <section className="ke-split ke-light">
       <div className="ke-split-text">
-        <Label folio="04">Миссия</Label>
-        <h2 className="ke-h1">Наша миссия</h2>
+        <Label folio="04">Для кого</Label>
+        <h2 className="ke-h1">Мы создаём бренды</h2>
         <p className="ke-lead">Мы создаём не просто артистов — мы создаём бренды. Key Entertainment открывает новые возможности для:</p>
         <div className="ke-rows">
-          <GlassRow scale={g} caption="старт и быстрый рост">начинающих артистов</GlassRow>
-          <GlassRow scale={g} caption="масштабирование и новые рынки">состоявшихся артистов</GlassRow>
-          <GlassRow scale={g} caption="прозрачные и прогнозируемые вложения">инвесторов и партнёров</GlassRow>
+          <GlassRow ground="light" scale={g} caption="старт и быстрый рост">начинающих артистов</GlassRow>
+          <GlassRow ground="light" scale={g} caption="масштабирование и новые рынки">состоявшихся артистов</GlassRow>
+          <GlassRow ground="light" scale={g} caption="прозрачные и прогнозируемые вложения">инвесторов и партнёров</GlassRow>
         </div>
       </div>
-      <Photo className="ke-split-photo" src={PHOTO} treatment="duotone" />
+      <Photo className="ke-split-photo" src={PHOTO} treatment="mono" />
     </section>
   );
 }
@@ -253,12 +271,13 @@ function Site() {
       <main>
         <Hero />
         <WhoWeAre />
+        <About />
         <Deck>
           <BusinessLines />
           <Stats />
-          <Mission />
-          <Packages />
         </Deck>
+        <Mission />
+        <Deck><Packages /></Deck>
         <Releases />
         <Deck><Contacts /></Deck>
       </main>
@@ -267,4 +286,4 @@ function Site() {
   );
 }
 
-Object.assign(window, { Site, SiteHeader, Hero, Label, WhoWeAre, BusinessLines, Stats, Mission, Packages, Releases, Contacts, Deck, SiteFooter });
+Object.assign(window, { Site, SiteHeader, Hero, Label, WhoWeAre, About, BusinessLines, Stats, Mission, Packages, Releases, Contacts, Deck, SiteFooter });

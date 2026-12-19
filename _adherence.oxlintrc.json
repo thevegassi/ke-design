@@ -102,12 +102,16 @@
         "message": "<DeckHeader> doesn't accept that prop. Declared props: section, folio, handle, ground."
       },
       {
-        "selector": "JSXOpeningElement[name.name='GlassPanel'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|value|title|titleInk|items|scale|key|ref|className|style|children)$/]",
-        "message": "<GlassPanel> doesn't accept that prop. Declared props: icon, value, title, titleInk, items, scale."
+        "selector": "JSXOpeningElement[name.name='GlassPanel'] > JSXAttribute > JSXIdentifier[name!=/^(?:ground|icon|value|title|titleInk|items|scale|key|ref|className|style|children)$/]",
+        "message": "<GlassPanel> doesn't accept that prop. Declared props: ground, icon, value, title, titleInk, items, scale."
       },
       {
-        "selector": "JSXOpeningElement[name.name='GlassRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:caption|size|ink|scale|key|ref|className|style|children)$/]",
-        "message": "<GlassRow> doesn't accept that prop. Declared props: caption, size, ink, scale."
+        "selector": "JSXOpeningElement[name.name='GlassRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:ground|variant|caption|size|ink|scale|key|ref|className|style|children)$/]",
+        "message": "<GlassRow> doesn't accept that prop. Declared props: ground, variant, caption, size, ink, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='NavyCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|icon|iconSize|iconPlace|scale|key|ref|className|style|children)$/]",
+        "message": "<NavyCard> doesn't accept that prop. Declared props: title, icon, iconSize, iconPlace, scale."
       },
       {
         "selector": "JSXOpeningElement[name.name='ReleaseCover'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|size|mark|markColor|radius|key|ref|className|style|children)$/]",
@@ -116,6 +120,10 @@
       {
         "selector": "JSXOpeningElement[name.name='StreamingCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:icons|kicker|title|scale|key|ref|className|style|children)$/]",
         "message": "<StreamingCard> doesn't accept that prop. Declared props: icons, kicker, title, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='HighlightTitle'] > JSXAttribute > JSXIdentifier[name!=/^(?:light|bold|bar|ink|width|size|key|ref|className|style|children)$/]",
+        "message": "<HighlightTitle> doesn't accept that prop. Declared props: light, bold, bar, ink, width, size."
       },
       {
         "selector": "JSXOpeningElement[name.name='IconBadgePost'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|background|ring|ink|scale|key|ref|className|style|children)$/]",
@@ -130,8 +138,28 @@
         "message": "<MediaFrame> doesn't accept that prop. Declared props: image, title, tag, width, height, background, titleSize."
       },
       {
+        "selector": "JSXOpeningElement[name.name='OutlineText'] > JSXAttribute > JSXIdentifier[name!=/^(?:color|stroke|size|weight|fill|key|ref|className|style|children)$/]",
+        "message": "<OutlineText> doesn't accept that prop. Declared props: color, stroke, size, weight, fill."
+      },
+      {
         "selector": "JSXOpeningElement[name.name='PostFrame'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|tag|title|subtitle|format|background|ink|titleSize|scale|key|ref|className|style|children)$/]",
         "message": "<PostFrame> doesn't accept that prop. Declared props: image, tag, title, subtitle, format, background, ink, titleSize, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Sticker'] > JSXAttribute > JSXIdentifier[name!=/^(?:shape|text|label|size|rotate|background|ink|key|ref|className|style|children)$/]",
+        "message": "<Sticker> doesn't accept that prop. Declared props: shape, text, label, size, rotate, background, ink."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Swash'] > JSXAttribute > JSXIdentifier[name!=/^(?:width|color|strokeWidth|key|ref|className|style|children)$/]",
+        "message": "<Swash> doesn't accept that prop. Declared props: width, color, strokeWidth."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Ticker'] > JSXAttribute > JSXIdentifier[name!=/^(?:word|size|fill|stroke|strokeWidth|gap|count|key|ref|className|style|children)$/]",
+        "message": "<Ticker> doesn't accept that prop. Declared props: word, size, fill, stroke, strokeWidth, gap, count."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='VinylMockup'] > JSXAttribute > JSXIdentifier[name!=/^(?:size|tracks|label|key|ref|className|style|children)$/]",
+        "message": "<VinylMockup> doesn't accept that prop. Declared props: size, tracks, label."
       }
     ]
   },
@@ -168,6 +196,9 @@
       "HandlePill": {
         "replaces": []
       },
+      "HighlightTitle": {
+        "replaces": []
+      },
       "Icon": {
         "replaces": []
       },
@@ -181,6 +212,12 @@
         "replaces": []
       },
       "MediaFrame": {
+        "replaces": []
+      },
+      "NavyCard": {
+        "replaces": []
+      },
+      "OutlineText": {
         "replaces": []
       },
       "PatternField": {
@@ -201,13 +238,25 @@
       "ServiceCard": {
         "replaces": []
       },
+      "Sticker": {
+        "replaces": []
+      },
       "StreamingCard": {
+        "replaces": []
+      },
+      "Swash": {
         "replaces": []
       },
       "Tag": {
         "replaces": []
       },
       "TaglineLockup": {
+        "replaces": []
+      },
+      "Ticker": {
+        "replaces": []
+      },
+      "VinylMockup": {
         "replaces": []
       }
     },
@@ -255,6 +304,7 @@
       "--ke-lavender",
       "--ke-lime",
       "--ke-lime-100",
+      "--ke-lime-200",
       "--ke-lime-50",
       "--ke-lime-bright",
       "--ke-lime-deep",
@@ -407,6 +457,7 @@
       "--ke-violet-ink": "color",
       "--ke-lime-50": "color",
       "--ke-lime-100": "color",
+      "--ke-lime-200": "color",
       "--ke-olive": "color",
       "--ke-grey-600": "color",
       "--ke-grey-700": "color",
