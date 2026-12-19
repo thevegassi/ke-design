@@ -5,7 +5,7 @@ The following third-party material is included in or loaded by this repository. 
 | Component | Where | Licence |
 | --- | --- | --- |
 | Tabler Icons (30 outline glyphs, path data) | `components/icons/icon-data.js` (`TablerIcon*`) | MIT — © 2020–2024 Paweł Kuna |
-| Hugeicons Pro, Solid styles (17 glyphs, path data) | `components/icons/icon-data.js` (`HugeIcon*`) | Hugeicons Pro licence held by Key Entertainment; not licensed for use outside Key Entertainment work |
+| Hugeicons Pro, Solid styles (17 glyphs, path data) | `components/icons/icon-data.js` (`HugeIcon*`) | Hugeicons Pro subscription licence held by Key Entertainment; not licensed for use outside Key Entertainment work |
 | Nunito Sans, Manrope, IBM Plex Sans | Loaded from Google Fonts by `tokens/fonts.css`; not redistributed | SIL Open Font License 1.1 |
 | React, ReactDOM 18.3.1 | Loaded from unpkg by preview pages; not redistributed | MIT — © Meta Platforms, Inc. |
 | @babel/standalone | Loaded from unpkg by preview pages; dev dependency of `scripts/build.mjs` | MIT — © Sebastian McKenzie and contributors |
