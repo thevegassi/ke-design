@@ -27,7 +27,9 @@ Pages read, within the 220 frames the user put in scope:
 - **`youtube`** (12 frames) — thumbnails (1280×720), channel banner (2560×1440), channel preview.
 - **`page4`** (17 frames) — working variants of the English deck.
 
-Pages present in the file but **out of the selected scope and therefore not built**: `page`, `page2`, `page3`, `page5`, `vk`, `key-records`, `song-covers`.
+Pages present in the file but **out of the selected scope and therefore not built**: `vk`, `song covers`, `общая преза старая` (an earlier deck draft), `новая преза` (a later deck exploration on a lime ground with Russian copy — not adopted; `english` remains the current deck per the project owner), `key records преза`, `прайс кей рекордс`. (These are the actual page names as of a November 2026 spot-check against the live file — the placeholder names `page`/`page2`/`page3`/`page5` this list originally carried didn't match anything in the file and have been replaced.)
+
+Two further pages were found in that same spot-check that weren't recorded here at all on the original import: `стикерпак` (sticker pack) and `наши клиенты` (our clients). Neither has been read or characterized — flag it if either is needed.
 
 ## Index
 
@@ -179,19 +181,38 @@ The brandbook's own swatch mislabels oxford blue's RGB as `0 34 51`, which doesn
 
 Around them the file uses a small, disciplined extended set: `#000000` and `#0D0D0D` for inverted grounds, `#07132C` and `#010814` for the darkest chapter and deck grounds, `#143A85` for brandbook headlines, `#D0CCFF` and `#E8E5FF` as periwinkle/lavender chapter and diagram grounds, `#080066` for type on periwinkle, `#F2F2F2` and `#FFFFFF` for light grounds, `#1A1A1A` for body copy, `#506600` for type inside a lime pill, and `#FEC90C` on one YouTube thumbnail.
 
+**Each of the four business lines also carries its own tint pair**, used on the "Описание компании" (company description) brandbook page for its four service cards — not previously captured in `tokens/colors.css`:
+
+| Line | Card background | Accent (icon + heading) |
+| --- | --- | --- |
+| Music Label | `#E9EFFC` | `#143A85` |
+| Distribution | `#E8E5FF` | `#0D0099` |
+| Booking Agency | `#F9FFE5` | `#789900` |
+| Records | `#F2F2F2` | `#666666` |
+
 Rules the file enforces:
 - **Lime is an accent, never a large text ground.** It fills pills, logo tiles, one circular blob and section titles on dark. Type on lime is `#506600` or black — never white body copy.
 - **Max two ground colours per artefact.** Brandbook pages are white or periwinkle; deck slides are the navy gradient; social posts are one photo or one flat brand colour.
 - **The deck gradient is fixed:** `linear-gradient(165.679deg, #0C2350 15.61%, #010814 152.16%)`.
 - Photographs behind a logo are always darkened — 50% for logo lockups, 37% for thumbnails.
 
-**Two source combinations withdrawn on contrast grounds.** The brandbook's logo colour-combination page (p.05) shows white-on-lime and black-on-oxford-blue. Both fail legibility — 1.5:1 and 1.6:1 respectively — and the wordmark's hairline strokes disappear in print and at small sizes. This system withdraws them: **on lime the logo is black, on oxford blue it is white.** Oxford blue on tropical indigo, taken from the `logo` page colour sheets, replaces white-on-lime in the approved set. `Logo.prompt.md` and the "Logo — approved grounds" card both carry the correction.
+**Colour combinations (brandbook p.05, folio 05, "Цветовые сочетания").** A November 2026 spot-check against the live file replaces an earlier, inaccurate account of this page. The page shows six approved logo-on-ground pairs, not two withdrawn ones: light-grey/off-white with navy logo; black with lime+indigo mark and white type; lime with black logo; tropical indigo with navy logo; oxford blue with lime+white logo; and a photo ground (darkened, per the rule above) with white logo. **On lime the logo is black; on oxford blue it is white** — already true on the source page itself. (An earlier version of this file claimed the page showed white-on-lime and black-on-oxford-blue and that this system "withdrew" them; that was not borne out on re-inspection of the live page, which already matches the rule stated here. Either the source was corrected after that was written, or the claim was mistaken — treat the six combinations above as current.)
+
+**Misuse (brandbook p.08, folio 08, "Ошибки при использовании").** Six explicit don'ts, each shown with a struck-through example:
+- distorting the logo's proportions
+- substituting the logotype's typeface
+- applying transparency to the mark
+- recolouring it outside the brand palette (the file's own example uses cyan)
+- adding a drop shadow
+- adding an outline/stroke
 
 ## Typography
 
 Two coexisting systems. Pick one per artefact and do not mix them.
 
 **Brandbook / social — Nunito Sans + Manrope.** Nunito Sans does all display and label work (ExtraLight 200 through ExtraBold 800; Bold 700 is the default heading weight). Manrope carries long body paragraphs at 32px. Line-height on almost every brandbook heading is a flat `100%` — the type is set solid, deliberately tight, with no tracking adjustment. Sizes: 96 cover · 72 page title · 48 section · 36 lead/folio · 32 body · 28 card label. Social display runs far bigger (110–162px) at `1.04`.
+
+**Caveat, confirmed November 2026 against the live file:** the brandbook's own typefaces page ("Шрифты", folio 06) specifies Nunito Sans only (Bold/Semibold/Regular/ExtraLight) — Manrope is never declared there. It does appear in practice: the 32px intro paragraph on the "Описание компании" page is literally set in `Manrope Regular` (confirmed via the file's own code output, not a visual read), while the four 28px service-card bodies on that same page are `Nunito Sans Regular`. So the 32px-body rule above is accurate, but Manrope's status as "part of the system" rests on one paragraph, not on the brand's own type specimen — flag this to the file owner before leaning on Manrope anywhere else.
 
 **Presentation deck — Inter.** Light 300 / Regular 400 / SemiBold 600 / Bold 700, uniformly tracked **`-0.05em`** (cover words `-0.07em`) with line-heights *below* 1 (`0.9`) on display and `1.1` on body. Sizes: 233 cover word · 60 tagline · 48 slide title · 32 body/label · 24 meta.
 
@@ -212,10 +233,13 @@ Fixed elements: the running header (logo + folio) on every deck slide; the folio
 
 ## Backgrounds, pattern & imagery
 
-The brand's single decorative device is **its own mark**, used four ways (the file names them Pattern 1–4):
-1. a dense raster tile of overlapping mark silhouettes (`assets/patterns/pattern-1.png`);
-2. a constructed grid of mark cut-outs in two limes (`#A0CC00` shadow, `#CEFF1A` highlight);
-3. and 4. large vector fields (`assets/patterns/pattern-3.svg`, `pattern-4.svg`).
+**Correction, November 2026:** an earlier version of this section described all four patterns as "the brand's own mark, used four ways." Re-checked against the live file, that's not what they are — each of the four is its own motif, not a variation on one:
+1. **Pattern 1** (`assets/patterns/pattern-1.png`) — a tile of diagonal lime-gradient parallelogram stripes. Not the mark.
+2. **Pattern 2** (`assets/patterns/pattern-2-tile.svg`) — a grid of small grey mark-shaped cut-outs. This is the one pattern actually built from the logo mark, and the only one in the file shown in neutral grey rather than colour; readme previously claimed it ran in two limes (`#A0CC00`/`#CEFF1A`) — that doesn't match the source page and has been dropped.
+3. **Pattern 3** (`assets/patterns/pattern-3.svg`) — a grid of music-note glyphs (♪), rendered in tropical indigo. Not the mark.
+4. **Pattern 4** (`assets/patterns/pattern-4.svg`) — a tiled chevron/zigzag, in tropical indigo and white. Not the mark.
+
+The SVG/PNG files in `assets/patterns/` already match the live file for shape and colour-neutrality (they paint via `currentColor` or an embedded gradient); it was this section's prose, not the assets, that had the story wrong.
 
 On chapter pages one oversized mark bleeds off the left edge at **20% opacity**. On deck slides the mark is tiled and dropped to **30%** with `mix-blend-mode: overlay`, plus a single lime circle (754px, 50% radius) as a light source behind the gradient. There are **no** illustrations, no drawn icons-as-decoration, and no photographic textures beyond real photography.
 
