@@ -10,6 +10,7 @@ If the user invokes this skill without any other guidance, ask them what they wa
 
 Start here: `readme.md` (brand context, content fundamentals, visual foundations, iconography), then `styles.css` → `tokens/` for the token values, `components/` for the primitives, `slides/` for deck templates, and `ui_kits/` for full-surface recreations.
 
-Two things to get right before you draw anything:
-1. **Pick one type system.** Nunito Sans + Manrope (brandbook, social) or Inter tracked −0.05em (presentation deck). Never mix them in one artefact.
+Three things to get right before you draw anything:
+1. **Pick one type system.** Nunito Sans, with Manrope only for long body paragraphs (brandbook, social), or Inter tracked −0.05em (presentation deck — Nunito Sans is an acceptable substitute for Inter on request). Never mix them in one artefact.
 2. **Lime is an accent.** `#D3FF33` fills pills, tiles and titles-on-dark — never a body-copy ground, never white type on top.
+3. **For Instagram or YouTube work, read "Instagram & YouTube — observed layout patterns" in `readme.md` first.** `PostFrame` and `MediaFrame` each model one layout among several genuinely different ones found in the source file — match the brief to the closest real pattern rather than defaulting to those two components.

@@ -15,21 +15,19 @@ English-language tagline: **"your partner in the world of music."**
 
 ## Sources
 
-Everything here is transcribed from one source, a Figma file attached to this project as **`key music (Copy).fig`** (no shareable Figma URL was provided; ask the file owner for the live link if you need it). No codebase, repository or slide deck was supplied.
+Everything here is transcribed from one source, a Figma file attached to this project as **`key music (Copy).fig`** (no shareable Figma URL was provided; ask the file owner for the live link if you need it), checked directly against the live file via the Figma API as well as the original transcription. No codebase, repository or slide deck was supplied.
 
-Pages read, within the 220 frames the user put in scope:
+Pages built, within the 220 frames the user put in scope:
 
 - **`brandbook`** (26 frames, 1920×1080, Russian) — the brand guideline document itself: cover, company description, mission/values, contents, logo proportions, clear space, core colours, colour combinations, typefaces, alternate logo versions, misuse, four patterns, and brand-carrier mockups (Instagram, YouTube, VK, prints, merch, print materials, signage).
-- **`english`** (23 frames, 1920×1080) — an English-language pitch/services deck. A **second, later visual system**: Inter instead of Nunito Sans, a navy→lime gradient ground, translucent rows. Treated here as the "deck" surface, not a replacement for the brandbook.
-- **`logo`** (21 frames) — logo artwork: horizontal lockup, compact mark, colour-combination sheets. **Addendum, November 2026:** also holds a second six-combo colour sheet for the full horizontal lockup (`Frame 34`), distinct from the compact-mark sheet on brandbook p.07 — largely the same six grounds, though the lime-ground card's ink reads closer to oxford blue than true black at this sheet's scale (worth a pixel-level check before treating this as a contradiction of "on lime the logo is black"). The canvas also contains **`key records` lockup variants** (blue and purple grounds) for the separate Key Records sub-brand — out of scope here, not built, flagged only.
-- **`pattern`** (4 top-level frames, not 8 as an earlier count had it) — the same four patterns redrawn at larger scale, not a separate "construction" page; `Frame 74` here is Pattern 1 again, confirmed pixel-identical in composition to the brandbook page.
-- **`instagram`** (105 frames) — post (1080×1080), story (1080×1920) and carousel artwork, plus a Tabler icon set used in contact/FAQ posts.
-- **`youtube`** (11 top-level frames, not 12) — 4 thumbnails (1280×720), a channel banner (2560×1440), a `Channel Preview` composite (1776×1000, not previously recorded) and a square channel avatar "Ава" (800×800, not previously recorded).
+- **`english`** (23 frames, 1920×1080) — an English-language pitch/services deck, and the **current** one: Inter instead of Nunito Sans, a navy→lime gradient ground, translucent rows. Treated here as the "deck" surface, not a replacement for the brandbook.
+- **`logo`** (21 frames) — logo artwork: horizontal lockup, compact mark, and two colour-combination sheets (one for the compact mark, on brandbook p.07; one for the full horizontal lockup, `Frame 34`, here). The lockup sheet's lime-ground card reads closer to oxford blue than true black at a glance — worth a pixel check before calling it a contradiction of "on lime the logo is black." The canvas also holds `key records` lockup variants (blue and purple grounds) for the separate Key Records sub-brand, which stays out of scope below.
+- **`pattern`** (4 top-level frames) — the same four patterns redrawn at larger scale, not a separate "construction" page.
+- **`instagram`** (105 frames) — post (1080×1080), story (1080×1920) and carousel artwork, plus a Tabler icon set used in contact/FAQ posts. See "Instagram & YouTube — observed layout patterns" below for the real spread of layouts this canvas holds.
+- **`youtube`** (11 top-level frames) — 4 thumbnails (1280×720), a channel banner (2560×1440), a `Channel Preview` composite (1776×1000) and a square channel avatar, "Ава" (800×800).
 - **`page4`** (17 frames) — working variants of the English deck.
 
-Pages present in the file but **out of the selected scope and therefore not built**: `vk`, `song covers`, `общая преза старая` (an earlier deck draft), `новая преза` (a later deck exploration on a lime ground with Russian copy — not adopted; `english` remains the current deck per the project owner), `key records преза`, `прайс кей рекордс`. (These are the actual page names as of a November 2026 spot-check against the live file — the placeholder names `page`/`page2`/`page3`/`page5` this list originally carried didn't match anything in the file and have been replaced.)
-
-Two further pages were found in that same spot-check that weren't recorded here at all on the original import: `стикерпак` (sticker pack) and `наши клиенты` (our clients). Neither has been read or characterized — flag it if either is needed.
+Out of scope, present in the file but not built: `vk` and its UI-chrome pages (see "Deliberately not built"), `song covers`, `key records преза` and `прайс кей рекордс` (the separate Key Records sub-brand's own deck and price list), `общая преза старая` (an earlier, superseded deck draft) and `новая преза` (a later deck exploration on a lime ground with Russian copy, never adopted — `english` is the deck of record), and two pages not characterized at all, `стикерпак` (sticker pack) and `наши клиенты` (our clients) — flag either if it's needed.
 
 ## Index
 
@@ -80,7 +78,7 @@ Grouped by concern. Every one is a direct transcription of a recurring construct
 
 **`components/channel/`**
 - **`BannerImage`** — 2560×1440 channel art with the platform's published safe-area guides overlaid.
-- **Not yet built, found November 2026 in the `youtube` canvas:** a `Channel Preview` composite (1776×1000) and a square channel avatar, "Ава" (800×800). Neither has been read in detail — flag if needed.
+- **Not yet built:** a `Channel Preview` composite (1776×1000) and a square channel avatar, "Ава" (800×800) — both found in the `youtube` canvas; see "Instagram & YouTube — observed layout patterns" for what's known about the avatar's crop. Flag if either is needed.
 
 **`components/community/`** — community-page primitives (brandbook p.17, "Оформление VK"). Geometry is transcribed literally from the platform library symbols in the source; the palette is re-pointed at Key Entertainment's `--chrome-*` tokens so the recreation carries this brand, not the platform's.
 - Left rail: **`XLeftMenuRow`**, **`XMenuSeparator`**, **`XSearchHeader`**
@@ -197,7 +195,7 @@ Rules the file enforces:
 - **The deck gradient is fixed:** `linear-gradient(165.679deg, #0C2350 15.61%, #010814 152.16%)`.
 - Photographs behind a logo are always darkened — 50% for logo lockups, 37% for thumbnails.
 
-**Colour combinations (brandbook p.05, folio 05, "Цветовые сочетания").** A November 2026 spot-check against the live file replaces an earlier, inaccurate account of this page. The page shows six approved logo-on-ground pairs, not two withdrawn ones: light-grey/off-white with navy logo; black with lime+indigo mark and white type; lime with black logo; tropical indigo with navy logo; oxford blue with lime+white logo; and a photo ground (darkened, per the rule above) with white logo. **On lime the logo is black; on oxford blue it is white** — already true on the source page itself. (An earlier version of this file claimed the page showed white-on-lime and black-on-oxford-blue and that this system "withdrew" them; that was not borne out on re-inspection of the live page, which already matches the rule stated here. Either the source was corrected after that was written, or the claim was mistaken — treat the six combinations above as current.)
+**Colour combinations (brandbook p.05, folio 05, "Цветовые сочетания").** Six approved logo-on-ground pairs: light-grey/off-white with navy logo; black with lime+indigo mark and white type; lime with black logo; tropical indigo with navy logo; oxford blue with lime+white logo; and a photo ground (darkened, per the rule above) with white logo. **On lime the logo is black; on oxford blue it is white.**
 
 **Misuse (brandbook p.08, folio 08, "Ошибки при использовании").** Six explicit don'ts, each shown with a struck-through example:
 - distorting the logo's proportions
@@ -213,7 +211,7 @@ Two coexisting systems. Pick one per artefact and do not mix them.
 
 **Brandbook / social — Nunito Sans + Manrope.** Nunito Sans does all display and label work (ExtraLight 200 through ExtraBold 800; Bold 700 is the default heading weight). Manrope carries long body paragraphs at 32px. Line-height on almost every brandbook heading is a flat `100%` — the type is set solid, deliberately tight, with no tracking adjustment. Sizes: 96 cover · 72 page title · 48 section · 36 lead/folio · 32 body · 28 card label. Social display runs far bigger (110–162px) at `1.04`.
 
-**Caveat, confirmed November 2026 against the live file:** the brandbook's own typefaces page ("Шрифты", folio 06) specifies Nunito Sans only (Bold/Semibold/Regular/ExtraLight) — Manrope is never declared there. It does appear in practice: the 32px intro paragraph on the "Описание компании" page is literally set in `Manrope Regular` (confirmed via the file's own code output, not a visual read), while the four 28px service-card bodies on that same page are `Nunito Sans Regular`. So the 32px-body rule above is accurate, but Manrope's status as "part of the system" rests on one paragraph, not on the brand's own type specimen — flag this to the file owner before leaning on Manrope anywhere else.
+**Caveat:** the brandbook's own typefaces page ("Шрифты", folio 06) specifies Nunito Sans only (Bold/Semibold/Regular/ExtraLight) — Manrope is never declared there. It does appear in practice, confirmed at the code level rather than by eye: the 32px intro paragraph on the "Описание компании" page is set in `Manrope Regular`, while the four 28px service-card bodies on that same page are `Nunito Sans Regular`. So the 32px-body rule above is accurate, but Manrope's status as "part of the system" rests on one paragraph, not on the brand's own type specimen — flag this to the file owner before leaning on Manrope anywhere else.
 
 **Presentation deck — Inter.** Light 300 / Regular 400 / SemiBold 600 / Bold 700, uniformly tracked **`-0.05em`** (cover words `-0.07em`) with line-heights *below* 1 (`0.9`) on display and `1.1` on body. Sizes: 233 cover word · 60 tagline · 48 slide title · 32 body/label · 24 meta.
 
@@ -232,9 +230,9 @@ Social: 1080 square and 1080×1920 story, 65px margin (60px on brandbook mockups
 
 Fixed elements: the running header (logo + folio) on every deck slide; the folio alone on every brandbook page; the accent bar always immediately left of an interior heading.
 
-## Instagram & YouTube — observed layout patterns (November 2026)
+## Instagram & YouTube — observed layout patterns
 
-`PostFrame`/`MediaFrame` transcribe one pattern each. Surveyed the `instagram` canvas (82 top-level frames: 58 square, 14 story, the rest odd sizes — triptychs, a 2-up, screenshots) and several real `youtube` frames directly, rather than relying on the earlier transcription. At least six distinct, genuinely different layouts recur across Instagram, and three across YouTube thumbnails — none of this is in any component yet:
+`PostFrame`/`MediaFrame` transcribe one pattern each, not "the" post or "the" thumbnail. The `instagram` canvas has 82 top-level frames (58 square, 14 story, the rest odd sizes — triptychs, a 2-up, screenshots); surveyed directly, not just read off the original transcription, it holds at least six distinct, genuinely different layouts, and the `youtube` canvas at least three thumbnail constructions. None of this is built as components yet — treat it as a survey of the format, pick whichever pattern matches the brief:
 
 **Instagram square/story:**
 1. **Snippet tag** (what `PostFrame` models) — logo top-left, full-bleed darkened photo, lime pill tag + single-colour title bottom-left. *Frame 93, "AyaFunk".*
@@ -253,17 +251,15 @@ Fixed elements: the running header (logo + folio) on every deck slide; the folio
 
 **Channel assets, confirmed from a real `Channel Preview` mockup (1776×1000):** the banner's tagline is **Kazakh**, not the English one quoted elsewhere in this file (`құлақтан кіріп, бойды алар әсем ән мен тәтті key`) — treat the English "your partner in the world of music" as the deck/brandbook tagline, not a universal one. The square channel avatar ("Ава", 800×800) crops the mark aggressively: it bleeds off all four edges of the circular crop, unlike every other logo-on-ground treatment in this file, which keeps the mark fully inside its ground.
 
-None of the six Instagram patterns or three YouTube patterns above are built as components — this is a survey of what the format actually contains, not a spec to implement from blind. Pick the closest match to the brief rather than forcing everything through `PostFrame`.
-
 ## Backgrounds, pattern & imagery
 
-**Correction, November 2026:** an earlier version of this section described all four patterns as "the brand's own mark, used four ways." Re-checked against the live file, that's not what they are — each of the four is its own motif, not a variation on one:
-1. **Pattern 1** (`assets/patterns/pattern-1.png`) — a tile of diagonal lime-gradient parallelogram stripes. Not the mark.
-2. **Pattern 2** (`assets/patterns/pattern-2-tile.svg`) — a grid of small grey mark-shaped cut-outs. This is the one pattern actually built from the logo mark, and the only one in the file shown in neutral grey rather than colour; readme previously claimed it ran in two limes (`#A0CC00`/`#CEFF1A`) — that doesn't match the source page and has been dropped.
-3. **Pattern 3** (`assets/patterns/pattern-3.svg`) — a grid of music-note glyphs (♪), rendered in tropical indigo. Not the mark.
-4. **Pattern 4** (`assets/patterns/pattern-4.svg`) — a tiled chevron/zigzag, in tropical indigo and white. Not the mark.
+The file names four patterns Pattern 1–4. They are four distinct motifs, not one mark used four ways:
+1. **Pattern 1** (`assets/patterns/pattern-1.png`) — a tile of diagonal lime-gradient parallelogram stripes.
+2. **Pattern 2** (`assets/patterns/pattern-2-tile.svg`) — a grid of small grey mark-shaped cut-outs. The one pattern actually built from the logo mark, and the only one shown in neutral grey rather than colour.
+3. **Pattern 3** (`assets/patterns/pattern-3.svg`) — a grid of music-note glyphs (♪), rendered in tropical indigo.
+4. **Pattern 4** (`assets/patterns/pattern-4.svg`) — a tiled chevron/zigzag, in tropical indigo and white.
 
-The SVG/PNG files in `assets/patterns/` already match the live file for shape and colour-neutrality (they paint via `currentColor` or an embedded gradient); it was this section's prose, not the assets, that had the story wrong.
+All four paint via `currentColor` or an embedded gradient, so they re-tint cleanly for any ground.
 
 On chapter pages one oversized mark bleeds off the left edge at **20% opacity**. On deck slides the mark is tiled and dropped to **30%** with `mix-blend-mode: overlay`, plus a single lime circle (754px, 50% radius) as a light source behind the gradient. There are **no** illustrations, no drawn icons-as-decoration, and no photographic textures beyond real photography.
 
@@ -307,6 +303,9 @@ When a needed glyph is missing, take it from **Tabler Icons** (outline, 32px, 1.
 # Caveats
 
 - **Font binaries.** The `.fig` carries no font files. Nunito Sans, Manrope and Inter are loaded from Google Fonts. If the label licenses specific cuts (or if "Nunito Sans ExtraBold" is being faked by the browser), drop the real files into `assets/fonts/` and replace `tokens/fonts.css`.
-- **Two visual systems.** The Russian brandbook (2023) and the English deck (Inter, gradient) are genuinely different systems that both live in the file. Neither is marked as superseding the other. Both are documented; ask the owner which is current before starting new work.
+- **Two visual systems, one current.** The Russian brandbook (2023) and the English deck (Inter, gradient) are genuinely different systems that both live in the file, and neither page is marked as superseding the other — but the project owner has confirmed the **gradient deck (`english`) is current**. Treat the brandbook as the foundation layer (logo, colour, core type rules) and the deck as the active presentation surface, not as two competing systems to re-litigate. Inter can be substituted with Nunito Sans on request.
 - **Pattern 2** is constructed from 15 hand-placed vector cut-outs in the source. `assets/patterns/pattern-2-tile.svg` is one of those cut-outs, not the assembled field; patterns 1, 3 and 4 are complete.
 - **VK components** are catalogued but not built — see "Deliberately not built".
+- **Manrope** is used in the file but never declared on the brandbook's own typefaces page — see the caveat under Typography before treating it as load-bearing.
+- **PostFrame / MediaFrame** each transcribe one layout out of several real ones — see "Instagram & YouTube — observed layout patterns" before assuming either fits a brief closely.
+- **Unread pages:** `стикерпак`, `наши клиенты`, `key records преза`, `прайс кей рекордс` exist in the file but have not been opened at all. `Channel Preview` and the YouTube avatar ("Ава") have been seen but not built as components.
