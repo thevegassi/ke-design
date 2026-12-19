@@ -1,4 +1,4 @@
-const { Logo, TaglineLockup, ReleaseCover, StreamingCard, Icon } = window.KeyEntertainmentDesignSystem_27049e;
+const { Logo, TaglineLockup, ReleaseCover, StreamingCard, Icon, Photo, OutlineText, Sticker, VinylMockup, Tag, GlassRow } = window.KeyEntertainmentDesignSystem_27049e;
 
 const P = '../../assets/patterns/';
 const PHOTO = '../../assets/images/photo-placeholder.svg';
@@ -7,7 +7,7 @@ const PHOTO = '../../assets/images/photo-placeholder.svg';
 function Board({ w, h, show = 640, background = 'var(--ke-white)', children, label }) {
   const s = show / w;
   return (
-    <figure style={{ margin: 0, display: 'flex', flexDirection: 'column', gap: 8 }}>
+    <figure style={{ margin: 0, display: 'flex', flexDirection: 'column', gap: 8, maxWidth: w * s }}>
       <div style={{ width: w * s, height: h * s, overflow: 'hidden', flexShrink: 0, boxShadow: '0 0 0 1px rgba(12,35,80,.12)' }}>
         <div style={{ width: w, height: h, transform: `scale(${s})`, transformOrigin: 'top left', position: 'relative', overflow: 'hidden', background }}>{children}</div>
       </div>
@@ -72,18 +72,29 @@ function Avatar({ show }) {
   );
 }
 
+/* Release covers (3000 × 3000), the two constructions in the file: a dark
+   cinematic photo with a central object and chrome title lettering (mark
+   top-centre), and a light misty landscape with a thin, widely tracked title
+   (mark bottom-right). Lettering belongs to each release — these are stand-ins. */
 function Covers({ show }) {
-  const s = show / 3000;
+  const t = (extra) => ({ position: 'absolute', left: 0, right: 0, textAlign: 'center', textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', ...extra });
   return (
     <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap' }}>
-      {[['top', 'mark centred, 10% from the top'], ['corner', 'mark bottom-right, 5% inset']].map(([m, l]) => (
-        <Board key={m} w={3000} h={3000} show={show} background="var(--ke-near-black)" label={`Release cover · 3000 × 3000 · ${l}`}>
-          <ReleaseCover image={PHOTO} size={3000} mark={m}>
-            <div style={{ position: 'absolute', inset: 0, display: 'grid', placeItems: 'center', color: 'var(--ke-white)', font: 'italic 600 420px Georgia, serif', opacity: 0.9 }}>title</div>
-            <div style={{ position: 'absolute', left: 0, right: 0, top: 2626, textAlign: 'center', color: 'var(--ke-white)', font: '400 74px var(--font-display)', letterSpacing: '0.2em' }}>ARTIST</div>
-          </ReleaseCover>
-        </Board>
-      ))}
+      <Board w={3000} h={3000} show={show} background="var(--ke-near-black)" label="Release cover · 3000 × 3000 · dark cinematic photo, chrome lettering, mark top-centre">
+        <ReleaseCover image={PHOTO} size={3000} mark="top">
+          <div aria-hidden="true" style={{ position: 'absolute', left: 700, top: 700, width: 1600, height: 1600, borderRadius: '50%', background: 'radial-gradient(circle at 40% 35%, #5a5a5e, #1b1b1d 70%)', boxShadow: '0 0 260px rgba(255,255,255,.06)' }} />
+          <div style={t({ top: 1300, fontWeight: 800, fontSize: 520, letterSpacing: '-0.02em', background: 'linear-gradient(180deg,#fff 20%,#9a9aa0 80%)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent' })}>title</div>
+          <div style={t({ top: 2626, fontWeight: 400, fontSize: 74, letterSpacing: '0.2em', color: 'var(--ke-white)' })}>ARTIST</div>
+        </ReleaseCover>
+      </Board>
+      <Board w={3000} h={3000} show={show} background="var(--ke-off-white)" label="Release cover · 3000 × 3000 · misty landscape, thin tracked title, mark bottom-right">
+        <ReleaseCover image={PHOTO} size={3000} mark="corner" markColor="var(--ke-near-black)">
+          <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, #f2f3f5 0%, rgba(242,243,245,.85) 38%, rgba(242,243,245,.2) 70%, rgba(242,243,245,.75) 100%)' }} />
+          <div style={t({ top: 470, fontWeight: 400, fontSize: 96, letterSpacing: '0.12em', color: '#7a7f88' })}>ARTIST</div>
+          <div style={t({ top: 620, fontWeight: 200, fontSize: 330, letterSpacing: '0.06em', color: '#4a4f58' })}>TITLE</div>
+          <div style={t({ top: 1030, fontWeight: 400, fontSize: 70, color: '#8a8f98' })}>feat. Artist</div>
+        </ReleaseCover>
+      </Board>
     </div>
   );
 }
@@ -179,4 +190,97 @@ function Letterhead({ show }) {
   );
 }
 
-Object.assign(window, { Board, Pattern2, MaskPattern, VerticalPoster, WideBanner, TaglineSticker, Avatar, Covers, ReleaseFrame, EndCard, BusinessCardFront, BusinessCardBack, Badge, Letterhead });
+/* ── Posters with photography and the signature devices ── */
+
+/* Concert poster 1088 × 1793: B&W live photo sinking into black, logo
+   top-centre, Light kicker, lime artist name, TOUR solid + year outlined,
+   date · city line. */
+function ConcertPoster({ show }) {
+  return (
+    <Board w={1088} h={1793} show={show} background="var(--ke-near-black)" label="Concert poster · 1088 × 1793 · B&W into black, lime name, outlined year">
+      <Photo src={PHOTO} treatment="bw" fade="black" style={{ position: 'absolute', inset: 0 }} />
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 110, display: 'flex', justifyContent: 'center' }}><Logo height={96} color="var(--ke-white)" markColor="var(--ke-lime)" /></div>
+      <div style={{ position: 'absolute', left: 90, right: 60, bottom: 150, display: 'flex', flexDirection: 'column', gap: 54 }}>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 300, fontSize: 76, color: 'var(--ke-white)' }}>большой концерт</span>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: 160, lineHeight: 1, textTransform: 'uppercase', color: 'var(--ke-lime)' }}>Artist</span>
+        <div style={{ display: 'flex', gap: 56, alignItems: 'baseline' }}>
+          <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 160, textTransform: 'uppercase', color: 'var(--ke-white)' }}>Tour</span>
+          <OutlineText size={160} stroke={3.5} weight={500}>2026</OutlineText>
+        </div>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 48, color: 'var(--ke-white)', opacity: 0.7 }}>21.09 · Алматы · площадка</span>
+      </div>
+    </Board>
+  );
+}
+
+/* Release poster 1088 × 1793: navy-deep, Pattern 2 band, Light + Bold title,
+   lime pill, vinyl mock-up at the foot. */
+function ReleasePoster({ show }) {
+  return (
+    <Board w={1088} h={1793} show={show} background="var(--ke-navy-deep)" label="Release poster · 1088 × 1793 · Pattern 2 band, vinyl mock-up">
+      <MaskPattern file="pattern-2.svg" color="rgba(255,255,255,.07)" style={{ left: 0, right: 0, top: 0, height: 760, WebkitMask: `url(${P}pattern-2.svg) 0 0 / 115.056px 57.528px repeat`, mask: `url(${P}pattern-2.svg) 0 0 / 115.056px 57.528px repeat` }} />
+      <Logo height={96} color="var(--ke-white)" markColor="var(--ke-lime)" style={{ position: 'absolute', left: 90, top: 110 }} />
+      <div style={{ position: 'absolute', left: 90, top: 380, display: 'flex', flexDirection: 'column', gap: 50, alignItems: 'flex-start' }}>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 300, fontSize: 120, color: 'var(--ke-white)' }}>Новый релиз</span>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 120, color: 'var(--ke-white)' }}>Artist — Title</span>
+        <Tag style={{ marginTop: 20 }}>слушайте на всех площадках</Tag>
+      </div>
+      <VinylMockup size={560} style={{ position: 'absolute', left: 90, bottom: 150 }}>
+        <ReleaseCover image={PHOTO} size={560} />
+      </VinylMockup>
+    </Board>
+  );
+}
+
+/* Split banner 1920 × 768: a lime or navy text panel + a tinted photo half. */
+function SplitBanner({ show, tone = 'lime' }) {
+  const lime = tone === 'lime';
+  return (
+    <Board w={1920} h={768} show={show} background={lime ? 'var(--ke-lime)' : 'var(--surface-deck)'} label={`Split banner · 1920 × 768 · ${lime ? 'lime panel + lime-tinted photo' : 'navy panel + cobalt mono photo, lime trace'}`}>
+      <Photo src={PHOTO} treatment={lime ? 'lime' : 'mono'} style={{ position: 'absolute', right: 0, top: 0, width: 960, height: 768 }} />
+      {lime ? null : <svg aria-hidden="true" viewBox="0 0 960 768" style={{ position: 'absolute', right: 0, top: 0, width: 960, height: 768 }}><path d="M0 470 C 260 420, 640 420, 960 500" fill="none" stroke="var(--ke-lime)" strokeWidth="3" /></svg>}
+      <Logo height={70} color={lime ? 'var(--ke-logo-ink)' : 'var(--ke-white)'} markColor={lime ? 'var(--ke-oxford-blue)' : 'var(--ke-lime)'} style={{ position: 'absolute', left: 80, top: 80 }} />
+      <div style={{ position: 'absolute', left: 80, top: 230, width: 800, display: 'flex', flexDirection: 'column', gap: 40 }}>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 84, lineHeight: 1, letterSpacing: '-0.03em', textTransform: 'uppercase', color: lime ? 'var(--ke-oxford-blue)' : 'var(--ke-lime)' }}>{lime ? 'Booking: концерты под ключ' : 'Дистрибуция 0%'}</span>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          {(lime ? ['подбор площадки и даты', 'полное сопровождение тура'] : ['все площадки мира', 'аналитика и роялти']).map((r) => <GlassRow key={r} ground={lime ? 'light' : 'dark'} variant={lime ? 'fill' : 'outline'} size={30} style={{ padding: 22 }}>{r}</GlassRow>)}
+        </div>
+      </div>
+    </Board>
+  );
+}
+
+/* Announcement poster A-format 1240 × 1754: white, Pattern 3 at 5%, bilingual
+   title, sticker stack. */
+function AnnouncementPoster({ show }) {
+  return (
+    <Board w={1240} h={1754} show={show} label="Announcement poster · A-format 1240 × 1754 · sticker stack">
+      <MaskPattern file="pattern-3.svg" color="rgba(12,35,80,.05)" style={{ inset: 0, WebkitMask: `url(${P}pattern-3.svg) 0 0 / 1240px auto repeat`, mask: `url(${P}pattern-3.svg) 0 0 / 1240px auto repeat` }} />
+      <Logo height={90} color="var(--ke-logo-ink)" markColor="var(--ke-oxford-blue)" style={{ position: 'absolute', left: 100, top: 100 }} />
+      <div style={{ position: 'absolute', left: 100, top: 330, display: 'flex', flexDirection: 'column', gap: 44 }}>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: 124, color: 'var(--ke-navy-deep)' }}>Habarlandyrý</span>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 300, fontSize: 124, color: 'var(--ke-near-black)' }}>Обращение</span>
+      </div>
+      <Sticker shape="burst" text="Jańarty" size={440} rotate={14} style={{ position: 'absolute', left: 720, top: 640 }} />
+      <Sticker shape="pill" text={'Jańa\nmúmkindikter'} size={620} rotate={-3} style={{ position: 'absolute', left: 340, top: 960 }} />
+      <Sticker shape="circle" text="Обновление" size={430} style={{ position: 'absolute', left: 60, top: 1080 }} />
+      <Sticker shape="pill" text={'Новые\nвозможности'} background="var(--ke-blue-100)" ink="var(--ke-oxford-blue)" size={620} rotate={2} style={{ position: 'absolute', left: 230, top: 1290 }} />
+    </Board>
+  );
+}
+
+/* Premiere frame 1920 × 1080: B&W cinema photo, lime artist + white track. */
+function PremiereFrame({ show }) {
+  return (
+    <Board w={1920} h={1080} show={show} background="var(--ke-near-black)" label="Premiere frame · 1920 × 1080 · B&W photo, lime artist, white track">
+      <Photo src={PHOTO} treatment="bw" fade="black" style={{ position: 'absolute', inset: 0 }} />
+      <Logo height={82.7} color="var(--ke-white)" markColor="var(--ke-lime)" style={{ position: 'absolute', left: 120, top: 100 }} />
+      <div style={{ position: 'absolute', left: 120, bottom: 120, display: 'flex', flexDirection: 'column', gap: 40 }}>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: 130, color: 'var(--ke-lime)' }}>Artist</span>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 300, fontSize: 130, color: 'var(--ke-white)' }}>Title</span>
+      </div>
+    </Board>
+  );
+}
+
+Object.assign(window, { ConcertPoster, ReleasePoster, SplitBanner, AnnouncementPoster, PremiereFrame, Board, Pattern2, MaskPattern, VerticalPoster, WideBanner, TaglineSticker, Avatar, Covers, ReleaseFrame, EndCard, BusinessCardFront, BusinessCardBack, Badge, Letterhead });

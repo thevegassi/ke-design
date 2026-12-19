@@ -256,10 +256,12 @@ Slides and pages are 1920×1080. Two margins, never mixed on one artefact:
 | YouTube avatar | 800 × 800 | Mark cropped past the circle |
 | Wide banner (community cover, header strip, stage screen) | 1920 × 768 | Lime mark + two-line tagline, centred |
 | Profile avatar | 1080 × 1080 | Navy mark at 45% of the edge on white |
-| Vertical poster / roll-up | 1088 × 1793 (85 × 140) | See "Posters" |
+| Vertical poster / roll-up | 1088 × 1793 (85 × 140) | Brand, concert and release posters — see "Posters" |
+| Split banner | 1920 × 768 | Lime or navy text panel + tinted photo half |
+| Announcement poster | A-format, 1240 × 1754 | White, sticker stack |
 | Sticker | 1000 × 1000 | Tagline on the sticker gradient |
 | Release cover | 3000 × 3000 | Mark only — see "Release covers" |
-| Video frames | 1920 × 1080 | Release frame, end card |
+| Video frames | 1920 × 1080 | Release frame, premiere frame, end card |
 | Slides | 1920 × 1080 | 60px (deck) or 108px (documents) |
 | Business card | 50 × 90 mm, vertical | See "Brand carriers" |
 | Badge | 86 × 54 mm | See "Brand carriers" |
@@ -273,15 +275,27 @@ All non-social formats are built at true size in `ui_kits/formats/`.
 
 **Wide banner (1920 × 768).** Oxford blue + Pattern 2. Lime compact mark 226px tall, 74px gap, then the tagline in two lines at 88.5px; the group centred both ways.
 
+**Concert poster (1088 × 1793).** `bw` photo sinking into black; horizontal lime/white logo 96px centred at the top; in the lower third, left-aligned at x=90: a Light kicker 76px ("большой концерт"), the artist in lime SemiBold uppercase 160px, then "TOUR" Bold white next to the year in `OutlineText`, and a date · city · venue line at 48px, 70% white.
+
+**Release poster (1088 × 1793).** Navy-deep `#143A85`, Pattern 2 at 7% white over the top 760px; logo top-left; "Новый релиз" Light + "Artist — Title" Bold, 120px white; lime pill "слушайте на всех площадках"; `VinylMockup` (cover 560px) at the foot.
+
+**Split banner (1920 × 768).** Half text panel, half tinted photo: lime panel + `lime` photo with oxford-blue rows, or navy panel + `mono` photo with outlined rows and a lime trace line. ExtraBold uppercase title 84px, 80px margins.
+
+**Announcement poster (A-format, 1240 × 1754).** White, Pattern 3 at 5%; Kazakh title SemiBold + Russian Light, 124px; a four-sticker stack in the lower half.
+
+One poster carries one device beyond logo and title (outlined year, vinyl mock-up, split photo or sticker stack). Photo posters use the label's photography; scale proportionally from these sizes.
+
 **Sticker (1000 × 1000).** Sticker gradient, tagline 114.6px white with "key" also white, at 90/245. A second sticker type stacks black/white bands with one condensed uppercase word per band (АБАЙЛА / МЫҚТЫ / КОНТЕНТ); keep it to three bands.
 
 ## Release covers & video frames
 
-**Covers (3000 × 3000).** The artwork, title lettering and artist name belong to the release; the brand typefaces are not required. The label's only presence is the **compact mark, single colour (white or near-black), ~5% of the edge (148px)** — centred about 10% from the top, or in the bottom-right corner ~5% in. Never the full logo, never both positions. Artist name small and tracked out.
+**Covers (3000 × 3000).** The artwork, title lettering and artist name belong to the release; the brand typefaces are not required. The file shows two constructions: a dark cinematic photo with one central object (a moon in a starfield) and chrome-gradient lettering across it, mark top-centre, artist small and tracked at the foot; and a light misty landscape with a thin, widely tracked title and the artist above it, mark bottom-right. The label's only presence is the **compact mark, single colour (white or near-black), ~5% of the edge (148px)** — centred about 10% from the top, or in the bottom-right corner ~5% in. Never the full logo, never both positions. Artist name small and tracked out.
 
 **Release video frame (1920 × 1080).** White; Pattern 3 in `#F2F2F2` bleeding off the left; the cover at 600px with a 60px radius (10% of its edge) at 130/240; the horizontal navy/ink logo 82.7px tall at 914/336.
 
-**End card (1920 × 1080).** White, `StreamingCard` at native size, centred: 64px platform glyphs, "Слушайте" Nunito Sans 22px `#4D4D4D`, "На всех площадках" ExtraBold 33px `#1A1A1A`.
+**Premiere frame (1920 × 1080).** `bw` photo (an empty cinema screen, a stage) into black; lime/white logo top-left; artist SemiBold lime + track Light white, 130px, bottom-left — the social premiere post at video size.
+
+**End card (1920 × 1080). White, `StreamingCard` at native size, centred: 64px platform glyphs, "Слушайте" Nunito Sans 22px `#4D4D4D`, "На всех площадках" ExtraBold 33px `#1A1A1A`.
 
 Whenever a cover appears inside any other brand frame (post, page, slide), round it at 10% of its edge.
 

@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassPanel","sourcePath":"components/deck/GlassPanel.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"NavyCard","sourcePath":"components/deck/NavyCard.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"HighlightTitle","sourcePath":"components/social/HighlightTitle.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"OutlineText","sourcePath":"components/social/OutlineText.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"},{"name":"Sticker","sourcePath":"components/social/Sticker.jsx"},{"name":"Swash","sourcePath":"components/social/Swash.jsx"},{"name":"Ticker","sourcePath":"components/social/Ticker.jsx"},{"name":"VinylMockup","sourcePath":"components/social/VinylMockup.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"c81f5f053ab5","components/brand/Photo.jsx":"3a760fe03c64","components/brand/TaglineLockup.jsx":"71e3b4233a24","components/brandbook/ColorSwatch.jsx":"238fdc4bc333","components/brandbook/LogoTile.jsx":"036157a74d47","components/brandbook/SectionHeading.jsx":"9b663e126174","components/icons/icon-data.js":"fea9885d9f5a","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"2a9a8befdbcc","components/channel/BannerImage.jsx":"95d89d2c2be0","components/content/Button.jsx":"516476e056f3","components/content/HandlePill.jsx":"0ac43cfceaca","components/deck/DeckHeader.jsx":"6ea579794cbc","components/deck/GlassPanel.jsx":"514a4ae673c5","components/deck/GlassRow.jsx":"a3b60d305533","components/deck/NavyCard.jsx":"fcd0b86839d2","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"e53a78b3b3cf","components/social/HighlightTitle.jsx":"734732998355","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/Tag.jsx":"9b78da4d034e","components/social/MediaFrame.jsx":"8cdd389ae5f3","components/social/OutlineText.jsx":"dded096629c2","components/social/PostFrame.jsx":"b942bf404e86","components/social/Sticker.jsx":"1deee41fea28","components/social/Swash.jsx":"e1c3043a3dd5","components/social/Ticker.jsx":"a0762bbe813b","components/social/VinylMockup.jsx":"d5adac0a1101","slides/DeckSlides.jsx":"4f41f45b676a","slides/Slides.jsx":"8bde25ac9c7e","ui_kits/brandbook/Pages.jsx":"4f036dd22574","ui_kits/formats/Formats.jsx":"48028800495e","ui_kits/social/Posts.jsx":"1578d01ab702","ui_kits/social/Screens.jsx":"1ab95d723e77","ui_kits/website/Site.jsx":"0f61a9972883"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassPanel","sourcePath":"components/deck/GlassPanel.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"NavyCard","sourcePath":"components/deck/NavyCard.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"HighlightTitle","sourcePath":"components/social/HighlightTitle.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"OutlineText","sourcePath":"components/social/OutlineText.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"},{"name":"Sticker","sourcePath":"components/social/Sticker.jsx"},{"name":"Swash","sourcePath":"components/social/Swash.jsx"},{"name":"Ticker","sourcePath":"components/social/Ticker.jsx"},{"name":"VinylMockup","sourcePath":"components/social/VinylMockup.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"c81f5f053ab5","components/brand/Photo.jsx":"3a760fe03c64","components/brand/TaglineLockup.jsx":"71e3b4233a24","components/brandbook/ColorSwatch.jsx":"238fdc4bc333","components/brandbook/LogoTile.jsx":"036157a74d47","components/brandbook/SectionHeading.jsx":"9b663e126174","components/icons/icon-data.js":"fea9885d9f5a","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"2a9a8befdbcc","components/channel/BannerImage.jsx":"95d89d2c2be0","components/content/Button.jsx":"516476e056f3","components/content/HandlePill.jsx":"0ac43cfceaca","components/deck/DeckHeader.jsx":"6ea579794cbc","components/deck/GlassPanel.jsx":"514a4ae673c5","components/deck/GlassRow.jsx":"a3b60d305533","components/deck/NavyCard.jsx":"fcd0b86839d2","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"e53a78b3b3cf","components/social/HighlightTitle.jsx":"734732998355","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/Tag.jsx":"9b78da4d034e","components/social/MediaFrame.jsx":"8cdd389ae5f3","components/social/OutlineText.jsx":"dded096629c2","components/social/PostFrame.jsx":"b942bf404e86","components/social/Sticker.jsx":"1deee41fea28","components/social/Swash.jsx":"e1c3043a3dd5","components/social/Ticker.jsx":"a0762bbe813b","components/social/VinylMockup.jsx":"d5adac0a1101","slides/DeckSlides.jsx":"4f41f45b676a","slides/Slides.jsx":"8bde25ac9c7e","ui_kits/brandbook/Pages.jsx":"4f036dd22574","ui_kits/formats/Formats.jsx":"6c372acb82b6","ui_kits/social/Posts.jsx":"1578d01ab702","ui_kits/social/Screens.jsx":"1ab95d723e77","ui_kits/website/Site.jsx":"0f61a9972883"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -4110,7 +4110,13 @@ const {
   TaglineLockup,
   ReleaseCover,
   StreamingCard,
-  Icon
+  Icon,
+  Photo,
+  OutlineText,
+  Sticker,
+  VinylMockup,
+  Tag,
+  GlassRow
 } = window.KeyEntertainmentDesignSystem_27049e;
 const P = '../../assets/patterns/';
 const PHOTO = '../../assets/images/photo-placeholder.svg';
@@ -4130,7 +4136,8 @@ function Board({
       margin: 0,
       display: 'flex',
       flexDirection: 'column',
-      gap: 8
+      gap: 8,
+      maxWidth: w * s
     }
   }, /*#__PURE__*/React.createElement("div", {
     style: {
@@ -4317,49 +4324,112 @@ function Avatar({
     color: "var(--ke-oxford-blue)"
   })));
 }
+
+/* Release covers (3000 × 3000), the two constructions in the file: a dark
+   cinematic photo with a central object and chrome title lettering (mark
+   top-centre), and a light misty landscape with a thin, widely tracked title
+   (mark bottom-right). Lettering belongs to each release — these are stand-ins. */
 function Covers({
   show
 }) {
-  const s = show / 3000;
+  const t = extra => ({
+    position: 'absolute',
+    left: 0,
+    right: 0,
+    textAlign: 'center',
+    textBox: 'trim-both cap alphabetic',
+    fontFamily: 'var(--font-display)',
+    ...extra
+  });
   return /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'flex',
       gap: 16,
       flexWrap: 'wrap'
     }
-  }, [['top', 'mark centred, 10% from the top'], ['corner', 'mark bottom-right, 5% inset']].map(([m, l]) => /*#__PURE__*/React.createElement(Board, {
-    key: m,
+  }, /*#__PURE__*/React.createElement(Board, {
     w: 3000,
     h: 3000,
     show: show,
     background: "var(--ke-near-black)",
-    label: `Release cover · 3000 × 3000 · ${l}`
+    label: "Release cover \xB7 3000 \xD7 3000 \xB7 dark cinematic photo, chrome lettering, mark top-centre"
   }, /*#__PURE__*/React.createElement(ReleaseCover, {
     image: PHOTO,
     size: 3000,
-    mark: m
+    mark: "top"
   }, /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
+    style: {
+      position: 'absolute',
+      left: 700,
+      top: 700,
+      width: 1600,
+      height: 1600,
+      borderRadius: '50%',
+      background: 'radial-gradient(circle at 40% 35%, #5a5a5e, #1b1b1d 70%)',
+      boxShadow: '0 0 260px rgba(255,255,255,.06)'
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: t({
+      top: 1300,
+      fontWeight: 800,
+      fontSize: 520,
+      letterSpacing: '-0.02em',
+      background: 'linear-gradient(180deg,#fff 20%,#9a9aa0 80%)',
+      WebkitBackgroundClip: 'text',
+      backgroundClip: 'text',
+      color: 'transparent'
+    })
+  }, "title"), /*#__PURE__*/React.createElement("div", {
+    style: t({
+      top: 2626,
+      fontWeight: 400,
+      fontSize: 74,
+      letterSpacing: '0.2em',
+      color: 'var(--ke-white)'
+    })
+  }, "ARTIST"))), /*#__PURE__*/React.createElement(Board, {
+    w: 3000,
+    h: 3000,
+    show: show,
+    background: "var(--ke-off-white)",
+    label: "Release cover \xB7 3000 \xD7 3000 \xB7 misty landscape, thin tracked title, mark bottom-right"
+  }, /*#__PURE__*/React.createElement(ReleaseCover, {
+    image: PHOTO,
+    size: 3000,
+    mark: "corner",
+    markColor: "var(--ke-near-black)"
+  }, /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
     style: {
       position: 'absolute',
       inset: 0,
-      display: 'grid',
-      placeItems: 'center',
-      color: 'var(--ke-white)',
-      font: 'italic 600 420px Georgia, serif',
-      opacity: 0.9
+      background: 'linear-gradient(180deg, #f2f3f5 0%, rgba(242,243,245,.85) 38%, rgba(242,243,245,.2) 70%, rgba(242,243,245,.75) 100%)'
     }
-  }, "title"), /*#__PURE__*/React.createElement("div", {
-    style: {
-      position: 'absolute',
-      left: 0,
-      right: 0,
-      top: 2626,
-      textAlign: 'center',
-      color: 'var(--ke-white)',
-      font: '400 74px var(--font-display)',
-      letterSpacing: '0.2em'
-    }
-  }, "ARTIST")))));
+  }), /*#__PURE__*/React.createElement("div", {
+    style: t({
+      top: 470,
+      fontWeight: 400,
+      fontSize: 96,
+      letterSpacing: '0.12em',
+      color: '#7a7f88'
+    })
+  }, "ARTIST"), /*#__PURE__*/React.createElement("div", {
+    style: t({
+      top: 620,
+      fontWeight: 200,
+      fontSize: 330,
+      letterSpacing: '0.06em',
+      color: '#4a4f58'
+    })
+  }, "TITLE"), /*#__PURE__*/React.createElement("div", {
+    style: t({
+      top: 1030,
+      fontWeight: 400,
+      fontSize: 70,
+      color: '#8a8f98'
+    })
+  }, "feat. Artist"))));
 }
 
 /* 1920 × 1080 release frame: cover (600, r60) left, horizontal logo right, Pattern 3 behind. */
@@ -4708,7 +4778,415 @@ function Letterhead({
     }
   }, /*#__PURE__*/React.createElement("span", null, "18.09.2023"), /*#__PURE__*/React.createElement("span", null, "\u0414\u0438\u0440\u0435\u043A\u0442\u043E\u0440 \u0424\u0430\u043C\u0438\u043B\u0438\u044F \u0418.")));
 }
+
+/* ── Posters with photography and the signature devices ── */
+
+/* Concert poster 1088 × 1793: B&W live photo sinking into black, logo
+   top-centre, Light kicker, lime artist name, TOUR solid + year outlined,
+   date · city line. */
+function ConcertPoster({
+  show
+}) {
+  return /*#__PURE__*/React.createElement(Board, {
+    w: 1088,
+    h: 1793,
+    show: show,
+    background: "var(--ke-near-black)",
+    label: "Concert poster \xB7 1088 \xD7 1793 \xB7 B&W into black, lime name, outlined year"
+  }, /*#__PURE__*/React.createElement(Photo, {
+    src: PHOTO,
+    treatment: "bw",
+    fade: "black",
+    style: {
+      position: 'absolute',
+      inset: 0
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 0,
+      right: 0,
+      top: 110,
+      display: 'flex',
+      justifyContent: 'center'
+    }
+  }, /*#__PURE__*/React.createElement(Logo, {
+    height: 96,
+    color: "var(--ke-white)",
+    markColor: "var(--ke-lime)"
+  })), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 90,
+      right: 60,
+      bottom: 150,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 54
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 300,
+      fontSize: 76,
+      color: 'var(--ke-white)'
+    }
+  }, "\u0431\u043E\u043B\u044C\u0448\u043E\u0439 \u043A\u043E\u043D\u0446\u0435\u0440\u0442"), /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 600,
+      fontSize: 160,
+      lineHeight: 1,
+      textTransform: 'uppercase',
+      color: 'var(--ke-lime)'
+    }
+  }, "Artist"), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      gap: 56,
+      alignItems: 'baseline'
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 700,
+      fontSize: 160,
+      textTransform: 'uppercase',
+      color: 'var(--ke-white)'
+    }
+  }, "Tour"), /*#__PURE__*/React.createElement(OutlineText, {
+    size: 160,
+    stroke: 3.5,
+    weight: 500
+  }, "2026")), /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 400,
+      fontSize: 48,
+      color: 'var(--ke-white)',
+      opacity: 0.7
+    }
+  }, "21.09 \xB7 \u0410\u043B\u043C\u0430\u0442\u044B \xB7 \u043F\u043B\u043E\u0449\u0430\u0434\u043A\u0430")));
+}
+
+/* Release poster 1088 × 1793: navy-deep, Pattern 2 band, Light + Bold title,
+   lime pill, vinyl mock-up at the foot. */
+function ReleasePoster({
+  show
+}) {
+  return /*#__PURE__*/React.createElement(Board, {
+    w: 1088,
+    h: 1793,
+    show: show,
+    background: "var(--ke-navy-deep)",
+    label: "Release poster \xB7 1088 \xD7 1793 \xB7 Pattern 2 band, vinyl mock-up"
+  }, /*#__PURE__*/React.createElement(MaskPattern, {
+    file: "pattern-2.svg",
+    color: "rgba(255,255,255,.07)",
+    style: {
+      left: 0,
+      right: 0,
+      top: 0,
+      height: 760,
+      WebkitMask: `url(${P}pattern-2.svg) 0 0 / 115.056px 57.528px repeat`,
+      mask: `url(${P}pattern-2.svg) 0 0 / 115.056px 57.528px repeat`
+    }
+  }), /*#__PURE__*/React.createElement(Logo, {
+    height: 96,
+    color: "var(--ke-white)",
+    markColor: "var(--ke-lime)",
+    style: {
+      position: 'absolute',
+      left: 90,
+      top: 110
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 90,
+      top: 380,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 50,
+      alignItems: 'flex-start'
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 300,
+      fontSize: 120,
+      color: 'var(--ke-white)'
+    }
+  }, "\u041D\u043E\u0432\u044B\u0439 \u0440\u0435\u043B\u0438\u0437"), /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 700,
+      fontSize: 120,
+      color: 'var(--ke-white)'
+    }
+  }, "Artist \u2014 Title"), /*#__PURE__*/React.createElement(Tag, {
+    style: {
+      marginTop: 20
+    }
+  }, "\u0441\u043B\u0443\u0448\u0430\u0439\u0442\u0435 \u043D\u0430 \u0432\u0441\u0435\u0445 \u043F\u043B\u043E\u0449\u0430\u0434\u043A\u0430\u0445")), /*#__PURE__*/React.createElement(VinylMockup, {
+    size: 560,
+    style: {
+      position: 'absolute',
+      left: 90,
+      bottom: 150
+    }
+  }, /*#__PURE__*/React.createElement(ReleaseCover, {
+    image: PHOTO,
+    size: 560
+  })));
+}
+
+/* Split banner 1920 × 768: a lime or navy text panel + a tinted photo half. */
+function SplitBanner({
+  show,
+  tone = 'lime'
+}) {
+  const lime = tone === 'lime';
+  return /*#__PURE__*/React.createElement(Board, {
+    w: 1920,
+    h: 768,
+    show: show,
+    background: lime ? 'var(--ke-lime)' : 'var(--surface-deck)',
+    label: `Split banner · 1920 × 768 · ${lime ? 'lime panel + lime-tinted photo' : 'navy panel + cobalt mono photo, lime trace'}`
+  }, /*#__PURE__*/React.createElement(Photo, {
+    src: PHOTO,
+    treatment: lime ? 'lime' : 'mono',
+    style: {
+      position: 'absolute',
+      right: 0,
+      top: 0,
+      width: 960,
+      height: 768
+    }
+  }), lime ? null : /*#__PURE__*/React.createElement("svg", {
+    "aria-hidden": "true",
+    viewBox: "0 0 960 768",
+    style: {
+      position: 'absolute',
+      right: 0,
+      top: 0,
+      width: 960,
+      height: 768
+    }
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M0 470 C 260 420, 640 420, 960 500",
+    fill: "none",
+    stroke: "var(--ke-lime)",
+    strokeWidth: "3"
+  })), /*#__PURE__*/React.createElement(Logo, {
+    height: 70,
+    color: lime ? 'var(--ke-logo-ink)' : 'var(--ke-white)',
+    markColor: lime ? 'var(--ke-oxford-blue)' : 'var(--ke-lime)',
+    style: {
+      position: 'absolute',
+      left: 80,
+      top: 80
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 80,
+      top: 230,
+      width: 800,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 40
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 800,
+      fontSize: 84,
+      lineHeight: 1,
+      letterSpacing: '-0.03em',
+      textTransform: 'uppercase',
+      color: lime ? 'var(--ke-oxford-blue)' : 'var(--ke-lime)'
+    }
+  }, lime ? 'Booking: концерты под ключ' : 'Дистрибуция 0%'), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 10
+    }
+  }, (lime ? ['подбор площадки и даты', 'полное сопровождение тура'] : ['все площадки мира', 'аналитика и роялти']).map(r => /*#__PURE__*/React.createElement(GlassRow, {
+    key: r,
+    ground: lime ? 'light' : 'dark',
+    variant: lime ? 'fill' : 'outline',
+    size: 30,
+    style: {
+      padding: 22
+    }
+  }, r)))));
+}
+
+/* Announcement poster A-format 1240 × 1754: white, Pattern 3 at 5%, bilingual
+   title, sticker stack. */
+function AnnouncementPoster({
+  show
+}) {
+  return /*#__PURE__*/React.createElement(Board, {
+    w: 1240,
+    h: 1754,
+    show: show,
+    label: "Announcement poster \xB7 A-format 1240 \xD7 1754 \xB7 sticker stack"
+  }, /*#__PURE__*/React.createElement(MaskPattern, {
+    file: "pattern-3.svg",
+    color: "rgba(12,35,80,.05)",
+    style: {
+      inset: 0,
+      WebkitMask: `url(${P}pattern-3.svg) 0 0 / 1240px auto repeat`,
+      mask: `url(${P}pattern-3.svg) 0 0 / 1240px auto repeat`
+    }
+  }), /*#__PURE__*/React.createElement(Logo, {
+    height: 90,
+    color: "var(--ke-logo-ink)",
+    markColor: "var(--ke-oxford-blue)",
+    style: {
+      position: 'absolute',
+      left: 100,
+      top: 100
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 100,
+      top: 330,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 44
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 600,
+      fontSize: 124,
+      color: 'var(--ke-navy-deep)'
+    }
+  }, "Habarlandyr\xFD"), /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 300,
+      fontSize: 124,
+      color: 'var(--ke-near-black)'
+    }
+  }, "\u041E\u0431\u0440\u0430\u0449\u0435\u043D\u0438\u0435")), /*#__PURE__*/React.createElement(Sticker, {
+    shape: "burst",
+    text: "Ja\u0144arty",
+    size: 440,
+    rotate: 14,
+    style: {
+      position: 'absolute',
+      left: 720,
+      top: 640
+    }
+  }), /*#__PURE__*/React.createElement(Sticker, {
+    shape: "pill",
+    text: 'Jańa\nmúmkindikter',
+    size: 620,
+    rotate: -3,
+    style: {
+      position: 'absolute',
+      left: 340,
+      top: 960
+    }
+  }), /*#__PURE__*/React.createElement(Sticker, {
+    shape: "circle",
+    text: "\u041E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435",
+    size: 430,
+    style: {
+      position: 'absolute',
+      left: 60,
+      top: 1080
+    }
+  }), /*#__PURE__*/React.createElement(Sticker, {
+    shape: "pill",
+    text: 'Новые\nвозможности',
+    background: "var(--ke-blue-100)",
+    ink: "var(--ke-oxford-blue)",
+    size: 620,
+    rotate: 2,
+    style: {
+      position: 'absolute',
+      left: 230,
+      top: 1290
+    }
+  }));
+}
+
+/* Premiere frame 1920 × 1080: B&W cinema photo, lime artist + white track. */
+function PremiereFrame({
+  show
+}) {
+  return /*#__PURE__*/React.createElement(Board, {
+    w: 1920,
+    h: 1080,
+    show: show,
+    background: "var(--ke-near-black)",
+    label: "Premiere frame \xB7 1920 \xD7 1080 \xB7 B&W photo, lime artist, white track"
+  }, /*#__PURE__*/React.createElement(Photo, {
+    src: PHOTO,
+    treatment: "bw",
+    fade: "black",
+    style: {
+      position: 'absolute',
+      inset: 0
+    }
+  }), /*#__PURE__*/React.createElement(Logo, {
+    height: 82.7,
+    color: "var(--ke-white)",
+    markColor: "var(--ke-lime)",
+    style: {
+      position: 'absolute',
+      left: 120,
+      top: 100
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: 'absolute',
+      left: 120,
+      bottom: 120,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 40
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 600,
+      fontSize: 130,
+      color: 'var(--ke-lime)'
+    }
+  }, "Artist"), /*#__PURE__*/React.createElement("span", {
+    style: {
+      textBox: 'trim-both cap alphabetic',
+      fontFamily: 'var(--font-display)',
+      fontWeight: 300,
+      fontSize: 130,
+      color: 'var(--ke-white)'
+    }
+  }, "Title")));
+}
 Object.assign(window, {
+  ConcertPoster,
+  ReleasePoster,
+  SplitBanner,
+  AnnouncementPoster,
+  PremiereFrame,
   Board,
   Pattern2,
   MaskPattern,
