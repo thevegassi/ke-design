@@ -1,4 +1,4 @@
-const { Logo, DeckHeader, GlassRow, PatternField, HandlePill, Icon } = window.KeyEntertainmentDesignSystem_27049e;
+const { Logo, DeckHeader, GlassRow, GlassPanel, PatternField, HandlePill, Icon } = window.KeyEntertainmentDesignSystem_27049e;
 
 /* Slide shell: 1920×1080 authored at true size, scaled to fit the frame it sits in.
    `theme="deck"` = navy gradient + tiled mark watermark (the dark theme).
@@ -13,15 +13,15 @@ function Slide({ theme = 'deck', children, scale = 1, pattern = true }) {
       <div style={{ width: 1920, height: 1080, transform: `scale(${scale})`, transformOrigin: 'top left', background: dark ? 'var(--surface-deck)' : 'var(--ke-white)', position: 'relative', overflow: 'hidden' }}>
         {dark ? <div aria-hidden="true" style={{ position: 'absolute', left: 1240, top: 640, width: 754.613, height: 754.613, borderRadius: '50%', background: 'var(--ke-lime)', filter: 'blur(260px)', opacity: 0.55 }} /> : null}
         {dark ? <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: 'linear-gradient(-56.071deg, rgba(255,255,255,.35) 38.86%, rgba(255,255,255,0) 89.23%)', mixBlendMode: 'overlay' }} /> : null}
-        {pattern ? <img aria-hidden="true" src="../assets/patterns/pattern-deck-tile-lime.svg" alt="" style={{ position: 'absolute', left: 0, top: 0, width: 2808, opacity: dark ? 0.3 : 0.12, mixBlendMode: dark ? 'overlay' : 'normal' }} /> : null}
+        {pattern ? <img aria-hidden="true" src="../assets/patterns/pattern-deck-tile-lime.svg" alt="" style={{ position: 'absolute', left: 0, top: 0, width: 2808, opacity: dark ? 0.12 : 0.12, mixBlendMode: dark ? 'overlay' : 'normal' }} /> : null}
         {inner}
       </div>
     </div>
   );
 }
 
-const deckTitle = { fontFamily: 'var(--font-deck)', fontWeight: 800, fontSize: 80, lineHeight: 1, letterSpacing: 'var(--tracking-deck)', textTransform: 'uppercase', color: 'var(--ke-lime)', margin: 0 };
-const deckBody = { fontFamily: 'var(--font-deck)', fontWeight: 400, fontSize: 36, lineHeight: 1.1, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-white)', margin: 0 };
+const deckTitle = { textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 800, fontSize: 80, lineHeight: 1, letterSpacing: 'var(--tracking-deck)', textTransform: 'uppercase', color: 'var(--ke-lime)', margin: 0 };
+const deckBody = { textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 400, fontSize: 32, lineHeight: 1.1, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-white)', margin: 0 };
 
 /* 01 — Cover. Oversized KEY / ENTERTAINMENT set in Inter Bold at 233px. */
 function TitleSlide({ scale = 1 }) {
@@ -36,10 +36,10 @@ function TitleSlide({ scale = 1 }) {
       </div>
       <div style={{ position: 'absolute', left: 46, top: 567, display: 'flex', flexDirection: 'column', gap: 31 }}>
         {['KEY', 'ENTERTAINMENT'].map(w => (
-          <span key={w} style={{ fontFamily: 'var(--font-deck)', fontWeight: 700, fontSize: 233, lineHeight: 0.9, letterSpacing: 'var(--tracking-deck-hero)', color: 'var(--ke-oxford-blue)' }}>{w}</span>
+          <span key={w} style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 700, fontSize: 233, lineHeight: 0.9, letterSpacing: 'var(--tracking-deck-hero)', color: 'var(--ke-oxford-blue)' }}>{w}</span>
         ))}
       </div>
-      <span style={{ position: 'absolute', left: 60, top: 976, fontFamily: 'var(--font-deck)', fontWeight: 400, fontSize: 60, lineHeight: 0.9, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-oxford-blue)' }}>your partner in the world of music</span>
+      <span style={{ position: 'absolute', left: 60, top: 976, textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 400, fontSize: 60, lineHeight: 0.9, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-oxford-blue)' }}>your partner in the world of music</span>
     </Slide>
   );
 }
@@ -50,7 +50,7 @@ function ChapterSlide({ scale = 1, number = '01', title = 'Key Distribution', bl
     <Slide scale={scale}>
       <DeckHeader />
       <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: 48 }}>
-        <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 700, fontSize: 233, lineHeight: 0.9, letterSpacing: 'var(--tracking-deck-hero)', color: 'var(--ke-lime)' }}>{number}</span>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 700, fontSize: 233, lineHeight: 0.9, letterSpacing: 'var(--tracking-deck-hero)', color: 'var(--ke-lime)' }}>{number}</span>
         <h2 style={{ ...deckTitle, fontSize: 96, textTransform: 'none', color: 'var(--ke-white)' }}>{title}</h2>
         <p style={{ ...deckBody, maxWidth: 1200, opacity: 0.75 }}>{blurb}</p>
       </div>
@@ -79,41 +79,90 @@ function ListSlide({ scale = 1, section = 'Key Distribution Services', folio = '
   );
 }
 
-/* 04 — Services grid. Huge-icon solid glyph per business line. */
-function ServicesSlide({ scale = 1, items = [] }) {
+/* 04 — Services grid. Huge-icon solid glyph per business line, on glass panels. */
+function ServicesSlide({ scale = 1, title = 'What we do', items = [] }) {
   return (
     <Slide scale={scale}>
-      <DeckHeader section="What we do" folio="02" />
+      <DeckHeader section={title} folio="02" />
       <div style={{ marginTop: 80, display: 'flex', flexDirection: 'column', gap: 40 }}>
-        <h2 style={deckTitle}>What we do</h2>
+        <h2 style={deckTitle}>{title}</h2>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2,1fr)', gap: 10 }}>
-          {items.map((it, i) => (
-            <div key={i} style={{ borderRadius: 16, background: 'var(--surface-row-glass)', padding: 40, display: 'flex', flexDirection: 'column', gap: 24 }}>
-              <Icon name={it.icon} size={64} style={{ color: 'var(--ke-lime)' }} />
-              <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 600, fontSize: 40, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-white)' }}>{it.label}</span>
-              <p style={{ ...deckBody, opacity: 0.7 }}>{it.body}</p>
-            </div>
-          ))}
+          {items.map((it, i) => <GlassPanel key={i} icon={it.icon} title={it.label}>{it.body}</GlassPanel>)}
         </div>
       </div>
     </Slide>
   );
 }
 
-/* 05 — Numbers. Big lime figures on glass. */
-function StatSlide({ scale = 1, stats = [] }) {
+/* 05 — Numbers. Big lime figures on glass panels; optional side list of what
+   the figures mean (glass rows under a white heading). */
+function StatSlide({ scale = 1, title = 'Key in numbers', stats = [], side }) {
   return (
     <Slide scale={scale}>
-      <DeckHeader section="Key in numbers" folio="03" />
+      <DeckHeader section={title} folio="03" />
       <div style={{ marginTop: 80, display: 'flex', flexDirection: 'column', gap: 40 }}>
-        <h2 style={deckTitle}>Key in numbers</h2>
-        <div style={{ display: 'flex', gap: 10 }}>
-          {stats.map((s, i) => (
-            <div key={i} style={{ flex: 1, borderRadius: 16, background: 'var(--surface-row-glass)', padding: 40, display: 'flex', flexDirection: 'column', gap: 20 }}>
-              <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 700, fontSize: 130, lineHeight: 0.9, letterSpacing: 'var(--tracking-deck-hero)', color: 'var(--ke-lime)' }}>{s.value}</span>
-              <span style={{ ...deckBody, opacity: 0.75 }}>{s.label}</span>
+        <h2 style={deckTitle}>{title}</h2>
+        <div style={{ display: 'flex', gap: 10, alignItems: 'stretch' }}>
+          <div style={{ flex: side ? 2 : 1, display: 'grid', gridTemplateColumns: `repeat(${side ? 2 : Math.max(stats.length, 1)},1fr)`, gap: 10 }}>
+            {stats.map((st, i) => <GlassPanel key={i} value={st.value} style={{ justifyContent: 'flex-end', minHeight: side ? 300 : 380 }}>{st.label}</GlassPanel>)}
+          </div>
+          {side ? (
+            <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 10 }}>
+              <div style={{ display: 'flex', gap: 24, alignItems: 'center', padding: '10px 0 30px' }}>
+                <Icon name={side.icon || 'HugeIconUserSolidUser'} size={64} style={{ color: 'var(--ke-lime)', flexShrink: 0 }} />
+                <span style={{ ...deckBody, fontWeight: 600, fontSize: 40 }}>{side.title}</span>
+              </div>
+              {side.items.map((t) => <GlassRow key={t}>{t}</GlassRow>)}
             </div>
-          ))}
+          ) : null}
+        </div>
+      </div>
+    </Slide>
+  );
+}
+
+/* Comparison. Two columns, each a lime icon + two-line white heading over
+   glass rows (replaces the 2025 deck's pastel cards). */
+function CompareSlide({ scale = 1, section = 'PR', folio = '07', title = 'Системный PR', left = { icon: 'HugeIconUserSolidUser', head: ['Что делает', 'PR менеджер'], items: ['контролирует повестку', 'управляет инфоповодами', 'формирует репутацию артиста'] }, right = { icon: 'HugeIconCommunicationSolidBroadcast', head: ['Зачем', 'это нужно'], items: ['кризис превращается в рост', 'репутация работает как капитал', 'интерес к артисту поддерживается даже без релизов'] } }) {
+  const Col = ({ c }) => (
+    <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 10 }}>
+      <div style={{ display: 'flex', gap: 30, alignItems: 'center', paddingBottom: 30 }}>
+        <Icon name={c.icon} size={82} style={{ color: 'var(--ke-lime)', flexShrink: 0 }} />
+        <span style={{ ...deckBody, fontWeight: 600, fontSize: 48, lineHeight: 1 }}>{c.head[0]}<br />{c.head[1]}</span>
+      </div>
+      {c.items.map((t) => <GlassRow key={t}>{t}</GlassRow>)}
+    </div>
+  );
+  return (
+    <Slide scale={scale}>
+      <DeckHeader section={section} folio={folio} />
+      <div style={{ marginTop: 80, display: 'flex', flexDirection: 'column', gap: 60 }}>
+        <h2 style={deckTitle}>{title}</h2>
+        <div style={{ display: 'flex', gap: 30 }}><Col c={left} /><Col c={right} /></div>
+      </div>
+    </Slide>
+  );
+}
+
+/* Packages. Lime title, intro line, four glass panels with lime package names
+   and dotted contents, and a full-width glass row for the custom package. */
+function PackagesSlide({ scale = 1, section = 'Пакеты', folio = '08', title = 'Начинающие артисты', intro = 'Полный комплекс услуг: от создания и продвижения музыки до управления карьерой и выступлений.', tiers = [
+  ['Запуск карьеры', ['Запись, сведение и мастеринг первого релиза', 'Имидж артиста', 'Сайт и социальные сети']],
+  ['Продвижение', ['Дистрибуция на все площадки', 'Организация выступлений и концертов', 'Развитие онлайн-присутствия']],
+  ['Управление карьерой', ['Персональный менеджер', 'Стратегия карьеры', 'Переговоры о контрактах']],
+  ['Полный сервис', ['Все услуги выше', 'Поддержка на всех этапах карьеры']],
+], custom = 'пакет под ваши задачи: любая комбинация услуг из пакетов выше.' }) {
+  return (
+    <Slide scale={scale}>
+      <DeckHeader section={section} folio={folio} />
+      <div style={{ marginTop: 80, display: 'flex', flexDirection: 'column', gap: 40 }}>
+        <h2 style={deckTitle}>{title}</h2>
+        <p style={{ ...deckBody, maxWidth: 1400, opacity: 0.75 }}>{intro}</p>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: `repeat(${tiers.length},1fr)`, gap: 10 }}>
+            {tiers.map(([n, items]) => <GlassPanel key={n} title={n} titleInk="var(--ke-lime)" items={items} style={{ padding: 30 }} />)}
+          </div>
+          {custom ? <GlassRow><b style={{ fontWeight: 700, color: 'var(--ke-lime)' }}>Кастом</b> — {custom}</GlassRow> : null}
         </div>
       </div>
     </Slide>
@@ -126,7 +175,7 @@ function StatementSlide({ scale = 1, children = 'Distribution at 0%. Every strea
     <Slide scale={scale}>
       <DeckHeader section="Why Key" folio="06" />
       <div style={{ margin: 'auto 0', maxWidth: 1600 }}>
-        <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 600, fontSize: 96, lineHeight: 0.95, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-lime)', textWrap: 'balance' }}>{children}</span>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 600, fontSize: 96, lineHeight: 0.95, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-lime)', textWrap: 'balance' }}>{children}</span>
       </div>
     </Slide>
   );
@@ -149,16 +198,13 @@ function ContactSlide({ scale = 1 }) {
         <h2 style={{ ...deckTitle, color: 'var(--ke-white)' }}>Let’s work together</h2>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: 10 }}>
           {links.map((l, i) => (
-            <div key={i} style={{ borderRadius: 16, background: 'var(--surface-row-glass)', padding: 30, display: 'flex', gap: 24, alignItems: 'center' }}>
-              <Icon name={l.icon} size={48} style={{ color: 'var(--ke-lime)', flexShrink: 0 }} />
-              <span style={deckBody}>{l.label}</span>
-            </div>
+            <GlassRow key={i}><span style={{ display: 'flex', gap: 24, alignItems: 'center' }}><Icon name={l.icon} size={48} style={{ color: 'var(--ke-lime)', flexShrink: 0 }} />{l.label}</span></GlassRow>
           ))}
         </div>
-        <span style={{ fontFamily: 'var(--font-deck)', fontWeight: 300, fontSize: 60, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-lime)' }}>www.site.kz</span>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', fontWeight: 300, fontSize: 60, letterSpacing: 'var(--tracking-deck)', color: 'var(--ke-lime)' }}>www.site.kz</span>
       </div>
     </Slide>
   );
 }
 
-Object.assign(window, { Slide, TitleSlide, ChapterSlide, ListSlide, ServicesSlide, StatSlide, StatementSlide, ContactSlide });
+Object.assign(window, { Slide, TitleSlide, ChapterSlide, ListSlide, ServicesSlide, StatSlide, CompareSlide, PackagesSlide, StatementSlide, ContactSlide });

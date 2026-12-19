@@ -13,7 +13,7 @@ const GROUND = {
 };
 export function DeckHeader({ section, folio, handle = 'www.site.kz', ground = 'dark', style, ...rest }) {
   const g = GROUND[ground];
-  const t = { fontFamily: 'var(--font-deck)', letterSpacing: 'var(--tracking-deck)', lineHeight: 1, fontSize: 24, color: g.ink };
+  const t = { textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-deck)', letterSpacing: 'var(--tracking-deck)', lineHeight: 1, fontSize: 24, color: g.ink };
   return (
     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%', ...style }} {...rest}>
       <Logo height={60} color={g.word} markColor={g.mark} />

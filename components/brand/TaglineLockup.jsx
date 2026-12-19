@@ -10,7 +10,7 @@ const LINES = {
 export function TaglineLockup({ layout = 'stacked', size = 116.747, color = 'var(--ke-white)', accent = 'var(--ke-lime)', style, ...rest }) {
   const lines = LINES[layout];
   return (
-    <p style={{ margin: 0, fontFamily: 'var(--font-tagline)', fontWeight: 400, fontSize: size, lineHeight: 1.25, color, whiteSpace: 'nowrap', ...style }} {...rest}>
+    <p style={{ margin: 0, textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-tagline)', fontWeight: 400, fontSize: size, lineHeight: 1.25, color, whiteSpace: 'nowrap', ...style }} {...rest}>
       {lines.map((l, i) => (
         <React.Fragment key={i}>
           {l}

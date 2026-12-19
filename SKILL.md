@@ -12,7 +12,7 @@ Start here: `readme.md` — the brandbook's rules (logo pairs, clear space, alte
 
 | Job | Go to |
 | --- | --- |
-| Presentation | `slides/` — one deck system (Nunito Sans, 60px grid, `DeckHeader`); proposals use the document style |
+| Presentation | `slides/` — one deck system on the English deck (Nunito Sans, 60px grid, navy gradient, `DeckHeader`) |
 | Website or landing page | `ui_kits/website/` |
 | Poster, roll-up, banner, sticker, avatar | `ui_kits/formats/` (Posters & banners) |
 | Release cover, video frame, end card | `ui_kits/formats/` (Release covers, Video frames) |
@@ -21,7 +21,8 @@ Start here: `readme.md` — the brandbook's rules (logo pairs, clear space, alte
 
 Rules to get right before drawing anything:
 1. **Logo in an approved pair only** — the mark and wordmark often differ: navy mark + `#030A16` wordmark on white, lime or indigo; lime mark + white on oxford blue; indigo mark + white on near-black; monochrome on photos and in one-colour print. Clear space 1/3 of the logo height. No distortion, re-set type, transparency, off-palette colour, shadow or outline.
-2. **Type:** Nunito Sans everywhere; Manrope only for long proposal copy; IBM Plex Sans only inside the Kazakh `TaglineLockup`. Decks track `-0.03em`.
+2. **Type:** Nunito Sans everywhere; Manrope only for long reading copy; IBM Plex Sans only inside the Kazakh `TaglineLockup`. Decks track `-0.03em`.
 3. **Lime is an accent** — pills, buttons, covers, headlines on dark or photo grounds; never a body-copy ground, never white type on it.
 4. **Photos always carry a treatment** (`Photo`: scrim, duotone, blur + scrim). The repo ships only a placeholder photo; use the label's own photography.
 5. **Release covers** carry only the compact mark (~5% of the edge), never the full logo.
+6. **Lists, figures, tables and packages are glass on navy** (`GlassRow`, `GlassPanel`, lime titles and figures) — never pastel cards, bento grids, tinted tables or coloured chips, on slides and on the web alike.

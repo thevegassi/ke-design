@@ -6,7 +6,7 @@ export function SectionHeading({ children, rule = 'var(--ke-tropical-indigo)', c
   return (
     <div style={{ display: 'flex', flexDirection: 'row', gap: 30, alignItems: 'center', ...style }} {...rest}>
       <div aria-hidden="true" style={{ width: 14, height: 60, background: rule, flexShrink: 0 }} />
-      <Tag style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: size, lineHeight: 1, color, whiteSpace: 'nowrap' }}>{children}</Tag>
+      <Tag style={{ margin: 0, textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: size, lineHeight: 1, color, whiteSpace: 'nowrap' }}>{children}</Tag>
     </div>
   );
 }

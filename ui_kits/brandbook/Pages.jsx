@@ -7,7 +7,7 @@ function Page({ children, background = 'var(--ke-white)', folio, scale = S }) {
   return (
     <div style={{ width: 1920 * scale, height: 1080 * scale, overflow: 'hidden', flexShrink: 0 }}>
       <div style={{ width: 1920, height: 1080, transform: `scale(${scale})`, transformOrigin: 'top left', background, position: 'relative', overflow: 'hidden' }}>
-        {folio ? <span style={{ position: 'absolute', left: 1811.641, top: 83, fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 36, lineHeight: 1, color: 'var(--ke-midnight)' }}>{folio}</span> : null}
+        {folio ? <span style={{ position: 'absolute', left: 1811.641, top: 83, textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 36, lineHeight: 1, color: 'var(--ke-midnight)' }}>{folio}</span> : null}
         {children}
       </div>
     </div>
@@ -15,7 +15,7 @@ function Page({ children, background = 'var(--ke-white)', folio, scale = S }) {
 }
 
 const Body = ({ children, color = 'var(--ke-oxford-blue)', width = 1704, size = 32 }) => (
-  <p style={{ margin: 0, width, fontFamily: 'var(--font-body)', fontWeight: 400, fontSize: size, lineHeight: 1.25, color, textWrap: 'pretty' }}>{children}</p>
+  <p style={{ margin: 0, width, textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-body)', fontWeight: 400, fontSize: size, lineHeight: 1.25, color, textWrap: 'pretty' }}>{children}</p>
 );
 
 const Content = ({ children, top = 265 }) => (
@@ -33,8 +33,8 @@ function Cover() {
       <img src="../../assets/brand/hero-shape.svg" alt="" style={{ position: 'absolute', left: 1083.523, top: -294.722, width: 822.181, height: 1302.978, color: 'var(--ke-black)' }} />
       <div style={{ position: 'absolute', left: 108, top: 108 }}><Logo height={145.847 * 0.62} color="var(--ke-oxford-blue)" /></div>
       <div style={{ position: 'absolute', left: 108, top: 652, width: 1502, display: 'flex', flexDirection: 'column', gap: 96 }}>
-        <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 96, lineHeight: 1, color: 'var(--ke-oxford-blue)', whiteSpace: 'pre-line' }}>{'Руководство фирменного стиля\nдля бренда Key Entertainment'}</span>
-        <span style={{ fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 36, lineHeight: 1, color: 'var(--ke-oxford-blue)' }}>2023</span>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 96, lineHeight: 1, color: 'var(--ke-oxford-blue)', whiteSpace: 'pre-line' }}>{'Руководство фирменного стиля\nдля бренда Key Entertainment'}</span>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 36, lineHeight: 1, color: 'var(--ke-oxford-blue)' }}>2023</span>
       </div>
     </Page>
   );
@@ -50,7 +50,7 @@ function Company() {
   ];
   return (
     <Page background="var(--ke-off-white)">
-      <span style={{ position: 'absolute', left: 108, top: 109, fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 72, lineHeight: 1, color: 'var(--ke-navy-deep)' }}>Описание компании</span>
+      <span style={{ position: 'absolute', left: 108, top: 109, textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 72, lineHeight: 1, color: 'var(--ke-navy-deep)' }}>Описание компании</span>
       <Content top={220}>
         <Body>Key Entertainment — это независимый музыкальный лейбл полного цикла, обеспечивающий всестороннюю поддержку для музыкантов всех жанров. Мы предлагаем следующие услуги:</Body>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2,1fr)', gap: 32 }}>
@@ -67,7 +67,7 @@ function Chapter() {
     <Page background="var(--ke-periwinkle)" folio="01">
       <PatternField mode="wash" color="var(--ke-tropical-indigo)" style={{ position: 'absolute', inset: 0 }} />
       <div style={{ position: 'absolute', left: 108, top: 806, width: 1704, display: 'flex', flexDirection: 'column', gap: 48 }}>
-        <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 72, lineHeight: 1, color: 'var(--ke-oxford-blue)' }}>Логотип</span>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 72, lineHeight: 1, color: 'var(--ke-oxford-blue)' }}>Логотип</span>
         <Body>Основные пропорции, охранное поле, основные цвета, цветовые сочетания, шрифты, альтернативные версии логотипа, ошибки при использовании</Body>
       </div>
     </Page>
@@ -140,8 +140,8 @@ function Typefaces() {
       <div style={{ position: 'absolute', left: 108, top: 240, width: 1704, display: 'flex', flexDirection: 'column', gap: 60 }}>
         {rows.map(([name, w]) => (
           <div key={name} style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
-            <span style={{ fontFamily: 'var(--font-display)', fontWeight: w, fontSize: 120, lineHeight: 1, color: 'var(--ke-oxford-blue)' }}>Аа Bb Кк Ff</span>
-            <span style={{ fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 36, lineHeight: 1, color: 'var(--text-muted)' }}>{name}</span>
+            <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: w, fontSize: 120, lineHeight: 1, color: 'var(--ke-oxford-blue)' }}>Аа Bb Кк Ff</span>
+            <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: 36, lineHeight: 1, color: 'var(--text-muted)' }}>{name}</span>
           </div>
         ))}
       </div>

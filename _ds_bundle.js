@@ -1,4 +1,4 @@
-/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"ListChip","sourcePath":"components/content/ListChip.jsx"},{"name":"PackageCard","sourcePath":"components/content/PackageCard.jsx"},{"name":"StatTile","sourcePath":"components/content/StatTile.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"5339f95e5765","components/brand/Photo.jsx":"23cd1bf9cbe3","components/brand/TaglineLockup.jsx":"900462368a4c","components/brandbook/ColorSwatch.jsx":"fdc35d23ccb6","components/brandbook/LogoTile.jsx":"036157a74d47","components/brandbook/SectionHeading.jsx":"ef0270db6c85","components/icons/icon-data.js":"fea9885d9f5a","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"959110286b86","components/channel/BannerImage.jsx":"0fe871274ce5","components/content/Button.jsx":"801c71d95869","components/content/HandlePill.jsx":"5677a5fef415","components/content/ListChip.jsx":"4c596c8256a2","components/content/PackageCard.jsx":"c9161ef00c4f","components/content/StatTile.jsx":"fc5b3cb60d92","components/deck/DeckHeader.jsx":"7d115e9f31f4","components/deck/GlassRow.jsx":"b551dbb7f453","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"93b308dcfbdc","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/Tag.jsx":"1edabe9a9630","components/social/MediaFrame.jsx":"075e3f4cb079","components/social/PostFrame.jsx":"77f357104482","slides/DeckSlides.jsx":"9890a5f7156e","slides/Slides.jsx":"8a072354cf54","ui_kits/brandbook/Pages.jsx":"351ec25eb52b","ui_kits/formats/Formats.jsx":"65759119f1f2","ui_kits/social/Screens.jsx":"df2ca1ebb1fd","ui_kits/website/Site.jsx":"3d305fa1baef"},"inlinedExternals":[],"unexposedExports":[]} */
+/* @ds-bundle: {"format":4,"namespace":"KeyEntertainmentDesignSystem_27049e","components":[{"name":"Logo","sourcePath":"components/brand/Logo.jsx"},{"name":"PatternField","sourcePath":"components/brand/PatternField.jsx"},{"name":"Photo","sourcePath":"components/brand/Photo.jsx"},{"name":"TaglineLockup","sourcePath":"components/brand/TaglineLockup.jsx"},{"name":"ColorSwatch","sourcePath":"components/brandbook/ColorSwatch.jsx"},{"name":"LogoTile","sourcePath":"components/brandbook/LogoTile.jsx"},{"name":"SectionHeading","sourcePath":"components/brandbook/SectionHeading.jsx"},{"name":"Icon","sourcePath":"components/icons/Icon.jsx"},{"name":"ServiceCard","sourcePath":"components/brandbook/ServiceCard.jsx"},{"name":"BannerImage","sourcePath":"components/channel/BannerImage.jsx"},{"name":"Button","sourcePath":"components/content/Button.jsx"},{"name":"HandlePill","sourcePath":"components/content/HandlePill.jsx"},{"name":"DeckHeader","sourcePath":"components/deck/DeckHeader.jsx"},{"name":"GlassPanel","sourcePath":"components/deck/GlassPanel.jsx"},{"name":"GlassRow","sourcePath":"components/deck/GlassRow.jsx"},{"name":"ReleaseCover","sourcePath":"components/release/ReleaseCover.jsx"},{"name":"StreamingCard","sourcePath":"components/release/StreamingCard.jsx"},{"name":"IconBadgePost","sourcePath":"components/social/IconBadgePost.jsx"},{"name":"Tag","sourcePath":"components/social/Tag.jsx"},{"name":"MediaFrame","sourcePath":"components/social/MediaFrame.jsx"},{"name":"PostFrame","sourcePath":"components/social/PostFrame.jsx"}],"sourceHashes":{"components/brand/Logo.jsx":"93a668db455b","components/brand/PatternField.jsx":"5339f95e5765","components/brand/Photo.jsx":"23cd1bf9cbe3","components/brand/TaglineLockup.jsx":"71e3b4233a24","components/brandbook/ColorSwatch.jsx":"238fdc4bc333","components/brandbook/LogoTile.jsx":"036157a74d47","components/brandbook/SectionHeading.jsx":"9b663e126174","components/icons/icon-data.js":"fea9885d9f5a","components/icons/Icon.jsx":"b81dfc2559d3","components/brandbook/ServiceCard.jsx":"2a9a8befdbcc","components/channel/BannerImage.jsx":"95d89d2c2be0","components/content/Button.jsx":"516476e056f3","components/content/HandlePill.jsx":"0ac43cfceaca","components/deck/DeckHeader.jsx":"6ea579794cbc","components/deck/GlassPanel.jsx":"e016a159b1b8","components/deck/GlassRow.jsx":"337b2a5a1614","components/release/ReleaseCover.jsx":"2dcacbb2c2e9","components/release/StreamingCard.jsx":"e53a78b3b3cf","components/social/IconBadgePost.jsx":"02af1beba2c5","components/social/Tag.jsx":"9b78da4d034e","components/social/MediaFrame.jsx":"8cdd389ae5f3","components/social/PostFrame.jsx":"b942bf404e86","slides/DeckSlides.jsx":"acf4863ff5c1","slides/Slides.jsx":"9fa4bad3f609","ui_kits/brandbook/Pages.jsx":"4f036dd22574","ui_kits/formats/Formats.jsx":"b0a4985eb86a","ui_kits/social/Screens.jsx":"be7cae66ae25","ui_kits/website/Site.jsx":"14dce2f96523"},"inlinedExternals":[],"unexposedExports":[]} */
 
 (() => {
 
@@ -239,6 +239,7 @@ function TaglineLockup({
   return /*#__PURE__*/React.createElement("p", _extends({
     style: {
       margin: 0,
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-tagline)',
       fontWeight: 400,
       fontSize: size,
@@ -300,6 +301,7 @@ function ColorSwatch({
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 700,
       fontSize: 72,
@@ -309,6 +311,7 @@ function ColorSwatch({
   }, hex), /*#__PURE__*/React.createElement("span", {
     style: {
       opacity: 0.5,
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 400,
       fontSize: 32,
@@ -322,6 +325,7 @@ function ColorSwatch({
       gap: 10,
       alignItems: 'flex-start',
       alignSelf: 'stretch',
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontSize: 32,
       lineHeight: 1,
@@ -437,6 +441,7 @@ function SectionHeading({
   }), /*#__PURE__*/React.createElement(Tag, {
     style: {
       margin: 0,
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 700,
       fontSize: size,
@@ -857,6 +862,7 @@ function ServiceCard({
     }
   }) : null, /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 700,
       fontSize: u(28),
@@ -868,6 +874,7 @@ function ServiceCard({
     style: {
       margin: 0,
       alignSelf: 'stretch',
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 400,
       fontSize: u(28),
@@ -967,6 +974,7 @@ function BannerImage({
     color: "var(--ke-white)"
   }), /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-deck)',
       fontWeight: 300,
       fontSize: 96,
@@ -993,6 +1001,7 @@ function BannerImage({
       marginTop: 12,
       padding: '6px 16px',
       background: 'rgba(12,35,80,.75)',
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-ui)',
       fontWeight: 500,
       fontSize: 28,
@@ -1066,6 +1075,7 @@ function Button({
       background: state === 'press' ? v.press : state === 'hover' ? v.hover : v.bg,
       boxShadow: v.ring,
       color: v.ink,
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 600,
       fontSize: size,
@@ -1103,6 +1113,7 @@ function HandlePill({
       borderRadius: 999,
       boxShadow: `inset 0 0 0 ${Math.max(1, u(2))}px currentColor`,
       color,
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 400,
       fontSize: u(36),
@@ -1115,221 +1126,6 @@ function HandlePill({
 }
 Object.assign(__ds_scope, { HandlePill, __ds_default_components_content_HandlePill: HandlePill });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/content/HandlePill.jsx", error: String((e && e.message) || e) }); }
-
-// components/content/ListChip.jsx
-try { (() => {
-function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-/* List row from the 2025 deck: 16px radius, 24px padding, SemiBold 36px title
-   (line-height 1.1, -0.03em) with an optional 50%-opacity subtitle. Stack chips
-   10px apart. */
-function ListChip({
-  title,
-  subtitle,
-  background = 'var(--ke-lavender)',
-  ink = 'var(--ke-oxford-blue)',
-  scale = 1,
-  style,
-  ...rest
-}) {
-  const u = n => n * scale;
-  const t = {
-    fontFamily: 'var(--font-display)',
-    fontSize: u(36),
-    lineHeight: 1.1,
-    letterSpacing: '-0.03em'
-  };
-  return /*#__PURE__*/React.createElement("div", _extends({
-    style: {
-      background,
-      color: ink,
-      borderRadius: u(16),
-      padding: u(24),
-      display: 'flex',
-      flexDirection: 'column',
-      gap: u(12),
-      boxSizing: 'border-box',
-      width: '100%',
-      ...style
-    }
-  }, rest), /*#__PURE__*/React.createElement("span", {
-    style: {
-      ...t,
-      fontWeight: 600
-    }
-  }, title), subtitle ? /*#__PURE__*/React.createElement("span", {
-    style: {
-      ...t,
-      fontWeight: 400,
-      opacity: 0.5
-    }
-  }, subtitle) : null);
-}
-Object.assign(__ds_scope, { ListChip, __ds_default_components_content_ListChip: ListChip });
-})(); } catch (e) { __ds_ns.__errors.push({ path: "components/content/ListChip.jsx", error: String((e && e.message) || e) }); }
-
-// components/content/PackageCard.jsx
-try { (() => {
-function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-/* Service-package card from the client-segments deck: square corners, 30px
-   padding, 30px gap. Heading = Regular kicker + Bold “name” in the tone's
-   accent (Manrope 32px); bullets = 12px dot + Manrope 24px. The `custom` tone
-   is the full-width royal-blue card with a lime heading and white copy. */
-const TONES = {
-  blue: {
-    bg: 'var(--ke-blue-50)',
-    accent: 'var(--ke-navy-deep)'
-  },
-  violet: {
-    bg: 'var(--ke-lavender)',
-    accent: 'var(--ke-violet-ink)'
-  },
-  grey: {
-    bg: 'var(--ke-off-white)',
-    accent: 'var(--ke-grey-700)'
-  },
-  lime: {
-    bg: 'var(--ke-lime-100)',
-    accent: 'var(--ke-lime-ink)'
-  },
-  custom: {
-    bg: 'var(--ke-blue-500)',
-    accent: 'var(--ke-lime)'
-  }
-};
-function PackageCard({
-  name,
-  kicker = 'пакет',
-  items = [],
-  tone = 'blue',
-  children,
-  scale = 1,
-  style,
-  ...rest
-}) {
-  const u = n => n * scale;
-  const t = TONES[tone];
-  const custom = tone === 'custom';
-  const body = {
-    fontFamily: 'var(--font-body)',
-    fontWeight: 400,
-    fontSize: u(24),
-    lineHeight: 1.25,
-    color: custom ? 'var(--ke-white)' : 'var(--ke-near-black)',
-    margin: 0
-  };
-  return /*#__PURE__*/React.createElement("div", _extends({
-    style: {
-      background: t.bg,
-      padding: u(30),
-      display: 'flex',
-      flexDirection: 'column',
-      gap: u(30),
-      boxSizing: 'border-box',
-      ...style
-    }
-  }, rest), /*#__PURE__*/React.createElement("p", {
-    style: {
-      margin: 0,
-      fontFamily: 'var(--font-body)',
-      fontSize: u(32),
-      lineHeight: 1.2,
-      color: t.accent
-    }
-  }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontWeight: 400
-    }
-  }, kicker), custom ? ' ' : /*#__PURE__*/React.createElement("br", null), /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontWeight: 700
-    }
-  }, "\u201C", name, "\u201D")), items.length ? /*#__PURE__*/React.createElement("ul", {
-    style: {
-      margin: 0,
-      padding: 0,
-      listStyle: 'none',
-      display: 'flex',
-      flexDirection: 'column',
-      gap: u(24)
-    }
-  }, items.map((it, i) => /*#__PURE__*/React.createElement("li", {
-    key: i,
-    style: {
-      display: 'flex',
-      gap: u(12),
-      alignItems: 'flex-start'
-    }
-  }, /*#__PURE__*/React.createElement("span", {
-    "aria-hidden": "true",
-    style: {
-      width: u(12),
-      height: u(12),
-      borderRadius: '50%',
-      background: t.accent,
-      flexShrink: 0,
-      marginTop: u(7)
-    }
-  }), /*#__PURE__*/React.createElement("span", {
-    style: body
-  }, it)))) : null, children ? /*#__PURE__*/React.createElement("p", {
-    style: body
-  }, children) : null);
-}
-Object.assign(__ds_scope, { PackageCard, __ds_default_components_content_PackageCard: PackageCard });
-})(); } catch (e) { __ds_ns.__errors.push({ path: "components/content/PackageCard.jsx", error: String((e && e.message) || e) }); }
-
-// components/content/StatTile.jsx
-try { (() => {
-function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-/* Bento figure tile from the 2025 deck: periwinkle ground, 60px padding,
-   Bold 100px figure at line-height 0.7, Regular 48px label, both -0.03em. */
-function StatTile({
-  value,
-  label,
-  background = 'var(--ke-periwinkle)',
-  ink = 'var(--ke-oxford-blue)',
-  radius = 0,
-  scale = 1,
-  style,
-  ...rest
-}) {
-  const u = n => n * scale;
-  const t = {
-    fontFamily: 'var(--font-display)',
-    letterSpacing: '-0.03em',
-    whiteSpace: 'nowrap'
-  };
-  return /*#__PURE__*/React.createElement("div", _extends({
-    style: {
-      background,
-      color: ink,
-      padding: u(60),
-      display: 'flex',
-      flexDirection: 'column',
-      gap: u(20),
-      boxSizing: 'border-box',
-      borderRadius: typeof radius === 'number' ? u(radius) : radius,
-      ...style
-    }
-  }, rest), /*#__PURE__*/React.createElement("span", {
-    style: {
-      ...t,
-      fontWeight: 700,
-      fontSize: u(100),
-      lineHeight: 0.7,
-      paddingTop: u(15)
-    }
-  }, value), /*#__PURE__*/React.createElement("span", {
-    style: {
-      ...t,
-      fontWeight: 400,
-      fontSize: u(48),
-      lineHeight: 1.1
-    }
-  }, label));
-}
-Object.assign(__ds_scope, { StatTile, __ds_default_components_content_StatTile: StatTile });
-})(); } catch (e) { __ds_ns.__errors.push({ path: "components/content/StatTile.jsx", error: String((e && e.message) || e) }); }
 
 // components/deck/DeckHeader.jsx
 try { (() => {
@@ -1376,6 +1172,7 @@ function DeckHeader({
 }) {
   const g = GROUND[ground];
   const t = {
+    textBox: 'trim-both cap alphabetic',
     fontFamily: 'var(--font-deck)',
     letterSpacing: 'var(--tracking-deck)',
     lineHeight: 1,
@@ -1422,42 +1219,167 @@ function DeckHeader({
 Object.assign(__ds_scope, { DeckHeader, __ds_default_components_deck_DeckHeader: DeckHeader });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/deck/DeckHeader.jsx", error: String((e && e.message) || e) }); }
 
-// components/deck/GlassRow.jsx
+// components/deck/GlassPanel.jsx
 try { (() => {
 function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
-/* Content row on a dark slide: 16px radius, rgba(255,255,255,.05) ground,
-   30px padding, Nunito Sans Regular 36px / 1.1 at the deck tracking. The dark
-   counterpart of ListChip. */
-function GlassRow({
+const {
+  Icon
+} = __ds_scope;
+/* Glass tile on a dark ground (English deck: services and numbers slides).
+   16px radius, rgba(255,255,255,.05) fill, 40px padding, 24px gap. Content,
+   top to bottom, all optional: a lime icon (64px), a lime figure (Bold 130 /
+   0.9, hero tracking), a title (SemiBold 40, lime or white), body copy and a
+   list of items with lime dots (Regular 32 / 1.1, white). */
+function GlassPanel({
+  icon,
+  value,
+  title,
+  titleInk = 'var(--ke-white)',
+  items = [],
   children,
-  size = 36,
-  ink = 'var(--ke-white)',
+  scale = 1,
   style,
   ...rest
 }) {
+  const u = n => n * scale;
+  const t = {
+    textBox: 'trim-both cap alphabetic',
+    fontFamily: 'var(--font-deck)',
+    letterSpacing: 'var(--tracking-deck)',
+    margin: 0
+  };
+  const body = {
+    ...t,
+    fontWeight: 400,
+    fontSize: u(32),
+    lineHeight: 1.1,
+    color: 'var(--ke-white)',
+    textWrap: 'pretty'
+  };
   return /*#__PURE__*/React.createElement("div", _extends({
     style: {
-      borderRadius: 16,
+      borderRadius: u(16),
       background: 'var(--surface-row-glass)',
-      padding: 30,
+      padding: u(40),
       display: 'flex',
-      gap: 10,
-      alignItems: 'flex-start',
+      flexDirection: 'column',
+      gap: u(24),
+      boxSizing: 'border-box',
+      ...style
+    }
+  }, rest), icon ? /*#__PURE__*/React.createElement(Icon, {
+    name: icon,
+    size: u(64),
+    style: {
+      color: 'var(--ke-lime)',
+      flexShrink: 0
+    }
+  }) : null, value != null ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      ...t,
+      fontWeight: 700,
+      fontSize: u(130),
+      lineHeight: 0.9,
+      letterSpacing: 'var(--tracking-deck-hero)',
+      color: 'var(--ke-lime)',
+      whiteSpace: 'nowrap'
+    }
+  }, value) : null, title ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      ...t,
+      fontWeight: 600,
+      fontSize: u(40),
+      lineHeight: 1.05,
+      color: titleInk
+    }
+  }, title) : null, children ? /*#__PURE__*/React.createElement("p", {
+    style: {
+      ...body,
+      opacity: value != null ? 0.75 : 0.7
+    }
+  }, children) : null, items.length ? /*#__PURE__*/React.createElement("ul", {
+    style: {
+      margin: 0,
+      padding: 0,
+      listStyle: 'none',
+      display: 'flex',
+      flexDirection: 'column',
+      gap: u(20)
+    }
+  }, items.map((it, i) => /*#__PURE__*/React.createElement("li", {
+    key: i,
+    style: {
+      display: 'flex',
+      gap: u(16),
+      alignItems: 'flex-start'
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      width: u(10),
+      height: u(10),
+      borderRadius: '50%',
+      background: 'var(--ke-lime)',
+      flexShrink: 0,
+      marginTop: u(6)
+    }
+  }), /*#__PURE__*/React.createElement("span", {
+    style: body
+  }, it)))) : null);
+}
+Object.assign(__ds_scope, { GlassPanel, __ds_default_components_deck_GlassPanel: GlassPanel });
+})(); } catch (e) { __ds_ns.__errors.push({ path: "components/deck/GlassPanel.jsx", error: String((e && e.message) || e) }); }
+
+// components/deck/GlassRow.jsx
+try { (() => {
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+/* Content row on a dark ground: 16px radius, rgba(255,255,255,.05) fill,
+   30px padding, Nunito Sans Regular 32px / 1.1 at the deck tracking. The only
+   list style of the system: lists always sit on navy, never on light grounds.
+   `caption` adds a second, 60%-opacity line (e.g. an audience and its benefit). */
+function GlassRow({
+  children,
+  caption,
+  size = 32,
+  ink = 'var(--ke-white)',
+  scale = 1,
+  style,
+  ...rest
+}) {
+  const u = n => n * scale;
+  const t = {
+    textBox: 'trim-both cap alphabetic',
+    fontFamily: 'var(--font-deck)',
+    fontWeight: 400,
+    fontSize: u(size),
+    lineHeight: 1.1,
+    letterSpacing: 'var(--tracking-deck)',
+    color: ink,
+    textWrap: 'pretty'
+  };
+  return /*#__PURE__*/React.createElement("div", _extends({
+    style: {
+      borderRadius: u(16),
+      background: 'var(--surface-row-glass)',
+      padding: u(30),
+      display: 'flex',
+      flexDirection: caption ? 'column' : 'row',
+      gap: u(caption ? 14 : 10),
+      alignItems: caption ? 'stretch' : 'center',
       boxSizing: 'border-box',
       ...style
     }
   }, rest), /*#__PURE__*/React.createElement("span", {
     style: {
-      flexGrow: 1,
-      fontFamily: 'var(--font-deck)',
-      fontWeight: 400,
-      fontSize: size,
-      lineHeight: 1.1,
-      letterSpacing: 'var(--tracking-deck)',
-      color: ink,
-      textWrap: 'pretty'
+      ...t,
+      flexGrow: 1
     }
-  }, children));
+  }, children), caption ? /*#__PURE__*/React.createElement("span", {
+    style: {
+      ...t,
+      opacity: 0.6
+    }
+  }, caption) : null);
 }
 Object.assign(__ds_scope, { GlassRow, __ds_default_components_deck_GlassRow: GlassRow });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "components/deck/GlassRow.jsx", error: String((e && e.message) || e) }); }
@@ -1558,6 +1480,7 @@ function StreamingCard({
       display: 'flex',
       flexDirection: 'column',
       gap: u(10.967),
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       lineHeight: 1.04,
       whiteSpace: 'nowrap'
@@ -1663,6 +1586,7 @@ function Tag({
       background: accent ? 'var(--ke-lime)' : 'transparent',
       boxShadow: accent ? 'none' : 'inset 0 0 0 2px currentColor',
       color: accent ? 'var(--ke-lime-ink)' : 'var(--ke-oxford-blue)',
+      textBox: 'trim-both cap alphabetic',
       fontFamily: accent ? 'var(--font-display)' : 'var(--font-deck)',
       fontWeight: accent ? 600 : 300,
       fontSize: accent ? size : 32,
@@ -1746,6 +1670,7 @@ function MediaFrame({
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-body)',
       fontWeight: 700,
       fontSize: titleSize,
@@ -1833,6 +1758,7 @@ function PostFrame({
     }
   }, tag ? /*#__PURE__*/React.createElement(Tag, null, tag) : null, title ? /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 700,
       fontSize: ts,
@@ -1842,6 +1768,7 @@ function PostFrame({
     }
   }, title) : null, subtitle ? /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 400,
       fontSize: 40,
@@ -1866,10 +1793,8 @@ __ds_ns.ServiceCard = __ds_scope.ServiceCard;
 __ds_ns.BannerImage = __ds_scope.BannerImage;
 __ds_ns.Button = __ds_scope.Button;
 __ds_ns.HandlePill = __ds_scope.HandlePill;
-__ds_ns.ListChip = __ds_scope.ListChip;
-__ds_ns.PackageCard = __ds_scope.PackageCard;
-__ds_ns.StatTile = __ds_scope.StatTile;
 __ds_ns.DeckHeader = __ds_scope.DeckHeader;
+__ds_ns.GlassPanel = __ds_scope.GlassPanel;
 __ds_ns.GlassRow = __ds_scope.GlassRow;
 __ds_ns.ReleaseCover = __ds_scope.ReleaseCover;
 __ds_ns.StreamingCard = __ds_scope.StreamingCard;
@@ -1883,10 +1808,7 @@ try { (() => {
 const {
   Photo,
   DeckHeader,
-  ListChip,
-  StatTile,
-  PackageCard,
-  Icon
+  GlassRow
 } = window.KeyEntertainmentDesignSystem_27049e;
 const DECK_PHOTO = '../assets/images/photo-placeholder.svg';
 const DECK_PATTERNS = '../assets/patterns/';
@@ -1924,6 +1846,7 @@ const deckTitleLight = {
   left: 60,
   top: 200,
   margin: 0,
+  textBox: 'trim-both cap alphabetic',
   fontFamily: 'var(--font-display)',
   fontWeight: 800,
   fontSize: 80,
@@ -1932,6 +1855,7 @@ const deckTitleLight = {
   textTransform: 'uppercase'
 };
 const deckBodyLight = {
+  textBox: 'trim-both cap alphabetic',
   fontFamily: 'var(--font-display)',
   fontWeight: 400,
   fontSize: 40,
@@ -1940,12 +1864,14 @@ const deckBodyLight = {
   margin: 0
 };
 
-/* Mission: text half + duotone photo half, audience chips on the blue ramp. */
+/* Mission: navy text half (lime title, glass rows for the audiences) + duotone
+   photo half. */
 function MissionSlide({
   scale = 1
 }) {
   return /*#__PURE__*/React.createElement(Canvas, {
-    scale: scale
+    scale: scale,
+    background: "var(--surface-deck)"
   }, /*#__PURE__*/React.createElement(Photo, {
     src: DECK_PHOTO,
     treatment: "duotone",
@@ -1956,6 +1882,19 @@ function MissionSlide({
       width: 960,
       height: 1080
     }
+  }), /*#__PURE__*/React.createElement("img", {
+    "aria-hidden": "true",
+    src: DECK_PATTERNS + 'pattern-deck-tile-lime.svg',
+    alt: "",
+    style: {
+      position: 'absolute',
+      left: 0,
+      top: 0,
+      width: 2808,
+      opacity: 0.12,
+      mixBlendMode: 'overlay',
+      clipPath: 'inset(0 1848px 0 0)'
+    }
   }), /*#__PURE__*/React.createElement("div", {
     style: {
       position: 'absolute',
@@ -1964,12 +1903,11 @@ function MissionSlide({
       width: 1800
     }
   }, /*#__PURE__*/React.createElement(DeckHeader, {
-    ground: "photo",
     handle: "@account"
   })), /*#__PURE__*/React.createElement("h2", {
     style: {
       ...deckTitleLight,
-      color: 'var(--ke-oxford-blue)',
+      color: 'var(--ke-lime)',
       width: 840
     }
   }, "\u041D\u0430\u0448\u0430 \u043C\u0438\u0441\u0441\u0438\u044F"), /*#__PURE__*/React.createElement("p", {
@@ -1979,22 +1917,24 @@ function MissionSlide({
       left: 60,
       top: 300,
       width: 840,
-      color: 'var(--ke-oxford-blue)'
+      color: 'var(--ke-white)'
     }
   }, "\u041C\u044B \u0441\u043E\u0437\u0434\u0430\u0451\u043C \u043D\u0435 \u043F\u0440\u043E\u0441\u0442\u043E \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432 \u2014", /*#__PURE__*/React.createElement("br", null), "\u043C\u044B \u0441\u043E\u0437\u0434\u0430\u0451\u043C \u0431\u0440\u0435\u043D\u0434\u044B."), /*#__PURE__*/React.createElement("div", {
     style: {
       position: 'absolute',
       left: 60,
-      bottom: 60,
+      top: 520,
       width: 840,
       display: 'flex',
       flexDirection: 'column',
-      gap: 30
+      gap: 40
     }
   }, /*#__PURE__*/React.createElement("p", {
     style: {
       ...deckBodyLight,
-      color: 'var(--ke-oxford-blue)'
+      fontSize: 32,
+      color: 'var(--ke-white)',
+      opacity: 0.75
     }
   }, "Key Entertainment \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442 \u043D\u043E\u0432\u044B\u0435 \u0432\u043E\u0437\u043C\u043E\u0436\u043D\u043E\u0441\u0442\u0438 \u0434\u043B\u044F:"), /*#__PURE__*/React.createElement("div", {
     style: {
@@ -2002,22 +1942,13 @@ function MissionSlide({
       flexDirection: 'column',
       gap: 10
     }
-  }, /*#__PURE__*/React.createElement(ListChip, {
-    title: "\u043D\u0430\u0447\u0438\u043D\u0430\u044E\u0449\u0438\u0445 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432",
-    subtitle: "\u0441\u0442\u0430\u0440\u0442 \u0438 \u0431\u044B\u0441\u0442\u0440\u044B\u0439 \u0440\u043E\u0441\u0442",
-    background: "var(--ke-blue-600)",
-    ink: "var(--ke-lavender)"
-  }), /*#__PURE__*/React.createElement(ListChip, {
-    title: "\u0441\u043E\u0441\u0442\u043E\u044F\u0432\u0448\u0438\u0445\u0441\u044F \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432",
-    subtitle: "\u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0438 \u043D\u043E\u0432\u044B\u0435 \u0440\u044B\u043D\u043A\u0438",
-    background: "var(--ke-navy-deep)",
-    ink: "var(--ke-lavender)"
-  }), /*#__PURE__*/React.createElement(ListChip, {
-    title: "\u0438\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u043E\u0432 \u0438 \u043F\u0430\u0440\u0442\u043D\u0451\u0440\u043E\u0432",
-    subtitle: "\u043F\u0440\u043E\u0437\u0440\u0430\u0447\u043D\u044B\u0435 \u0438 \u043F\u0440\u043E\u0433\u043D\u043E\u0437\u0438\u0440\u0443\u0435\u043C\u044B\u0435 \u0432\u043B\u043E\u0436\u0435\u043D\u0438\u044F",
-    background: "var(--ke-oxford-blue)",
-    ink: "var(--ke-lavender)"
-  }))));
+  }, /*#__PURE__*/React.createElement(GlassRow, {
+    caption: "\u0441\u0442\u0430\u0440\u0442 \u0438 \u0431\u044B\u0441\u0442\u0440\u044B\u0439 \u0440\u043E\u0441\u0442"
+  }, "\u043D\u0430\u0447\u0438\u043D\u0430\u044E\u0449\u0438\u0445 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432"), /*#__PURE__*/React.createElement(GlassRow, {
+    caption: "\u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0438 \u043D\u043E\u0432\u044B\u0435 \u0440\u044B\u043D\u043A\u0438"
+  }, "\u0441\u043E\u0441\u0442\u043E\u044F\u0432\u0448\u0438\u0445\u0441\u044F \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432"), /*#__PURE__*/React.createElement(GlassRow, {
+    caption: "\u043F\u0440\u043E\u0437\u0440\u0430\u0447\u043D\u044B\u0435 \u0438 \u043F\u0440\u043E\u0433\u043D\u043E\u0437\u0438\u0440\u0443\u0435\u043C\u044B\u0435 \u0432\u043B\u043E\u0436\u0435\u043D\u0438\u044F"
+  }, "\u0438\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u043E\u0432 \u0438 \u043F\u0430\u0440\u0442\u043D\u0451\u0440\u043E\u0432"))));
 }
 
 /* Who we are: title on white, then a full-width duotone band with a lime headline. */
@@ -2085,246 +2016,10 @@ function PhotoBandSlide({
     }
   }, "\u041A\u0442\u043E \u043C\u044B \u0438 \u0437\u0430\u0447\u0435\u043C \u043C\u044B \u043D\u0443\u0436\u043D\u044B"));
 }
-
-/* Key figures: periwinkle bento bleeding off the left edge + side card with chips. */
-function BentoStatsSlide({
-  scale = 1,
-  stats = [['30 000 000+', 'прослушиваний'], ['туры', 'в 4 странах'], ['1 000+', 'треков'], ['20+', 'надежных партнеров']],
-  chips = ['миллионы слушателей', 'доход от музыки', 'выход на международные сцены', 'поддержка брендов']
-}) {
-  const pos = [[0, 316, 694], [694 + 16, 316, 404, '0 30px 0 0'], [0, 706, 442], [442 + 16, 706, 616]];
-  return /*#__PURE__*/React.createElement(Canvas, {
-    scale: scale,
-    background: "var(--ke-tropical-indigo)"
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      position: 'absolute',
-      left: 60,
-      top: 60,
-      width: 1800
-    }
-  }, /*#__PURE__*/React.createElement(DeckHeader, {
-    ground: "indigo",
-    handle: "@account"
-  })), /*#__PURE__*/React.createElement("h2", {
-    style: {
-      ...deckTitleLight,
-      color: 'var(--ke-white)',
-      width: 1800
-    }
-  }, "Key Entertainment \u0432 \u0446\u0438\u0444\u0440\u0430\u0445"), stats.map(([v, l], i) => /*#__PURE__*/React.createElement(StatTile, {
-    key: i,
-    value: v,
-    label: l,
-    radius: pos[i][3] ?? 0,
-    style: {
-      position: 'absolute',
-      left: pos[i][0],
-      top: pos[i][1],
-      width: pos[i][2],
-      height: 374
-    }
-  })), /*#__PURE__*/React.createElement("div", {
-    style: {
-      position: 'absolute',
-      left: 1118,
-      top: 316,
-      width: 742,
-      height: 810,
-      borderRadius: 30,
-      background: 'var(--ke-periwinkle)',
-      padding: 40,
-      boxSizing: 'border-box',
-      display: 'flex',
-      flexDirection: 'column',
-      gap: 40,
-      overflow: 'hidden'
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: 'flex',
-      gap: 30,
-      alignItems: 'center',
-      color: 'var(--ke-oxford-blue)'
-    }
-  }, /*#__PURE__*/React.createElement(Icon, {
-    name: "HugeIconUserSolidUser",
-    size: 82
-  }), /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: 'var(--font-display)',
-      fontWeight: 600,
-      fontSize: 48,
-      lineHeight: 1,
-      letterSpacing: 'var(--tracking-deck)'
-    }
-  }, "\u0427\u0442\u043E \u044D\u0442\u043E \u0437\u043D\u0430\u0447\u0438\u0442", /*#__PURE__*/React.createElement("br", null), "\u0434\u043B\u044F \u0430\u0440\u0442\u0438\u0441\u0442\u0430:")), /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: 'flex',
-      flexDirection: 'column',
-      gap: 10
-    }
-  }, chips.map(c => /*#__PURE__*/React.createElement(ListChip, {
-    key: c,
-    title: c
-  })))));
-}
-
-/* Two-card comparison on white: blue-50 card with blue-100 chips, and the inverse. */
-function CompareSlide({
-  scale = 1,
-  title = 'Системный PR',
-  left = ['Что делает', 'PR менеджер', ['контролирует повестку', 'управляет инфоповодами', 'формирует репутацию артиста']],
-  right = ['Зачем', 'это нужно', ['кризис превращается в рост', 'репутация работает как капитал', 'интерес к артисту поддерживается даже без релизов']]
-}) {
-  const Card = ({
-    head,
-    items,
-    bg,
-    chip,
-    x
-  }) => /*#__PURE__*/React.createElement("div", {
-    style: {
-      position: 'absolute',
-      left: x,
-      top: 316,
-      width: 890,
-      height: 704,
-      borderRadius: 30,
-      background: bg,
-      padding: 40,
-      boxSizing: 'border-box',
-      display: 'flex',
-      flexDirection: 'column',
-      gap: 40
-    }
-  }, /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: 'var(--font-display)',
-      fontWeight: 600,
-      fontSize: 48,
-      lineHeight: 1,
-      letterSpacing: 'var(--tracking-deck)',
-      color: 'var(--ke-oxford-blue)'
-    }
-  }, head[0], /*#__PURE__*/React.createElement("br", null), head[1]), /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: 'flex',
-      flexDirection: 'column',
-      gap: 10
-    }
-  }, items.map(t => /*#__PURE__*/React.createElement(ListChip, {
-    key: t,
-    title: t,
-    background: chip
-  }))));
-  return /*#__PURE__*/React.createElement(Canvas, {
-    scale: scale
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      position: 'absolute',
-      left: 60,
-      top: 60,
-      width: 1800
-    }
-  }, /*#__PURE__*/React.createElement(DeckHeader, {
-    ground: "light",
-    handle: "@account"
-  })), /*#__PURE__*/React.createElement("h2", {
-    style: {
-      ...deckTitleLight,
-      color: 'var(--ke-oxford-blue)',
-      width: 1800
-    }
-  }, title), /*#__PURE__*/React.createElement(Card, {
-    head: left,
-    items: left[2],
-    bg: "var(--ke-blue-50)",
-    chip: "var(--ke-blue-100)",
-    x: 60
-  }), /*#__PURE__*/React.createElement(Card, {
-    head: right,
-    items: right[2],
-    bg: "var(--ke-blue-100)",
-    chip: "var(--ke-blue-50)",
-    x: 970
-  }));
-}
-
-/* ── Document style: brandbook grid (108px margin), Manrope ── */
-
-/* Client-segment page: Manrope title, intro, four tier cards + custom card. */
-function PackagesSlide({
-  scale = 1,
-  title = 'Независимые музыканты и группы',
-  intro = 'Эти артисты могут искать возможности распространять свою музыку шире, а также получить профессиональное сведение и мастеринг для своих треков.',
-  tiers = [['Старт', ['Распространение музыки через различные платформы', 'Базовый мастеринг и сведение треков', 'Создание и поддержка профилей на популярных платформах']], ['Профессионал', ['Полный цикл сведения и мастеринга треков', 'Распространение музыки и организация промо-кампаний', 'Букинг выступлений и организация туров']], ['Управление карьерой', ['Предоставление менеджера', 'Консультации по стратегии карьеры', 'Поддержка в переговорах о контрактах']], ['Полный цикл', ['Полное управление артистом, включая брендинг', 'Сведение, мастеринг и производство музыки', 'PR, маркетинг и организация туров']]]
-}) {
-  const tones = ['blue', 'violet', 'grey', 'lime'];
-  return /*#__PURE__*/React.createElement(Canvas, {
-    scale: scale
-  }, /*#__PURE__*/React.createElement("h2", {
-    style: {
-      position: 'absolute',
-      left: 108,
-      top: 108,
-      margin: 0,
-      fontFamily: 'var(--font-body)',
-      fontWeight: 700,
-      fontSize: 72,
-      lineHeight: 1,
-      color: 'var(--ke-navy-deep)'
-    }
-  }, title), /*#__PURE__*/React.createElement("div", {
-    style: {
-      position: 'absolute',
-      left: 108,
-      top: 220,
-      width: 1704,
-      display: 'flex',
-      flexDirection: 'column',
-      gap: 48
-    }
-  }, /*#__PURE__*/React.createElement("p", {
-    style: {
-      margin: 0,
-      fontFamily: 'var(--font-body)',
-      fontSize: 24,
-      lineHeight: 1.25,
-      color: 'var(--ke-ink)'
-    }
-  }, intro), /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: 'flex',
-      flexDirection: 'column',
-      gap: 16
-    }
-  }, /*#__PURE__*/React.createElement("div", {
-    style: {
-      display: 'flex',
-      gap: 16,
-      alignItems: 'stretch'
-    }
-  }, tiers.map(([n, items], i) => /*#__PURE__*/React.createElement(PackageCard, {
-    key: n,
-    tone: tones[i],
-    name: n,
-    items: items,
-    style: {
-      flex: 1
-    }
-  }))), /*#__PURE__*/React.createElement(PackageCard, {
-    tone: "custom",
-    name: "\u041A\u0430\u0441\u0442\u043E\u043C"
-  }, "\u041F\u0430\u043A\u0435\u0442 \u0443\u0441\u043B\u0443\u0433, \u043F\u043E\u043B\u043D\u043E\u0441\u0442\u044C\u044E \u0430\u0434\u0430\u043F\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439 \u043F\u043E\u0434 \u0441\u043F\u0435\u0446\u0438\u0444\u0438\u0447\u0435\u0441\u043A\u0438\u0435 \u043D\u0443\u0436\u0434\u044B \u0438 \u0442\u0440\u0435\u0431\u043E\u0432\u0430\u043D\u0438\u044F. \u041C\u043E\u0436\u0435\u0442 \u0432\u043A\u043B\u044E\u0447\u0430\u0442\u044C \u043B\u044E\u0431\u0443\u044E \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u044E \u0443\u0441\u043B\u0443\u0433, \u043F\u0440\u0435\u0434\u043B\u0430\u0433\u0430\u0435\u043C\u044B\u0445 \u0432\u0430\u0448\u0435\u0439 \u043A\u043E\u043C\u043F\u0430\u043D\u0438\u0435\u0439."))));
-}
 Object.assign(window, {
   Canvas,
   MissionSlide,
-  PhotoBandSlide,
-  BentoStatsSlide,
-  CompareSlide,
-  PackagesSlide
+  PhotoBandSlide
 });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "slides/DeckSlides.jsx", error: String((e && e.message) || e) }); }
 
@@ -2334,6 +2029,7 @@ const {
   Logo,
   DeckHeader,
   GlassRow,
+  GlassPanel,
   PatternField,
   HandlePill,
   Icon
@@ -2407,12 +2103,13 @@ function Slide({
       left: 0,
       top: 0,
       width: 2808,
-      opacity: dark ? 0.3 : 0.12,
+      opacity: dark ? 0.12 : 0.12,
       mixBlendMode: dark ? 'overlay' : 'normal'
     }
   }) : null, inner));
 }
 const deckTitle = {
+  textBox: 'trim-both cap alphabetic',
   fontFamily: 'var(--font-deck)',
   fontWeight: 800,
   fontSize: 80,
@@ -2423,9 +2120,10 @@ const deckTitle = {
   margin: 0
 };
 const deckBody = {
+  textBox: 'trim-both cap alphabetic',
   fontFamily: 'var(--font-deck)',
   fontWeight: 400,
-  fontSize: 36,
+  fontSize: 32,
   lineHeight: 1.1,
   letterSpacing: 'var(--tracking-deck)',
   color: 'var(--ke-white)',
@@ -2478,6 +2176,7 @@ function TitleSlide({
   }, ['KEY', 'ENTERTAINMENT'].map(w => /*#__PURE__*/React.createElement("span", {
     key: w,
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-deck)',
       fontWeight: 700,
       fontSize: 233,
@@ -2490,6 +2189,7 @@ function TitleSlide({
       position: 'absolute',
       left: 60,
       top: 976,
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-deck)',
       fontWeight: 400,
       fontSize: 60,
@@ -2518,6 +2218,7 @@ function ChapterSlide({
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-deck)',
       fontWeight: 700,
       fontSize: 233,
@@ -2589,15 +2290,16 @@ function ListSlide({
   }, p[1]))))));
 }
 
-/* 04 — Services grid. Huge-icon solid glyph per business line. */
+/* 04 — Services grid. Huge-icon solid glyph per business line, on glass panels. */
 function ServicesSlide({
   scale = 1,
+  title = 'What we do',
   items = []
 }) {
   return /*#__PURE__*/React.createElement(Slide, {
     scale: scale
   }, /*#__PURE__*/React.createElement(DeckHeader, {
-    section: "What we do",
+    section: title,
     folio: "02"
   }), /*#__PURE__*/React.createElement("div", {
     style: {
@@ -2608,53 +2310,31 @@ function ServicesSlide({
     }
   }, /*#__PURE__*/React.createElement("h2", {
     style: deckTitle
-  }, "What we do"), /*#__PURE__*/React.createElement("div", {
+  }, title), /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'grid',
       gridTemplateColumns: 'repeat(2,1fr)',
       gap: 10
     }
-  }, items.map((it, i) => /*#__PURE__*/React.createElement("div", {
+  }, items.map((it, i) => /*#__PURE__*/React.createElement(GlassPanel, {
     key: i,
-    style: {
-      borderRadius: 16,
-      background: 'var(--surface-row-glass)',
-      padding: 40,
-      display: 'flex',
-      flexDirection: 'column',
-      gap: 24
-    }
-  }, /*#__PURE__*/React.createElement(Icon, {
-    name: it.icon,
-    size: 64,
-    style: {
-      color: 'var(--ke-lime)'
-    }
-  }), /*#__PURE__*/React.createElement("span", {
-    style: {
-      fontFamily: 'var(--font-deck)',
-      fontWeight: 600,
-      fontSize: 40,
-      letterSpacing: 'var(--tracking-deck)',
-      color: 'var(--ke-white)'
-    }
-  }, it.label), /*#__PURE__*/React.createElement("p", {
-    style: {
-      ...deckBody,
-      opacity: 0.7
-    }
-  }, it.body))))));
+    icon: it.icon,
+    title: it.label
+  }, it.body)))));
 }
 
-/* 05 — Numbers. Big lime figures on glass. */
+/* 05 — Numbers. Big lime figures on glass panels; optional side list of what
+   the figures mean (glass rows under a white heading). */
 function StatSlide({
   scale = 1,
-  stats = []
+  title = 'Key in numbers',
+  stats = [],
+  side
 }) {
   return /*#__PURE__*/React.createElement(Slide, {
     scale: scale
   }, /*#__PURE__*/React.createElement(DeckHeader, {
-    section: "Key in numbers",
+    section: title,
     folio: "03"
   }), /*#__PURE__*/React.createElement("div", {
     style: {
@@ -2665,37 +2345,192 @@ function StatSlide({
     }
   }, /*#__PURE__*/React.createElement("h2", {
     style: deckTitle
-  }, "Key in numbers"), /*#__PURE__*/React.createElement("div", {
+  }, title), /*#__PURE__*/React.createElement("div", {
     style: {
       display: 'flex',
+      gap: 10,
+      alignItems: 'stretch'
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      flex: side ? 2 : 1,
+      display: 'grid',
+      gridTemplateColumns: `repeat(${side ? 2 : Math.max(stats.length, 1)},1fr)`,
       gap: 10
     }
-  }, stats.map((s, i) => /*#__PURE__*/React.createElement("div", {
+  }, stats.map((st, i) => /*#__PURE__*/React.createElement(GlassPanel, {
     key: i,
+    value: st.value,
+    style: {
+      justifyContent: 'flex-end',
+      minHeight: side ? 300 : 380
+    }
+  }, st.label))), side ? /*#__PURE__*/React.createElement("div", {
     style: {
       flex: 1,
-      borderRadius: 16,
-      background: 'var(--surface-row-glass)',
-      padding: 40,
       display: 'flex',
       flexDirection: 'column',
-      gap: 20
+      gap: 10
     }
-  }, /*#__PURE__*/React.createElement("span", {
+  }, /*#__PURE__*/React.createElement("div", {
     style: {
-      fontFamily: 'var(--font-deck)',
-      fontWeight: 700,
-      fontSize: 130,
-      lineHeight: 0.9,
-      letterSpacing: 'var(--tracking-deck-hero)',
-      color: 'var(--ke-lime)'
+      display: 'flex',
+      gap: 24,
+      alignItems: 'center',
+      padding: '10px 0 30px'
     }
-  }, s.value), /*#__PURE__*/React.createElement("span", {
+  }, /*#__PURE__*/React.createElement(Icon, {
+    name: side.icon || 'HugeIconUserSolidUser',
+    size: 64,
+    style: {
+      color: 'var(--ke-lime)',
+      flexShrink: 0
+    }
+  }), /*#__PURE__*/React.createElement("span", {
     style: {
       ...deckBody,
+      fontWeight: 600,
+      fontSize: 40
+    }
+  }, side.title)), side.items.map(t => /*#__PURE__*/React.createElement(GlassRow, {
+    key: t
+  }, t))) : null)));
+}
+
+/* Comparison. Two columns, each a lime icon + two-line white heading over
+   glass rows (replaces the 2025 deck's pastel cards). */
+function CompareSlide({
+  scale = 1,
+  section = 'PR',
+  folio = '07',
+  title = 'Системный PR',
+  left = {
+    icon: 'HugeIconUserSolidUser',
+    head: ['Что делает', 'PR менеджер'],
+    items: ['контролирует повестку', 'управляет инфоповодами', 'формирует репутацию артиста']
+  },
+  right = {
+    icon: 'HugeIconCommunicationSolidBroadcast',
+    head: ['Зачем', 'это нужно'],
+    items: ['кризис превращается в рост', 'репутация работает как капитал', 'интерес к артисту поддерживается даже без релизов']
+  }
+}) {
+  const Col = ({
+    c
+  }) => /*#__PURE__*/React.createElement("div", {
+    style: {
+      flex: 1,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 10
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      gap: 30,
+      alignItems: 'center',
+      paddingBottom: 30
+    }
+  }, /*#__PURE__*/React.createElement(Icon, {
+    name: c.icon,
+    size: 82,
+    style: {
+      color: 'var(--ke-lime)',
+      flexShrink: 0
+    }
+  }), /*#__PURE__*/React.createElement("span", {
+    style: {
+      ...deckBody,
+      fontWeight: 600,
+      fontSize: 48,
+      lineHeight: 1
+    }
+  }, c.head[0], /*#__PURE__*/React.createElement("br", null), c.head[1])), c.items.map(t => /*#__PURE__*/React.createElement(GlassRow, {
+    key: t
+  }, t)));
+  return /*#__PURE__*/React.createElement(Slide, {
+    scale: scale
+  }, /*#__PURE__*/React.createElement(DeckHeader, {
+    section: section,
+    folio: folio
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      marginTop: 80,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 60
+    }
+  }, /*#__PURE__*/React.createElement("h2", {
+    style: deckTitle
+  }, title), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      gap: 30
+    }
+  }, /*#__PURE__*/React.createElement(Col, {
+    c: left
+  }), /*#__PURE__*/React.createElement(Col, {
+    c: right
+  }))));
+}
+
+/* Packages. Lime title, intro line, four glass panels with lime package names
+   and dotted contents, and a full-width glass row for the custom package. */
+function PackagesSlide({
+  scale = 1,
+  section = 'Пакеты',
+  folio = '08',
+  title = 'Начинающие артисты',
+  intro = 'Полный комплекс услуг: от создания и продвижения музыки до управления карьерой и выступлений.',
+  tiers = [['Запуск карьеры', ['Запись, сведение и мастеринг первого релиза', 'Имидж артиста', 'Сайт и социальные сети']], ['Продвижение', ['Дистрибуция на все площадки', 'Организация выступлений и концертов', 'Развитие онлайн-присутствия']], ['Управление карьерой', ['Персональный менеджер', 'Стратегия карьеры', 'Переговоры о контрактах']], ['Полный сервис', ['Все услуги выше', 'Поддержка на всех этапах карьеры']]],
+  custom = 'пакет под ваши задачи: любая комбинация услуг из пакетов выше.'
+}) {
+  return /*#__PURE__*/React.createElement(Slide, {
+    scale: scale
+  }, /*#__PURE__*/React.createElement(DeckHeader, {
+    section: section,
+    folio: folio
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      marginTop: 80,
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 40
+    }
+  }, /*#__PURE__*/React.createElement("h2", {
+    style: deckTitle
+  }, title), /*#__PURE__*/React.createElement("p", {
+    style: {
+      ...deckBody,
+      maxWidth: 1400,
       opacity: 0.75
     }
-  }, s.label))))));
+  }, intro), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'flex',
+      flexDirection: 'column',
+      gap: 10
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: 'grid',
+      gridTemplateColumns: `repeat(${tiers.length},1fr)`,
+      gap: 10
+    }
+  }, tiers.map(([n, items]) => /*#__PURE__*/React.createElement(GlassPanel, {
+    key: n,
+    title: n,
+    titleInk: "var(--ke-lime)",
+    items: items,
+    style: {
+      padding: 30
+    }
+  }))), custom ? /*#__PURE__*/React.createElement(GlassRow, null, /*#__PURE__*/React.createElement("b", {
+    style: {
+      fontWeight: 700,
+      color: 'var(--ke-lime)'
+    }
+  }, "\u041A\u0430\u0441\u0442\u043E\u043C"), " \u2014 ", custom) : null)));
 }
 
 /* 06 — Statement. One line, full bleed, lime on navy. */
@@ -2715,6 +2550,7 @@ function StatementSlide({
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-deck)',
       fontWeight: 600,
       fontSize: 96,
@@ -2772,12 +2608,10 @@ function ContactSlide({
       gridTemplateColumns: 'repeat(3,1fr)',
       gap: 10
     }
-  }, links.map((l, i) => /*#__PURE__*/React.createElement("div", {
-    key: i,
+  }, links.map((l, i) => /*#__PURE__*/React.createElement(GlassRow, {
+    key: i
+  }, /*#__PURE__*/React.createElement("span", {
     style: {
-      borderRadius: 16,
-      background: 'var(--surface-row-glass)',
-      padding: 30,
       display: 'flex',
       gap: 24,
       alignItems: 'center'
@@ -2789,10 +2623,9 @@ function ContactSlide({
       color: 'var(--ke-lime)',
       flexShrink: 0
     }
-  }), /*#__PURE__*/React.createElement("span", {
-    style: deckBody
-  }, l.label)))), /*#__PURE__*/React.createElement("span", {
+  }), l.label)))), /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-deck)',
       fontWeight: 300,
       fontSize: 60,
@@ -2808,6 +2641,8 @@ Object.assign(window, {
   ListSlide,
   ServicesSlide,
   StatSlide,
+  CompareSlide,
+  PackagesSlide,
   StatementSlide,
   ContactSlide
 });
@@ -2855,6 +2690,7 @@ function Page({
       position: 'absolute',
       left: 1811.641,
       top: 83,
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 400,
       fontSize: 36,
@@ -2872,6 +2708,7 @@ const Body = ({
   style: {
     margin: 0,
     width,
+    textBox: 'trim-both cap alphabetic',
     fontFamily: 'var(--font-body)',
     fontWeight: 400,
     fontSize: size,
@@ -2945,6 +2782,7 @@ function Cover() {
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 700,
       fontSize: 96,
@@ -2954,6 +2792,7 @@ function Cover() {
     }
   }, 'Руководство фирменного стиля\nдля бренда Key Entertainment'), /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 400,
       fontSize: 36,
@@ -2989,6 +2828,7 @@ function Company() {
       position: 'absolute',
       left: 108,
       top: 109,
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 700,
       fontSize: 72,
@@ -3034,6 +2874,7 @@ function Chapter() {
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 700,
       fontSize: 72,
@@ -3203,6 +3044,7 @@ function Typefaces() {
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: w,
       fontSize: 120,
@@ -3211,6 +3053,7 @@ function Typefaces() {
     }
   }, "\u0410\u0430 Bb \u041A\u043A Ff"), /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 400,
       fontSize: 36,
@@ -3367,6 +3210,7 @@ function Board({
     }
   }, children)), label ? /*#__PURE__*/React.createElement("figcaption", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontSize: 12,
       color: 'var(--text-muted)'
@@ -3450,6 +3294,7 @@ function VerticalPoster({
     }
   }), /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontSize: 48.484,
       lineHeight: 1.25
@@ -3637,6 +3482,7 @@ function EndCard({
 
 /* ── Print (brandbook pp.20–21), authored at 12 px/mm except A4 ── */
 const printText = {
+  textBox: 'trim-both cap alphabetic',
   fontFamily: 'var(--font-display)',
   color: 'var(--ke-oxford-blue)'
 };
@@ -4131,6 +3977,7 @@ function ProfileHeader({
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 700,
       fontSize: 22,
@@ -4140,6 +3987,7 @@ function ProfileHeader({
     size: 11
   }, "label")), /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-body)',
       fontSize: 14,
       color: 'var(--ke-ink)',
@@ -4149,6 +3997,7 @@ function ProfileHeader({
   }, "Key Entertainment \u2014 full-cycle independent music label. Distribution at 0%. Booking. Records."), /*#__PURE__*/React.createElement("a", {
     href: "#top",
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-body)',
       fontSize: 14
     }
@@ -4157,6 +4006,7 @@ function ProfileHeader({
       display: 'flex',
       gap: 24,
       marginTop: 4,
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontSize: 13,
       color: 'var(--text-muted)'
@@ -4225,6 +4075,7 @@ function PostDetail({
   }), /*#__PURE__*/React.createElement("div", {
     style: {
       maxWidth: 670,
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-body)',
       fontSize: 15,
       lineHeight: 1.45,
@@ -4232,6 +4083,7 @@ function PostDetail({
     }
   }, /*#__PURE__*/React.createElement("b", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)'
     }
   }, "account"), " ", p.tag ? `#${p.tag} ` : '', "Out now on all platforms. Distribution by Key Entertainment."));
@@ -4296,6 +4148,7 @@ function StoryPlayer({
     "aria-label": "Next"
   })), /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontSize: 12,
       color: 'var(--text-muted)'
@@ -4350,6 +4203,7 @@ function ThumbnailSet() {
     }
   }, /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontWeight: 700,
       fontSize: 16,
@@ -4357,6 +4211,7 @@ function ThumbnailSet() {
     }
   }, t.title), /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontSize: 13,
       color: 'var(--text-muted)'
@@ -4412,6 +4267,7 @@ function Banner() {
     color: "var(--ke-white)"
   }), /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-deck)',
       fontWeight: 300,
       fontSize: 96,
@@ -4420,6 +4276,7 @@ function Banner() {
     }
   }, "your partner in the world of music")))), /*#__PURE__*/React.createElement("span", {
     style: {
+      textBox: 'trim-both cap alphabetic',
       fontFamily: 'var(--font-display)',
       fontSize: 12,
       color: 'var(--text-muted)'
@@ -4427,6 +4284,7 @@ function Banner() {
   }, "Channel banner \xB7 2560 \xD7 1440 \xB7 safe area centred"));
 }
 const btn = {
+  textBox: 'trim-both cap alphabetic',
   fontFamily: 'var(--font-display)',
   fontSize: 13,
   fontWeight: 600,
@@ -4472,11 +4330,8 @@ const {
   TaglineLockup,
   ReleaseCover,
   StreamingCard,
-  ServiceCard,
-  PackageCard,
-  StatTile,
-  ListChip,
   GlassRow,
+  GlassPanel,
   HandlePill,
   Button
 } = window.KeyEntertainmentDesignSystem_27049e;
@@ -4491,6 +4346,12 @@ function useWidth() {
   return w;
 }
 const NAV = [['#about', 'О нас'], ['#lines', 'Направления'], ['#packages', 'Пакеты'], ['#releases', 'Релизы'], ['#contacts', 'Контакты']];
+
+/* web scale for glass components: 1920-px deck sizes → page sizes */
+function useGlass() {
+  const w = useWidth();
+  return w < 768 ? 0.5 : w < 1280 ? 0.55 : 0.62;
+}
 function SiteHeader() {
   const [open, setOpen] = useState(false);
   return /*#__PURE__*/React.createElement("header", {
@@ -4545,17 +4406,25 @@ function SiteHeader() {
     onClick: () => setOpen(false)
   }, l))));
 }
+
+/* Cover: the English deck title slide on the web grid — white ground,
+   KEY / ENTERTAINMENT in oxford blue over the Pattern 3 band, tagline. */
 function Hero() {
   return /*#__PURE__*/React.createElement("section", {
     id: "top",
-    className: "ke-section ke-hero"
+    className: "ke-hero"
   }, /*#__PURE__*/React.createElement("div", {
-    className: "ke-wrap ke-stack"
-  }, /*#__PURE__*/React.createElement("h1", {
+    className: "ke-wrap"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "ke-hero-band",
+    "aria-hidden": "true"
+  }), /*#__PURE__*/React.createElement("h1", {
     className: "ke-display"
-  }, "Key Entertainment"), /*#__PURE__*/React.createElement("p", {
+  }, /*#__PURE__*/React.createElement("span", null, "Key"), /*#__PURE__*/React.createElement("span", null, "Entertainment")), /*#__PURE__*/React.createElement("div", {
+    className: "ke-hero-foot"
+  }, /*#__PURE__*/React.createElement("p", {
     className: "ke-hero-sub"
-  }, "\u0412\u0430\u0448 \u043F\u0430\u0440\u0442\u043D\u0435\u0440 \u0432 \u043C\u0438\u0440\u0435 \u043C\u0443\u0437\u044B\u043A\u0438"), /*#__PURE__*/React.createElement("div", {
+  }, "\u0432\u0430\u0448 \u043F\u0430\u0440\u0442\u043D\u0435\u0440 \u0432 \u043C\u0438\u0440\u0435 \u043C\u0443\u0437\u044B\u043A\u0438"), /*#__PURE__*/React.createElement("div", {
     className: "ke-hero-actions"
   }, /*#__PURE__*/React.createElement(Button, {
     variant: "dark",
@@ -4566,12 +4435,18 @@ function Hero() {
     style: {
       color: 'var(--ke-oxford-blue)'
     }
-  }, "\u041D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F"))), /*#__PURE__*/React.createElement("div", {
-    className: "ke-wrap"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "ke-hero-pattern",
-    "aria-hidden": "true"
-  })));
+  }, "\u041D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F")))));
+}
+
+/* Running label of a dark section: uppercase section name + folio, as in
+   the English deck header. */
+function Label({
+  children,
+  folio
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    className: "ke-label"
+  }, /*#__PURE__*/React.createElement("span", null, children), /*#__PURE__*/React.createElement("b", null, folio));
 }
 function WhoWeAre() {
   return /*#__PURE__*/React.createElement("section", {
@@ -4588,7 +4463,9 @@ function WhoWeAre() {
     }
   }), /*#__PURE__*/React.createElement("div", {
     className: "ke-wrap"
-  }, /*#__PURE__*/React.createElement("p", {
+  }, /*#__PURE__*/React.createElement(Label, {
+    folio: "01"
+  }, "\u041A\u0442\u043E \u043C\u044B"), /*#__PURE__*/React.createElement("p", {
     className: "ke-band-quote"
   }, "\u041C\u0443\u0437\u044B\u043A\u0430 \u2014 \u044D\u0442\u043E \u0442\u043E\u043B\u044C\u043A\u043E \u043D\u0430\u0447\u0430\u043B\u043E.", /*#__PURE__*/React.createElement("br", null), "\u0421\u0435\u0433\u043E\u0434\u043D\u044F \u043A\u0430\u0440\u044C\u0435\u0440\u0430 \u0430\u0440\u0442\u0438\u0441\u0442\u0430 = \u0431\u0438\u0437\u043D\u0435\u0441."), /*#__PURE__*/React.createElement("div", {
     className: "ke-stack",
@@ -4605,207 +4482,165 @@ function WhoWeAre() {
     className: "ke-lead"
   }, "\u041D\u0430\u0448\u0430 \u0446\u0435\u043B\u044C \u2014 \u043F\u043E\u0432\u044B\u0448\u0430\u0442\u044C \u0446\u0435\u043D\u043D\u043E\u0441\u0442\u044C \u0438 \u043A\u0430\u043F\u0438\u0442\u0430\u043B\u0438\u0437\u0430\u0446\u0438\u044E \u0431\u0440\u0435\u043D\u0434\u0430 \u0430\u0440\u0442\u0438\u0441\u0442\u0430."))));
 }
-function Mission() {
-  const s = useWidth() < 768 ? 0.5 : 0.55;
-  return /*#__PURE__*/React.createElement("section", {
-    className: "ke-split"
-  }, /*#__PURE__*/React.createElement("div", {
-    className: "ke-split-text"
-  }, /*#__PURE__*/React.createElement("h2", {
-    className: "ke-h1"
-  }, "\u041D\u0430\u0448\u0430 \u043C\u0438\u0441\u0441\u0438\u044F"), /*#__PURE__*/React.createElement("p", {
-    className: "ke-lead"
-  }, "\u041C\u044B \u0441\u043E\u0437\u0434\u0430\u0451\u043C \u043D\u0435 \u043F\u0440\u043E\u0441\u0442\u043E \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432 \u2014 \u043C\u044B \u0441\u043E\u0437\u0434\u0430\u0451\u043C \u0431\u0440\u0435\u043D\u0434\u044B."), /*#__PURE__*/React.createElement("p", {
-    className: "ke-lead"
-  }, "Key Entertainment \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442 \u043D\u043E\u0432\u044B\u0435 \u0432\u043E\u0437\u043C\u043E\u0436\u043D\u043E\u0441\u0442\u0438 \u0434\u043B\u044F:"), /*#__PURE__*/React.createElement("div", {
-    className: "ke-chips"
-  }, /*#__PURE__*/React.createElement(ListChip, {
-    scale: s,
-    title: "\u043D\u0430\u0447\u0438\u043D\u0430\u044E\u0449\u0438\u0445 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432",
-    subtitle: "\u0441\u0442\u0430\u0440\u0442 \u0438 \u0431\u044B\u0441\u0442\u0440\u044B\u0439 \u0440\u043E\u0441\u0442",
-    background: "var(--ke-blue-600)",
-    ink: "var(--ke-lavender)"
-  }), /*#__PURE__*/React.createElement(ListChip, {
-    scale: s,
-    title: "\u0441\u043E\u0441\u0442\u043E\u044F\u0432\u0448\u0438\u0445\u0441\u044F \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432",
-    subtitle: "\u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0438 \u043D\u043E\u0432\u044B\u0435 \u0440\u044B\u043D\u043A\u0438",
-    background: "var(--ke-navy-deep)",
-    ink: "var(--ke-lavender)"
-  }), /*#__PURE__*/React.createElement(ListChip, {
-    scale: s,
-    title: "\u0438\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u043E\u0432 \u0438 \u043F\u0430\u0440\u0442\u043D\u0451\u0440\u043E\u0432",
-    subtitle: "\u043F\u0440\u043E\u0437\u0440\u0430\u0447\u043D\u044B\u0435 \u0438 \u043F\u0440\u043E\u0433\u043D\u043E\u0437\u0438\u0440\u0443\u0435\u043C\u044B\u0435 \u0432\u043B\u043E\u0436\u0435\u043D\u0438\u044F",
-    background: "var(--ke-oxford-blue)",
-    ink: "var(--ke-lavender)"
-  }))), /*#__PURE__*/React.createElement(Photo, {
-    className: "ke-split-photo",
-    src: PHOTO,
-    treatment: "duotone"
-  }));
-}
 const LINES = [{
-  icon: 'TablerIconMusic',
+  icon: 'HugeIconMultimediaAndAudio',
   label: 'Music Label',
-  bg: 'var(--ke-blue-50)',
-  ink: 'var(--ke-navy-deep)',
   text: 'A&R и развитие артистов под руководством опытных кураторов индустрии.'
 }, {
-  icon: 'TablerIconPlaylist',
+  icon: 'HugeIconInterfaceSolidGlobe',
   label: 'Distribution',
-  bg: 'var(--ke-lavender)',
-  ink: 'var(--ke-violet-ink)',
   text: 'Дистрибуция релизов на все площадки с комиссией 0%.'
 }, {
-  icon: 'TablerIconFlame',
+  icon: 'HugeIconInterfaceSolidTicket',
   label: 'Booking Agency',
-  bg: 'var(--ke-lime-50)',
-  ink: 'var(--ke-olive)',
   text: 'Организация концертов, подбор площадок и продвижение.'
 }, {
-  icon: 'TablerIconMicrophone',
+  icon: 'HugeIconBusinessSolidChart',
   label: 'Records',
-  bg: 'var(--ke-off-white)',
-  ink: 'var(--ke-grey-600)',
   text: 'Студия: запись, сведение и мастеринг.'
 }];
 function BusinessLines() {
+  const g = useGlass();
   return /*#__PURE__*/React.createElement("section", {
     id: "lines",
     className: "ke-section"
   }, /*#__PURE__*/React.createElement("div", {
     className: "ke-wrap"
-  }, /*#__PURE__*/React.createElement("div", {
+  }, /*#__PURE__*/React.createElement(Label, {
+    folio: "02"
+  }, "\u041D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F"), /*#__PURE__*/React.createElement("div", {
     className: "ke-section-head"
   }, /*#__PURE__*/React.createElement("h2", {
-    className: "ke-h2"
+    className: "ke-h1"
   }, "\u0427\u0435\u0442\u044B\u0440\u0435 \u043D\u0430\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F"), /*#__PURE__*/React.createElement("p", {
-    className: "ke-body"
+    className: "ke-lead"
   }, "\u041D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u044B\u0439 \u043C\u0443\u0437\u044B\u043A\u0430\u043B\u044C\u043D\u044B\u0439 \u043B\u0435\u0439\u0431\u043B \u043F\u043E\u043B\u043D\u043E\u0433\u043E \u0446\u0438\u043A\u043B\u0430: \u0432\u0441\u0451, \u0447\u0442\u043E \u043D\u0443\u0436\u043D\u043E \u0430\u0440\u0442\u0438\u0441\u0442\u0443, \u0432 \u043E\u0434\u043D\u043E\u0439 \u043A\u043E\u043C\u0430\u043D\u0434\u0435.")), /*#__PURE__*/React.createElement("div", {
-    className: "ke-lines"
-  }, LINES.map(l => /*#__PURE__*/React.createElement(ServiceCard, {
+    className: "ke-grid-4"
+  }, LINES.map(l => /*#__PURE__*/React.createElement(GlassPanel, {
     key: l.label,
-    scale: 0.667,
+    scale: g,
     icon: l.icon,
-    label: l.label,
-    background: l.bg,
-    labelInk: l.ink,
-    ink: "var(--ke-ink)"
+    title: l.label
   }, l.text)))));
 }
 function Stats() {
-  const w = useWidth();
-  const s = w < 768 ? 0.45 : w < 1280 ? 0.5 : 0.6;
+  const g = useGlass();
+  const stats = [['30M+', 'прослушиваний'], ['туры', 'в 4 странах'], ['1 000+', 'треков'], ['20+', 'надежных партнеров']];
   return /*#__PURE__*/React.createElement("section", {
-    className: "ke-section ke-stats"
+    className: "ke-section"
   }, /*#__PURE__*/React.createElement("div", {
     className: "ke-wrap"
-  }, /*#__PURE__*/React.createElement("div", {
+  }, /*#__PURE__*/React.createElement(Label, {
+    folio: "03"
+  }, "\u0426\u0438\u0444\u0440\u044B"), /*#__PURE__*/React.createElement("div", {
     className: "ke-section-head"
   }, /*#__PURE__*/React.createElement("h2", {
     className: "ke-h1"
   }, "Key Entertainment \u0432 \u0446\u0438\u0444\u0440\u0430\u0445")), /*#__PURE__*/React.createElement("div", {
-    className: "ke-bento"
-  }, /*#__PURE__*/React.createElement(StatTile, {
-    scale: s,
-    value: "30 000 000+",
-    label: "\u043F\u0440\u043E\u0441\u043B\u0443\u0448\u0438\u0432\u0430\u043D\u0438\u0439"
-  }), /*#__PURE__*/React.createElement(StatTile, {
-    scale: s,
-    value: "\u0442\u0443\u0440\u044B",
-    label: "\u0432 4 \u0441\u0442\u0440\u0430\u043D\u0430\u0445",
-    radius: "0 30px 0 0"
-  }), /*#__PURE__*/React.createElement(StatTile, {
-    scale: s,
-    value: "1 000+",
-    label: "\u0442\u0440\u0435\u043A\u043E\u0432"
-  }), /*#__PURE__*/React.createElement(StatTile, {
-    scale: s,
-    value: "20+",
-    label: "\u043D\u0430\u0434\u0435\u0436\u043D\u044B\u0445 \u043F\u0430\u0440\u0442\u043D\u0435\u0440\u043E\u0432"
-  }), /*#__PURE__*/React.createElement("div", {
-    className: "ke-side"
+    className: "ke-stats"
   }, /*#__PURE__*/React.createElement("div", {
+    className: "ke-stats-grid"
+  }, stats.map(([v, l]) => /*#__PURE__*/React.createElement(GlassPanel, {
+    key: v,
+    scale: g,
+    value: v,
     style: {
-      display: 'flex',
-      gap: 16,
-      alignItems: 'center'
+      justifyContent: 'flex-end'
     }
+  }, l))), /*#__PURE__*/React.createElement("div", {
+    className: "ke-rows"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "ke-rows-head"
   }, /*#__PURE__*/React.createElement(Icon, {
     name: "HugeIconUserSolidUser",
-    size: 40
+    size: 40,
+    style: {
+      color: 'var(--ke-lime)',
+      flexShrink: 0
+    }
   }), /*#__PURE__*/React.createElement("span", {
     className: "ke-h3"
-  }, "\u0427\u0442\u043E \u044D\u0442\u043E \u0437\u043D\u0430\u0447\u0438\u0442 \u0434\u043B\u044F \u0430\u0440\u0442\u0438\u0441\u0442\u0430")), /*#__PURE__*/React.createElement("div", {
-    className: "ke-chips"
-  }, ['миллионы слушателей', 'доход от музыки', 'выход на международные сцены', 'поддержка брендов'].map(t => /*#__PURE__*/React.createElement(ListChip, {
+  }, "\u0427\u0442\u043E \u044D\u0442\u043E \u0437\u043D\u0430\u0447\u0438\u0442 \u0434\u043B\u044F \u0430\u0440\u0442\u0438\u0441\u0442\u0430")), ['миллионы слушателей', 'доход от музыки', 'выход на международные сцены', 'поддержка брендов'].map(t => /*#__PURE__*/React.createElement(GlassRow, {
     key: t,
-    scale: 0.5,
-    title: t
-  })))))));
+    scale: g
+  }, t))))));
+}
+function Mission() {
+  const g = useGlass();
+  return /*#__PURE__*/React.createElement("section", {
+    className: "ke-split"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "ke-split-text"
+  }, /*#__PURE__*/React.createElement(Label, {
+    folio: "04"
+  }, "\u041C\u0438\u0441\u0441\u0438\u044F"), /*#__PURE__*/React.createElement("h2", {
+    className: "ke-h1"
+  }, "\u041D\u0430\u0448\u0430 \u043C\u0438\u0441\u0441\u0438\u044F"), /*#__PURE__*/React.createElement("p", {
+    className: "ke-lead"
+  }, "\u041C\u044B \u0441\u043E\u0437\u0434\u0430\u0451\u043C \u043D\u0435 \u043F\u0440\u043E\u0441\u0442\u043E \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432 \u2014 \u043C\u044B \u0441\u043E\u0437\u0434\u0430\u0451\u043C \u0431\u0440\u0435\u043D\u0434\u044B. Key Entertainment \u043E\u0442\u043A\u0440\u044B\u0432\u0430\u0435\u0442 \u043D\u043E\u0432\u044B\u0435 \u0432\u043E\u0437\u043C\u043E\u0436\u043D\u043E\u0441\u0442\u0438 \u0434\u043B\u044F:"), /*#__PURE__*/React.createElement("div", {
+    className: "ke-rows"
+  }, /*#__PURE__*/React.createElement(GlassRow, {
+    scale: g,
+    caption: "\u0441\u0442\u0430\u0440\u0442 \u0438 \u0431\u044B\u0441\u0442\u0440\u044B\u0439 \u0440\u043E\u0441\u0442"
+  }, "\u043D\u0430\u0447\u0438\u043D\u0430\u044E\u0449\u0438\u0445 \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432"), /*#__PURE__*/React.createElement(GlassRow, {
+    scale: g,
+    caption: "\u043C\u0430\u0441\u0448\u0442\u0430\u0431\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435 \u0438 \u043D\u043E\u0432\u044B\u0435 \u0440\u044B\u043D\u043A\u0438"
+  }, "\u0441\u043E\u0441\u0442\u043E\u044F\u0432\u0448\u0438\u0445\u0441\u044F \u0430\u0440\u0442\u0438\u0441\u0442\u043E\u0432"), /*#__PURE__*/React.createElement(GlassRow, {
+    scale: g,
+    caption: "\u043F\u0440\u043E\u0437\u0440\u0430\u0447\u043D\u044B\u0435 \u0438 \u043F\u0440\u043E\u0433\u043D\u043E\u0437\u0438\u0440\u0443\u0435\u043C\u044B\u0435 \u0432\u043B\u043E\u0436\u0435\u043D\u0438\u044F"
+  }, "\u0438\u043D\u0432\u0435\u0441\u0442\u043E\u0440\u043E\u0432 \u0438 \u043F\u0430\u0440\u0442\u043D\u0451\u0440\u043E\u0432"))), /*#__PURE__*/React.createElement(Photo, {
+    className: "ke-split-photo",
+    src: PHOTO,
+    treatment: "duotone"
+  }));
 }
 function Packages() {
-  const s = 0.667;
+  const g = useGlass();
+  const tiers = [['Старт', ['Дистрибуция на все площадки', 'Базовый мастеринг и сведение', 'Профили на популярных платформах']], ['Профессионал', ['Полный цикл сведения и мастеринга', 'Промо-кампании', 'Букинг выступлений и туров']], ['Управление карьерой', ['Персональный менеджер', 'Стратегия карьеры', 'Переговоры о контрактах']], ['Полный цикл', ['Управление артистом и брендинг', 'Производство музыки', 'PR, маркетинг и туры']]];
   return /*#__PURE__*/React.createElement("section", {
     id: "packages",
-    className: "ke-section",
-    style: {
-      background: 'var(--ke-white)'
-    }
+    className: "ke-section"
   }, /*#__PURE__*/React.createElement("div", {
     className: "ke-wrap"
-  }, /*#__PURE__*/React.createElement("div", {
+  }, /*#__PURE__*/React.createElement(Label, {
+    folio: "05"
+  }, "\u041F\u0430\u043A\u0435\u0442\u044B"), /*#__PURE__*/React.createElement("div", {
     className: "ke-section-head"
   }, /*#__PURE__*/React.createElement("h2", {
-    className: "ke-h2",
-    style: {
-      color: 'var(--ke-navy-deep)',
-      fontFamily: 'var(--font-body)'
-    }
+    className: "ke-h1"
   }, "\u041D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u044B\u0435 \u043C\u0443\u0437\u044B\u043A\u0430\u043D\u0442\u044B \u0438 \u0433\u0440\u0443\u043F\u043F\u044B"), /*#__PURE__*/React.createElement("p", {
-    className: "ke-body"
+    className: "ke-lead"
   }, "\u0414\u043B\u044F \u0442\u0435\u0445, \u043A\u0442\u043E \u0445\u043E\u0447\u0435\u0442 \u0440\u0430\u0441\u043F\u0440\u043E\u0441\u0442\u0440\u0430\u043D\u044F\u0442\u044C \u0441\u0432\u043E\u044E \u043C\u0443\u0437\u044B\u043A\u0443 \u0448\u0438\u0440\u0435, \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u044C \u043F\u0440\u043E\u0444\u0435\u0441\u0441\u0438\u043E\u043D\u0430\u043B\u044C\u043D\u043E\u0435 \u0441\u0432\u0435\u0434\u0435\u043D\u0438\u0435 \u0438 \u043C\u0430\u0441\u0442\u0435\u0440\u0438\u043D\u0433, \u0432\u044B\u0441\u0442\u0443\u043F\u0430\u0442\u044C \u0438 \u0440\u0430\u0437\u0432\u0438\u0432\u0430\u0442\u044C \u043A\u0430\u0440\u044C\u0435\u0440\u0443.")), /*#__PURE__*/React.createElement("div", {
-    className: "ke-packages"
-  }, /*#__PURE__*/React.createElement(PackageCard, {
-    scale: s,
-    tone: "blue",
-    name: "\u0421\u0442\u0430\u0440\u0442",
-    items: ['Распространение музыки через различные платформы', 'Базовый мастеринг и сведение треков', 'Создание и поддержка профилей на популярных платформах']
-  }), /*#__PURE__*/React.createElement(PackageCard, {
-    scale: s,
-    tone: "violet",
-    name: "\u041F\u0440\u043E\u0444\u0435\u0441\u0441\u0438\u043E\u043D\u0430\u043B",
-    items: ['Полный цикл сведения и мастеринга', 'Распространение музыки и организация промо-кампаний', 'Букинг выступлений и организация туров']
-  }), /*#__PURE__*/React.createElement(PackageCard, {
-    scale: s,
-    tone: "grey",
-    name: "\u0423\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043A\u0430\u0440\u044C\u0435\u0440\u043E\u0439",
-    items: ['Персональный менеджер', 'Консультации по стратегии карьеры', 'Поддержка в переговорах о контрактах']
-  }), /*#__PURE__*/React.createElement(PackageCard, {
-    scale: s,
-    tone: "lime",
-    name: "\u041F\u043E\u043B\u043D\u044B\u0439 \u0446\u0438\u043A\u043B",
-    items: ['Управление артистом, включая брендинг и стратегию развития', 'Сведение, мастеринг и производство музыки', 'PR и маркетинг, организация туров']
-  })), /*#__PURE__*/React.createElement(PackageCard, {
-    scale: s,
-    tone: "custom",
-    name: "\u041A\u0430\u0441\u0442\u043E\u043C",
+    className: "ke-rows"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "ke-grid-4"
+  }, tiers.map(([n, items]) => /*#__PURE__*/React.createElement(GlassPanel, {
+    key: n,
+    scale: g,
+    title: n,
+    titleInk: "var(--ke-lime)",
+    items: items
+  }))), /*#__PURE__*/React.createElement(GlassRow, {
+    scale: g
+  }, /*#__PURE__*/React.createElement("b", {
     style: {
-      marginTop: 16
+      fontWeight: 700,
+      color: 'var(--ke-lime)'
     }
-  }, "\u041F\u0430\u043A\u0435\u0442 \u0443\u0441\u043B\u0443\u0433, \u043F\u043E\u043B\u043D\u043E\u0441\u0442\u044C\u044E \u0430\u0434\u0430\u043F\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u0439 \u043F\u043E\u0434 \u0432\u0430\u0448\u0438 \u0437\u0430\u0434\u0430\u0447\u0438. \u041C\u043E\u0436\u0435\u0442 \u0432\u043A\u043B\u044E\u0447\u0430\u0442\u044C \u043B\u044E\u0431\u0443\u044E \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u044E \u0443\u0441\u043B\u0443\u0433 \u0438\u0437 \u043F\u0430\u043A\u0435\u0442\u043E\u0432 \u0432\u044B\u0448\u0435.")));
+  }, "\u041A\u0430\u0441\u0442\u043E\u043C"), " \u2014 \u043F\u0430\u043A\u0435\u0442 \u043F\u043E\u0434 \u0432\u0430\u0448\u0438 \u0437\u0430\u0434\u0430\u0447\u0438: \u043B\u044E\u0431\u0430\u044F \u043A\u043E\u043C\u0431\u0438\u043D\u0430\u0446\u0438\u044F \u0443\u0441\u043B\u0443\u0433 \u0438\u0437 \u043F\u0430\u043A\u0435\u0442\u043E\u0432 \u0432\u044B\u0448\u0435."))));
 }
 function Releases() {
   const w = useWidth();
   const items = [['Sol tüni', 'R-ONE', 'top'], ['Bilemin', 'AZEQE feat. Diana Ismail', 'corner'], ['Puerto-Rico', 'Kalifarniya', 'top'], ['Enbek', 'AyaFunk', 'corner']];
   return /*#__PURE__*/React.createElement("section", {
     id: "releases",
-    className: "ke-section"
+    className: "ke-section ke-light"
   }, /*#__PURE__*/React.createElement("div", {
     className: "ke-wrap"
   }, /*#__PURE__*/React.createElement("div", {
     className: "ke-section-head"
   }, /*#__PURE__*/React.createElement("h2", {
-    className: "ke-h2"
+    className: "ke-h1"
   }, "\u041D\u043E\u0432\u044B\u0435 \u0440\u0435\u043B\u0438\u0437\u044B")), /*#__PURE__*/React.createElement("div", {
     className: "ke-releases"
   }, items.map(([t, a, m]) => /*#__PURE__*/React.createElement("a", {
@@ -4829,24 +4664,22 @@ function Releases() {
 }
 const CONTACTS = [['TablerIconBrandInstagram', '@account'], ['TablerIconBrandYoutube', '@channel'], ['TablerIconBrandTelegram', 't.me/channel'], ['TablerIconMail', 'name@company.com']];
 function Contacts() {
+  const g = useGlass();
   return /*#__PURE__*/React.createElement("section", {
     id: "contacts",
-    className: "ke-section ke-contacts ke-dark"
+    className: "ke-section"
   }, /*#__PURE__*/React.createElement("div", {
     className: "ke-wrap"
   }, /*#__PURE__*/React.createElement("h2", {
     className: "ke-h1",
     style: {
-      color: 'var(--ke-lime)'
+      color: 'var(--ke-white)'
     }
   }, "\u0414\u0430\u0432\u0430\u0439\u0442\u0435 \u0440\u0430\u0431\u043E\u0442\u0430\u0442\u044C \u0432\u043C\u0435\u0441\u0442\u0435"), /*#__PURE__*/React.createElement("div", {
     className: "ke-contact-grid"
   }, CONTACTS.map(([i, l]) => /*#__PURE__*/React.createElement(GlassRow, {
     key: l,
-    size: 20,
-    style: {
-      alignItems: 'center'
-    }
+    scale: g
   }, /*#__PURE__*/React.createElement("span", {
     style: {
       display: 'flex',
@@ -4864,6 +4697,22 @@ function Contacts() {
     className: "ke-contact-url",
     href: "#top"
   }, "www.site.kz")));
+}
+
+/* The English deck ground behind consecutive dark sections: navy gradient,
+   soft lime glow, tiled-mark watermark at 12%. */
+function Deck({
+  children
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    className: "ke-deck ke-dark"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "ke-deck-glow",
+    "aria-hidden": "true"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "ke-deck-mark",
+    "aria-hidden": "true"
+  }), children);
 }
 function SiteFooter() {
   const w = useWidth();
@@ -4899,19 +4748,21 @@ function SiteFooter() {
 function Site() {
   return /*#__PURE__*/React.createElement("div", {
     className: "ke-site"
-  }, /*#__PURE__*/React.createElement(SiteHeader, null), /*#__PURE__*/React.createElement("main", null, /*#__PURE__*/React.createElement(Hero, null), /*#__PURE__*/React.createElement(WhoWeAre, null), /*#__PURE__*/React.createElement(Mission, null), /*#__PURE__*/React.createElement(BusinessLines, null), /*#__PURE__*/React.createElement(Stats, null), /*#__PURE__*/React.createElement(Packages, null), /*#__PURE__*/React.createElement(Releases, null), /*#__PURE__*/React.createElement(Contacts, null)), /*#__PURE__*/React.createElement(SiteFooter, null));
+  }, /*#__PURE__*/React.createElement(SiteHeader, null), /*#__PURE__*/React.createElement("main", null, /*#__PURE__*/React.createElement(Hero, null), /*#__PURE__*/React.createElement(WhoWeAre, null), /*#__PURE__*/React.createElement(Deck, null, /*#__PURE__*/React.createElement(BusinessLines, null), /*#__PURE__*/React.createElement(Stats, null), /*#__PURE__*/React.createElement(Mission, null), /*#__PURE__*/React.createElement(Packages, null)), /*#__PURE__*/React.createElement(Releases, null), /*#__PURE__*/React.createElement(Deck, null, /*#__PURE__*/React.createElement(Contacts, null))), /*#__PURE__*/React.createElement(SiteFooter, null));
 }
 Object.assign(window, {
   Site,
   SiteHeader,
   Hero,
+  Label,
   WhoWeAre,
-  Mission,
   BusinessLines,
   Stats,
+  Mission,
   Packages,
   Releases,
   Contacts,
+  Deck,
   SiteFooter
 });
 })(); } catch (e) { __ds_ns.__errors.push({ path: "ui_kits/website/Site.jsx", error: String((e && e.message) || e) }); }

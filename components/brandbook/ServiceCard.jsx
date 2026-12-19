@@ -10,9 +10,9 @@ export function ServiceCard({ icon, label, children, background = 'var(--surface
     <div style={{ borderRadius: u(12), background, padding: u(24), display: 'flex', flexDirection: 'column', gap: u(24), alignItems: 'flex-start', boxSizing: 'border-box', flex: 1, ...style }} {...rest}>
       <div style={{ display: 'flex', flexDirection: 'row', gap: u(12), alignItems: 'center' }}>
         {icon ? <Icon name={icon} size={u(32)} style={{ color: iconColor ?? labelInk ?? ink, flexShrink: 0 }} /> : null}
-        <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: u(28), lineHeight: 1, whiteSpace: 'nowrap', color: labelInk ?? ink }}>{label}</span>
+        <span style={{ textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: u(28), lineHeight: 1, whiteSpace: 'nowrap', color: labelInk ?? ink }}>{label}</span>
       </div>
-      <p style={{ margin: 0, alignSelf: 'stretch', fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: u(28), lineHeight: 1.15, color: ink, textWrap: 'pretty' }}>{children}</p>
+      <p style={{ margin: 0, alignSelf: 'stretch', textBox: 'trim-both cap alphabetic', fontFamily: 'var(--font-display)', fontWeight: 400, fontSize: u(28), lineHeight: 1.15, color: ink, textWrap: 'pretty' }}>{children}</p>
     </div>
   );
 }
