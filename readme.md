@@ -74,8 +74,8 @@ Grouped by concern. Every one is a direct transcription of a recurring construct
 
 **`components/social/`**
 - **`Tag`** — the lime pill (`accent`) and the outlined URL pill (`outline`).
-- **`PostFrame`** — 1080 square post and 1080×1920 story artwork frame. **Caveat, confirmed November 2026:** this transcribes one recurring post pattern (logo top-left, lime tag + title bottom-left over a full-bleed photo — e.g. the file's `AyaFunk` / `Frame 93` post). The `instagram` canvas also holds one-off campaign posts with unrelated layouts (centred logo and headline over a pattern band, photo cropped below, no tag at all — e.g. `Frame 1`, "Музыкальный Челлендж"). `PostFrame` does not — and structurally cannot — reproduce those; treat it as one template among several, not as "the" Instagram post.
-- **`MediaFrame`** — 1280×720 video-thumbnail frame. A real thumbnail (`youtube/Thumbnail`) confirms the construction: full-bleed photo at 37% black scrim (`#0000005E`, exact — matches the stated `.37` photo-scrim value), centred logo, and a lime (`#D3FF33`) caption bar (24px padding) along the bottom holding the headline. The headline itself mixes weights in one line (Nunito Sans Light + ExtraLight, one Bold span), not a single uniform weight.
+- **`PostFrame`** — 1080 square post and 1080×1920 story artwork frame. Transcribes one of (at least) six recurring Instagram layouts found on survey — see "Instagram & YouTube — observed layout patterns" below before assuming it fits a given brief.
+- **`MediaFrame`** — 1280×720 video-thumbnail frame. Transcribes one of (at least) three recurring YouTube thumbnail constructions — see the same section.
 - **`IconBadgePost`** — one glyph at 640px inside a 960px ringed circle (the file's `Frame 77` variant set).
 
 **`components/channel/`**
@@ -231,6 +231,29 @@ Everything is 1920×1080. Two margins, never mixed:
 Social: 1080 square and 1080×1920 story, 65px margin (60px on brandbook mockups). YouTube thumbnail 1280×720, 72px margin. Channel banner 2560×1440.
 
 Fixed elements: the running header (logo + folio) on every deck slide; the folio alone on every brandbook page; the accent bar always immediately left of an interior heading.
+
+## Instagram & YouTube — observed layout patterns (November 2026)
+
+`PostFrame`/`MediaFrame` transcribe one pattern each. Surveyed the `instagram` canvas (82 top-level frames: 58 square, 14 story, the rest odd sizes — triptychs, a 2-up, screenshots) and several real `youtube` frames directly, rather than relying on the earlier transcription. At least six distinct, genuinely different layouts recur across Instagram, and three across YouTube thumbnails — none of this is in any component yet:
+
+**Instagram square/story:**
+1. **Snippet tag** (what `PostFrame` models) — logo top-left, full-bleed darkened photo, lime pill tag + single-colour title bottom-left. *Frame 93, "AyaFunk".*
+2. **Two-tone release announcement** — same photo/logo placement, but no tag pill: a two-line title bottom-left where line 1 (release/song name) is set in lime and line 2 (artist) in white. *Frame "К", "Kalifarniya / Puerto-Rico".*
+3. **Editorial/campaign post** — logo top-left, then a **centred** headline + subtitle on a white ground with a faint pattern band, photo cropped into the lower portion only. No tag. *Frame 1, "Музыкальный Челлендж".*
+4. **Story with a repeated-text band** — full-bleed darkened photo, logo top-left, but the "tag" is a repeating marquee of the same word (`snippet snippet snippet snippet…`) used as a textural band above the title, not a single pill. *Frame 94, "KHANAKOSH".*
+
+**Instagram carousels** (first-slide conventions differ from both single posts above):
+5. **Cross-promo intro slide** — logo top-left, headline centred-left, and the lime "swipe" pill (`листайте карусель`) sits directly **under** the headline, not at the frame's bottom — followed by an illustration. *"п5ав1п" frame, VK Music promo.*
+6. **Multilingual announcement carousel** — white ground, the deck's `DeckHeader`-style running header (logo + `www.keyent.kz`) repeated on every slide, diagonally stacked small pill badges top-left (`Жаңа мүмкіндіктер`, `Жаңартылды`, `Жаңғарту`), then one slide of body copy per language (Kazakh, then Russian) with a bold closing line. *Frame 96, "Habarlandyry / Обращение".*
+
+**YouTube thumbnails** (three distinct constructions, not one):
+- **Photo-scrim** (what `MediaFrame` models): solid colour ground (often `#FEC90C`), full-bleed photo at a 37% black scrim, centred logo, lime caption bar along the bottom. *"Как записывался трек…".*
+- **Navy card**: navy ground tiled with a faint, small mark pattern; a bleeding portrait photo on one side; a white rounded card on the other holding a two-line headline (regular + bold). No scrim at all. *"KALIFARNIYA — Большое интервью".*
+- **Light diagonal-stripe**: a light navy ground with a diagonal stripe texture, bold navy headline bottom-left, an unrelated prop photo (not darkened, not full-bleed) on the right. *"Новости индустрии".*
+
+**Channel assets, confirmed from a real `Channel Preview` mockup (1776×1000):** the banner's tagline is **Kazakh**, not the English one quoted elsewhere in this file (`құлақтан кіріп, бойды алар әсем ән мен тәтті key`) — treat the English "your partner in the world of music" as the deck/brandbook tagline, not a universal one. The square channel avatar ("Ава", 800×800) crops the mark aggressively: it bleeds off all four edges of the circular crop, unlike every other logo-on-ground treatment in this file, which keeps the mark fully inside its ground.
+
+None of the six Instagram patterns or three YouTube patterns above are built as components — this is a survey of what the format actually contains, not a spec to implement from blind. Pick the closest match to the brief rather than forcing everything through `PostFrame`.
 
 ## Backgrounds, pattern & imagery
 
