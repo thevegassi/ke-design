@@ -1,0 +1,591 @@
+{
+  "plugins": [
+    "react",
+    "import"
+  ],
+  "rules": {
+    "react/forbid-elements": [
+      "warn",
+      {
+        "forbid": []
+      }
+    ],
+    "no-restricted-imports": [
+      "warn",
+      {
+        "patterns": [
+          {
+            "group": [
+              "components/brand/**",
+              "components/brandbook/**",
+              "components/channel/**",
+              "components/content/**",
+              "components/deck/**",
+              "components/icons/**",
+              "components/release/**",
+              "components/social/**",
+              "slides/**",
+              "ui_kits/brandbook/**",
+              "ui_kits/formats/**",
+              "ui_kits/social/**",
+              "ui_kits/website/**"
+            ],
+            "message": "Import design-system components from 'index.js', not component internals."
+          }
+        ]
+      }
+    ],
+    "no-restricted-syntax": [
+      "warn",
+      {
+        "selector": "Literal[value=/#[0-9a-fA-F]{3,8}\\b/]",
+        "message": "Raw hex color — use a design-system color token via var()."
+      },
+      {
+        "selector": "Literal[value=/\\b\\d+px\\b/]",
+        "message": "Raw px value — use a design-system spacing token via var()."
+      },
+      {
+        "selector": "Literal[value=/font-family\\s*:\\s*(?!['\\\"]?(?:Nunito Sans|Manrope|IBM Plex Sans))/i]",
+        "message": "Font not provided by the design system. Available: Nunito Sans, Manrope, IBM Plex Sans."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Logo'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|height|color|markColor|title|key|ref|className|style|children)$/]",
+        "message": "<Logo> doesn't accept that prop. Declared props: variant, height, color, markColor, title."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PatternField'] > JSXAttribute > JSXIdentifier[name!=/^(?:mode|color|opacity|size|key|ref|className|style|children)$/]",
+        "message": "<PatternField> doesn't accept that prop. Declared props: mode, color, opacity, size."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Photo'] > JSXAttribute > JSXIdentifier[name!=/^(?:src|treatment|blur|fade|position|key|ref|className|style|children)$/]",
+        "message": "<Photo> doesn't accept that prop. Declared props: src, treatment, blur, fade, position."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='TaglineLockup'] > JSXAttribute > JSXIdentifier[name!=/^(?:layout|size|color|accent|key|ref|className|style|children)$/]",
+        "message": "<TaglineLockup> doesn't accept that prop. Declared props: layout, size, color, accent."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ColorSwatch'] > JSXAttribute > JSXIdentifier[name!=/^(?:hex|name|cmyk|rgb|ink|hexInk|height|key|ref|className|style|children)$/]",
+        "message": "<ColorSwatch> doesn't accept that prop. Declared props: hex, name, cmyk, rgb, ink, hexInk, height."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='LogoTile'] > JSXAttribute > JSXIdentifier[name!=/^(?:background|ink|markInk|image|outlined|variant|logoHeight|height|key|ref|className|style|children)$/]",
+        "message": "<LogoTile> doesn't accept that prop. Declared props: background, ink, markInk, image, outlined, variant, logoHeight, height."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='SectionHeading'] > JSXAttribute > JSXIdentifier[name!=/^(?:rule|color|size|as|key|ref|className|style|children)$/]",
+        "message": "<SectionHeading> doesn't accept that prop. Declared props: rule, color, size, as."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Icon'] > JSXAttribute > JSXIdentifier[name!=/^(?:name|size|key|ref|className|style|children)$/]",
+        "message": "<Icon> doesn't accept that prop. Declared props: name, size."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ServiceCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|label|background|ink|labelInk|iconColor|scale|key|ref|className|style|children)$/]",
+        "message": "<ServiceCard> doesn't accept that prop. Declared props: icon, label, background, ink, labelInk, iconColor, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='BannerImage'] > JSXAttribute > JSXIdentifier[name!=/^(?:guides|scale|key|ref|className|style|children)$/]",
+        "message": "<BannerImage> doesn't accept that prop. Declared props: guides, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Button'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|href|key|ref|className|style|children)$/]",
+        "message": "<Button> doesn't accept that prop. Declared props: variant, size, href."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='HandlePill'] > JSXAttribute > JSXIdentifier[name!=/^(?:color|scale|key|ref|className|style|children)$/]",
+        "message": "<HandlePill> doesn't accept that prop. Declared props: color, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='DeckHeader'] > JSXAttribute > JSXIdentifier[name!=/^(?:section|folio|handle|ground|key|ref|className|style|children)$/]",
+        "message": "<DeckHeader> doesn't accept that prop. Declared props: section, folio, handle, ground."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='GlassPanel'] > JSXAttribute > JSXIdentifier[name!=/^(?:ground|icon|value|title|titleInk|items|scale|key|ref|className|style|children)$/]",
+        "message": "<GlassPanel> doesn't accept that prop. Declared props: ground, icon, value, title, titleInk, items, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='GlassRow'] > JSXAttribute > JSXIdentifier[name!=/^(?:ground|variant|caption|size|ink|scale|key|ref|className|style|children)$/]",
+        "message": "<GlassRow> doesn't accept that prop. Declared props: ground, variant, caption, size, ink, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='NavyCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:title|icon|iconSize|iconPlace|scale|key|ref|className|style|children)$/]",
+        "message": "<NavyCard> doesn't accept that prop. Declared props: title, icon, iconSize, iconPlace, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='ReleaseCover'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|size|mark|markColor|radius|key|ref|className|style|children)$/]",
+        "message": "<ReleaseCover> doesn't accept that prop. Declared props: image, size, mark, markColor, radius."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='StreamingCard'] > JSXAttribute > JSXIdentifier[name!=/^(?:icons|kicker|title|scale|key|ref|className|style|children)$/]",
+        "message": "<StreamingCard> doesn't accept that prop. Declared props: icons, kicker, title, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='HighlightTitle'] > JSXAttribute > JSXIdentifier[name!=/^(?:light|bold|bar|ink|width|size|key|ref|className|style|children)$/]",
+        "message": "<HighlightTitle> doesn't accept that prop. Declared props: light, bold, bar, ink, width, size."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='IconBadgePost'] > JSXAttribute > JSXIdentifier[name!=/^(?:icon|background|ring|ink|scale|key|ref|className|style|children)$/]",
+        "message": "<IconBadgePost> doesn't accept that prop. Declared props: icon, background, ring, ink, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='MediaFrame'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|title|kicker|tag|bar|width|height|key|ref|className|style|children)$/]",
+        "message": "<MediaFrame> doesn't accept that prop. Declared props: image, title, kicker, tag, bar, width, height."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='OutlineText'] > JSXAttribute > JSXIdentifier[name!=/^(?:color|stroke|size|weight|fill|key|ref|className|style|children)$/]",
+        "message": "<OutlineText> doesn't accept that prop. Declared props: color, stroke, size, weight, fill."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Tag'] > JSXAttribute > JSXIdentifier[name!=/^(?:variant|size|key|ref|className|style|children)$/]",
+        "message": "<Tag> doesn't accept that prop. Declared props: variant, size."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='PostFrame'] > JSXAttribute > JSXIdentifier[name!=/^(?:image|tag|title|subtitle|format|background|ink|titleSize|scale|key|ref|className|style|children)$/]",
+        "message": "<PostFrame> doesn't accept that prop. Declared props: image, tag, title, subtitle, format, background, ink, titleSize, scale."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Sticker'] > JSXAttribute > JSXIdentifier[name!=/^(?:shape|text|label|size|rotate|background|ink|key|ref|className|style|children)$/]",
+        "message": "<Sticker> doesn't accept that prop. Declared props: shape, text, label, size, rotate, background, ink."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Swash'] > JSXAttribute > JSXIdentifier[name!=/^(?:width|color|strokeWidth|key|ref|className|style|children)$/]",
+        "message": "<Swash> doesn't accept that prop. Declared props: width, color, strokeWidth."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='Ticker'] > JSXAttribute > JSXIdentifier[name!=/^(?:word|size|fill|stroke|strokeWidth|gap|count|key|ref|className|style|children)$/]",
+        "message": "<Ticker> doesn't accept that prop. Declared props: word, size, fill, stroke, strokeWidth, gap, count."
+      },
+      {
+        "selector": "JSXOpeningElement[name.name='VinylMockup'] > JSXAttribute > JSXIdentifier[name!=/^(?:size|tracks|label|key|ref|className|style|children)$/]",
+        "message": "<VinylMockup> doesn't accept that prop. Declared props: size, tracks, label."
+      }
+    ]
+  },
+  "overrides": [
+    {
+      "files": [
+        "**/index.js"
+      ],
+      "rules": {
+        "no-restricted-imports": "off"
+      }
+    }
+  ],
+  "x-omelette": {
+    "components": {
+      "BannerImage": {
+        "replaces": []
+      },
+      "Button": {
+        "replaces": []
+      },
+      "ColorSwatch": {
+        "replaces": []
+      },
+      "DeckHeader": {
+        "replaces": []
+      },
+      "GlassPanel": {
+        "replaces": []
+      },
+      "GlassRow": {
+        "replaces": []
+      },
+      "HandlePill": {
+        "replaces": []
+      },
+      "HighlightTitle": {
+        "replaces": []
+      },
+      "Icon": {
+        "replaces": []
+      },
+      "IconBadgePost": {
+        "replaces": []
+      },
+      "Logo": {
+        "replaces": []
+      },
+      "LogoTile": {
+        "replaces": []
+      },
+      "MediaFrame": {
+        "replaces": []
+      },
+      "NavyCard": {
+        "replaces": []
+      },
+      "OutlineText": {
+        "replaces": []
+      },
+      "PatternField": {
+        "replaces": []
+      },
+      "Photo": {
+        "replaces": []
+      },
+      "PostFrame": {
+        "replaces": []
+      },
+      "ReleaseCover": {
+        "replaces": []
+      },
+      "SectionHeading": {
+        "replaces": []
+      },
+      "ServiceCard": {
+        "replaces": []
+      },
+      "Sticker": {
+        "replaces": []
+      },
+      "StreamingCard": {
+        "replaces": []
+      },
+      "Swash": {
+        "replaces": []
+      },
+      "Tag": {
+        "replaces": []
+      },
+      "TaglineLockup": {
+        "replaces": []
+      },
+      "Ticker": {
+        "replaces": []
+      },
+      "VinylMockup": {
+        "replaces": []
+      }
+    },
+    "tokens": [
+      "--accent-rule",
+      "--accent-rule-gap",
+      "--accent-rule-h",
+      "--accent-rule-w",
+      "--banner-h",
+      "--banner-w",
+      "--border-diagram",
+      "--border-diagram-w",
+      "--border-hair",
+      "--border-hairline",
+      "--border-on-dark",
+      "--border-pill",
+      "--deck-pattern-opacity",
+      "--dur-base",
+      "--dur-fast",
+      "--dur-slow",
+      "--ease-standard",
+      "--font-body",
+      "--font-deck",
+      "--font-display",
+      "--font-tagline",
+      "--font-ui",
+      "--fw-bold",
+      "--fw-extrabold",
+      "--fw-extralight",
+      "--fw-light",
+      "--fw-regular",
+      "--fw-semibold",
+      "--ke-abyss",
+      "--ke-black",
+      "--ke-blue-100",
+      "--ke-blue-50",
+      "--ke-blue-rule",
+      "--ke-grey-600",
+      "--ke-grey-700",
+      "--ke-indigo-ink",
+      "--ke-ink",
+      "--ke-lavender",
+      "--ke-lime",
+      "--ke-lime-100",
+      "--ke-lime-200",
+      "--ke-lime-bright",
+      "--ke-lime-deep",
+      "--ke-lime-ink",
+      "--ke-logo-ink",
+      "--ke-midnight",
+      "--ke-navy-deep",
+      "--ke-near-black",
+      "--ke-off-white",
+      "--ke-oxford-blue",
+      "--ke-periwinkle",
+      "--ke-tropical-indigo",
+      "--ke-white",
+      "--lh-body",
+      "--lh-copy",
+      "--lh-flush",
+      "--lh-snug",
+      "--lh-tagline",
+      "--lh-tight",
+      "--link",
+      "--link-hover",
+      "--live-brandbook",
+      "--live-deck",
+      "--margin-brandbook",
+      "--margin-deck",
+      "--margin-social",
+      "--margin-thumb",
+      "--page-h",
+      "--page-w",
+      "--pattern-opacity",
+      "--photo-blur",
+      "--photo-duotone-fade",
+      "--photo-duotone-ink",
+      "--photo-scrim",
+      "--photo-scrim-soft",
+      "--post-square",
+      "--post-story-h",
+      "--radius-2xl",
+      "--radius-3xl",
+      "--radius-cover",
+      "--radius-lg",
+      "--radius-md",
+      "--radius-none",
+      "--radius-pill",
+      "--radius-sm",
+      "--radius-xl",
+      "--radius-xs",
+      "--shadow-device",
+      "--shadow-none",
+      "--size-body",
+      "--size-cover",
+      "--size-deck-body",
+      "--size-deck-chip",
+      "--size-deck-hero",
+      "--size-deck-meta",
+      "--size-deck-stat",
+      "--size-deck-subtitle",
+      "--size-deck-tagline",
+      "--size-deck-title",
+      "--size-label",
+      "--size-lead",
+      "--size-section",
+      "--size-title",
+      "--space-10",
+      "--space-12",
+      "--space-14",
+      "--space-16",
+      "--space-18",
+      "--space-2",
+      "--space-20",
+      "--space-3",
+      "--space-32",
+      "--space-4",
+      "--space-6",
+      "--space-7",
+      "--space-8",
+      "--space-9",
+      "--surface-accent",
+      "--surface-card",
+      "--surface-card-invert",
+      "--surface-chapter",
+      "--surface-chapter-dark",
+      "--surface-deck",
+      "--surface-diagram",
+      "--surface-invert",
+      "--surface-page",
+      "--surface-page-alt",
+      "--surface-row-glass",
+      "--surface-scrim",
+      "--surface-scrim-soft",
+      "--surface-sticker",
+      "--text-accent",
+      "--text-body",
+      "--text-display",
+      "--text-heading",
+      "--text-muted",
+      "--text-on-accent",
+      "--text-on-chapter",
+      "--text-on-dark",
+      "--text-on-dark-muted",
+      "--thumb-h",
+      "--thumb-w",
+      "--tracking-deck",
+      "--tracking-deck-hero",
+      "--tracking-normal",
+      "--tracking-ru",
+      "--web-body",
+      "--web-display",
+      "--web-gap",
+      "--web-gap-lg",
+      "--web-gutter",
+      "--web-h1",
+      "--web-h2",
+      "--web-h3",
+      "--web-header-h",
+      "--web-lead",
+      "--web-max",
+      "--web-section",
+      "--web-small"
+    ],
+    "tokenKinds": {
+      "--ke-lime": "color",
+      "--ke-tropical-indigo": "color",
+      "--ke-oxford-blue": "color",
+      "--ke-black": "color",
+      "--ke-near-black": "color",
+      "--ke-logo-ink": "color",
+      "--ke-midnight": "color",
+      "--ke-abyss": "color",
+      "--ke-navy-deep": "color",
+      "--ke-periwinkle": "color",
+      "--ke-lavender": "color",
+      "--ke-indigo-ink": "color",
+      "--ke-blue-rule": "color",
+      "--ke-white": "color",
+      "--ke-off-white": "color",
+      "--ke-ink": "color",
+      "--ke-lime-ink": "color",
+      "--ke-lime-deep": "color",
+      "--ke-lime-bright": "color",
+      "--ke-blue-50": "color",
+      "--ke-blue-100": "color",
+      "--ke-lime-100": "color",
+      "--ke-lime-200": "color",
+      "--ke-grey-600": "color",
+      "--ke-grey-700": "color",
+      "--surface-page": "color",
+      "--surface-page-alt": "color",
+      "--surface-chapter": "color",
+      "--surface-chapter-dark": "color",
+      "--surface-invert": "color",
+      "--surface-card": "color",
+      "--surface-card-invert": "color",
+      "--surface-diagram": "color",
+      "--surface-accent": "color",
+      "--surface-deck": "color",
+      "--surface-sticker": "color",
+      "--surface-row-glass": "color",
+      "--surface-scrim": "color",
+      "--surface-scrim-soft": "color",
+      "--text-display": "color",
+      "--text-heading": "color",
+      "--text-body": "color",
+      "--text-muted": "color",
+      "--text-on-dark": "color",
+      "--text-on-dark-muted": "color",
+      "--text-on-chapter": "color",
+      "--text-accent": "color",
+      "--text-on-accent": "color",
+      "--border-hairline": "color",
+      "--border-diagram": "color",
+      "--border-on-dark": "color",
+      "--accent-rule": "color",
+      "--link": "color",
+      "--link-hover": "color",
+      "--font-display": "font",
+      "--font-body": "font",
+      "--font-deck": "font",
+      "--font-tagline": "font",
+      "--font-ui": "font",
+      "--fw-extralight": "font",
+      "--fw-light": "font",
+      "--fw-regular": "font",
+      "--fw-semibold": "font",
+      "--fw-bold": "font",
+      "--fw-extrabold": "font",
+      "--size-cover": "spacing",
+      "--size-title": "spacing",
+      "--size-section": "spacing",
+      "--size-lead": "spacing",
+      "--size-body": "spacing",
+      "--size-label": "spacing",
+      "--size-deck-hero": "spacing",
+      "--size-deck-stat": "spacing",
+      "--size-deck-title": "spacing",
+      "--size-deck-tagline": "spacing",
+      "--size-deck-subtitle": "spacing",
+      "--size-deck-body": "spacing",
+      "--size-deck-chip": "spacing",
+      "--size-deck-meta": "spacing",
+      "--web-display": "other",
+      "--web-h1": "other",
+      "--web-h2": "other",
+      "--web-h3": "other",
+      "--web-lead": "other",
+      "--web-body": "spacing",
+      "--web-small": "spacing",
+      "--lh-tagline": "font",
+      "--lh-tight": "font",
+      "--lh-flush": "font",
+      "--lh-snug": "font",
+      "--lh-body": "font",
+      "--lh-copy": "font",
+      "--tracking-deck-hero": "font",
+      "--tracking-deck": "font",
+      "--tracking-ru": "font",
+      "--tracking-normal": "font",
+      "--space-2": "spacing",
+      "--space-3": "spacing",
+      "--space-4": "spacing",
+      "--space-6": "spacing",
+      "--space-7": "spacing",
+      "--space-8": "spacing",
+      "--space-9": "spacing",
+      "--space-10": "spacing",
+      "--space-12": "spacing",
+      "--space-14": "spacing",
+      "--space-16": "spacing",
+      "--space-18": "spacing",
+      "--space-20": "spacing",
+      "--space-32": "spacing",
+      "--page-w": "spacing",
+      "--page-h": "spacing",
+      "--margin-brandbook": "spacing",
+      "--live-brandbook": "spacing",
+      "--margin-deck": "spacing",
+      "--live-deck": "spacing",
+      "--margin-social": "spacing",
+      "--margin-thumb": "spacing",
+      "--accent-rule-w": "spacing",
+      "--accent-rule-h": "spacing",
+      "--accent-rule-gap": "spacing",
+      "--post-square": "spacing",
+      "--post-story-h": "spacing",
+      "--thumb-w": "spacing",
+      "--thumb-h": "spacing",
+      "--banner-w": "spacing",
+      "--banner-h": "spacing",
+      "--web-max": "spacing",
+      "--web-gutter": "spacing",
+      "--web-section": "spacing",
+      "--web-gap": "spacing",
+      "--web-gap-lg": "spacing",
+      "--web-header-h": "spacing",
+      "--radius-none": "radius",
+      "--radius-xs": "radius",
+      "--radius-sm": "radius",
+      "--radius-md": "radius",
+      "--radius-lg": "radius",
+      "--radius-xl": "radius",
+      "--radius-cover": "radius",
+      "--radius-2xl": "radius",
+      "--radius-3xl": "radius",
+      "--radius-pill": "radius",
+      "--border-hair": "other",
+      "--border-diagram-w": "spacing",
+      "--border-pill": "other",
+      "--shadow-device": "shadow",
+      "--shadow-none": "shadow",
+      "--pattern-opacity": "other",
+      "--deck-pattern-opacity": "other",
+      "--photo-scrim": "color",
+      "--photo-scrim-soft": "color",
+      "--photo-duotone-ink": "color",
+      "--photo-duotone-fade": "color",
+      "--photo-blur": "spacing",
+      "--ease-standard": "other",
+      "--dur-fast": "other",
+      "--dur-base": "other",
+      "--dur-slow": "other"
+    },
+    "fontFamilies": [
+      "IBM Plex Sans",
+      "Manrope",
+      "Nunito Sans"
+    ]
+  }
+}

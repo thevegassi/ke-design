@@ -1,0 +1,38 @@
+/* Key Entertainment — radii, borders, shadows, motion. */
+:root{
+  --radius-none:0; /* @kind radius */
+  --radius-xs:5px;    /* social post crop frame */
+  --radius-sm:10px;   /* deck content block */
+  --radius-md:12px;   /* brandbook service card */
+  --radius-lg:16px;   /* deck list row · list chip */
+  --radius-xl:30px;   /* alt-logo specimen tile · bento card · lime number badge 96px */
+  --radius-cover:60px;/* release cover shown inside a 1920×1080 frame (10% of 600) */
+  --radius-2xl:40px;  /* logo colour-combination tile */
+  --radius-3xl:54px;  /* colour swatch panel */
+  --radius-pill:999px;
+
+  --border-hair:1px solid var(--border-hairline); /* @kind other */
+  --border-diagram-w:0.786px; /* @kind other */
+  --border-pill:2px solid currentColor; /* @kind other */
+
+  /* Object mock-up shadow */
+  --shadow-device:389px 271px 133px rgba(0,0,0,0),249px 173px 121px rgba(0,0,0,.01),140px 98px 102px rgba(0,0,0,.05),62px 43px 76px rgba(0,0,0,.09),16px 11px 42px rgba(0,0,0,.1);
+  --shadow-none:none;
+
+  /* Pattern watermark treatment: mark tiled, then dropped to 20% */
+  --pattern-opacity:0.2; /* @kind other */
+  --deck-pattern-opacity:0.12; /* @kind other */
+  --photo-scrim:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)); /* @kind color */
+  --photo-scrim-soft:linear-gradient(rgba(0,0,0,.37),rgba(0,0,0,.37)); /* @kind color */
+  /* Navy duotone: photo + a #0C2350 layer in mix-blend-mode:color, optional 7px blur,
+     plus a navy-to-transparent fade from the top edge behind any headline. */
+  --photo-duotone-ink:#0C2350; /* @kind color */
+  --photo-duotone-fade:linear-gradient(180deg,#0C2350 0%,rgba(12,35,80,0) 357px); /* @kind color */
+  --photo-blur:8px; /* @kind other */
+
+  /* Motion — short, flat, no bounce. */
+  --ease-standard:cubic-bezier(.2,0,.2,1); /* @kind other */
+  --dur-fast:120ms; /* @kind other */
+  --dur-base:180ms; /* @kind other */
+  --dur-slow:280ms; /* @kind other */
+}
