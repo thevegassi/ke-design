@@ -1,0 +1,47 @@
+/* Key Entertainment — spacing & layout tokens.
+   Two page grids, never mixed on one artefact:
+   · Brandbook page: 1920×1080, 108px margin, 1704px live area
+   · Deck page:      1920×1080,  60px margin, 1800px live area */
+:root{
+  --space-2:8px;
+  --space-3:10px;
+  --space-4:12px;
+  --space-6:24px;
+  --space-7:30px;
+  --space-8:32px;
+  --space-9:40px;
+  --space-10:48px;
+  --space-12:60px;
+  --space-14:72px;
+  --space-16:96px;
+  --space-18:108px;
+  --space-20:128px;
+  --space-32:256px;
+
+  --page-w:1920px;
+  --page-h:1080px;
+  --margin-brandbook:108px;
+  --live-brandbook:1704px;
+  --margin-deck:60px;
+  --live-deck:1800px;
+  --margin-social:60px;   /* 1080-square posts */
+  --margin-thumb:72px;    /* 1280×720 YouTube thumbnails */
+
+  --accent-rule-w:14px;   /* the vertical bar left of every section heading */
+  --accent-rule-h:60px;
+  --accent-rule-gap:30px;
+
+  --post-square:1080px;
+  --post-story-h:1920px;
+  --thumb-w:1280px;
+  --thumb-h:720px;
+  --banner-w:2560px;
+  --banner-h:1440px;
+  /* Web grid: the brandbook margin (108 of 1920 = 5.625%) as a fluid gutter */
+  --web-max:1704px;                          /* content width at ≥1920 */
+  --web-gutter:clamp(20px, 5.625vw, 108px);
+  --web-section:clamp(56px, 6vw, 96px);     /* vertical rhythm between sections */
+  --web-gap:16px;                            /* card gap (package / bento grids) */
+  --web-gap-lg:30px;                         /* column gap */
+  --web-header-h:clamp(64px, 6vw, 96px);
+}
