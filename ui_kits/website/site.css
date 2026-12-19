@@ -1,0 +1,136 @@
+/* Key Entertainment — website layout. Built only from tokens; every size
+   traces back to the deck and brandbook specs (see readme → Website). */
+.ke-site{font-family:var(--font-display);color:var(--ke-oxford-blue);background:var(--ke-white);-webkit-font-smoothing:antialiased}
+.ke-site *{box-sizing:border-box}
+.ke-site a{color:inherit;text-decoration:none}
+.ke-display,.ke-h1,.ke-h2,.ke-h3,.ke-lead,.ke-body,.ke-hero-sub,.ke-band-quote,.ke-contact-url,.ke-nav a,.ke-release b,.ke-release span{text-box:trim-both cap alphabetic}
+.ke-site a:focus-visible,.ke-site button:focus-visible{outline:2px solid var(--ke-oxford-blue);outline-offset:2px}
+.ke-dark a:focus-visible,.ke-dark button:focus-visible{outline-color:var(--ke-lime)}
+
+.ke-wrap{width:100%;max-width:calc(var(--web-max) + 2 * var(--web-gutter));margin:0 auto;padding:0 var(--web-gutter)}
+.ke-section{padding:var(--web-section) 0;position:relative;overflow:hidden}
+
+/* type */
+.ke-display{font-weight:700;font-size:var(--web-display);line-height:1;text-transform:uppercase;margin:0}
+.ke-h1{font-weight:800;font-size:var(--web-h1);line-height:1;letter-spacing:-0.03em;text-transform:uppercase;margin:0}
+.ke-h2{font-weight:700;font-size:var(--web-h2);line-height:1.05;margin:0}
+.ke-h3{font-weight:600;font-size:var(--web-h3);line-height:1.1;letter-spacing:-0.03em;margin:0}
+.ke-lead{font-weight:400;font-size:var(--web-lead);line-height:1.3;letter-spacing:-0.03em;margin:0;max-width:56ch;text-wrap:pretty}
+.ke-body{font-family:var(--font-body);font-size:var(--web-body);line-height:1.5;margin:0;max-width:64ch;color:var(--ke-ink);text-wrap:pretty}
+.ke-tag{display:inline-flex;align-items:center;border-radius:999px;padding:8px 16px;background:var(--ke-lime);color:var(--ke-near-black);font-weight:600;font-size:16px;line-height:1}
+.ke-stack{display:flex;flex-direction:column;gap:clamp(20px,2.4vw,40px)}
+.ke-section-head{display:flex;flex-direction:column;gap:clamp(20px,2.4vw,40px);margin-bottom:clamp(40px,4.5vw,72px)}
+
+/* header */
+.ke-header{position:sticky;top:0;z-index:10;background:var(--ke-white);height:var(--web-header-h);display:flex;align-items:center;border-bottom:1px solid rgba(12,35,80,.08)}
+.ke-header .ke-wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.ke-nav{display:flex;gap:clamp(16px,2vw,32px);font-weight:600;font-size:16px}
+.ke-nav a{transition:color var(--dur-base) var(--ease-standard)}
+.ke-nav a:hover{color:var(--ke-navy-deep)}
+.ke-header-actions{display:flex;align-items:center;gap:12px}
+.ke-burger{display:none;background:none;border:none;padding:8px;cursor:pointer;color:var(--ke-oxford-blue)}
+.ke-mobile-nav{display:none}
+
+/* cover (title slide on the web grid): white, Pattern 3 band at 20%,
+   KEY / ENTERTAINMENT Bold at hero tracking, tagline */
+.ke-hero{background:var(--ke-white);padding:clamp(40px,5vw,80px) 0 clamp(48px,6vw,96px);overflow:hidden}
+.ke-hero .ke-wrap{position:relative}
+.ke-hero-band{height:clamp(120px,17.6vw,339px);opacity:.2;background:url(../../assets/patterns/pattern-3-navy.svg) left top / 100% auto no-repeat}
+.ke-display{display:flex;flex-direction:column;gap:clamp(10px,1.6vw,31px);margin:clamp(24px,3vw,58px) 0 0;font-family:var(--font-deck);font-weight:700;font-size:clamp(36px,11.2vw,233px);line-height:.9;letter-spacing:var(--tracking-deck-hero);text-transform:uppercase;color:var(--ke-oxford-blue)}
+.ke-hero-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:clamp(32px,4vw,64px)}
+.ke-hero-sub{font-size:clamp(22px,3.1vw,60px);line-height:.9;letter-spacing:var(--tracking-deck);color:var(--ke-oxford-blue);margin:0}
+.ke-hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* navy ground: navy gradient + lime glow + mark watermark */
+.ke-deck{position:relative;overflow:hidden;background:var(--surface-deck);color:var(--ke-white)}
+.ke-deck > section{position:relative}
+.ke-deck-glow{position:absolute;right:-10%;top:30%;width:min(755px,60vw);aspect-ratio:1;border-radius:50%;background:var(--ke-lime);filter:blur(260px);opacity:.22;pointer-events:none}
+.ke-deck-mark{position:absolute;inset:0;background:url(../../assets/patterns/pattern-deck-tile-lime.svg) 0 0 / 2808px auto repeat-y;opacity:.12;mix-blend-mode:overlay;pointer-events:none}
+.ke-deck .ke-h1{color:var(--ke-lime)}
+.ke-deck .ke-lead{color:var(--ke-white);opacity:.75}
+.ke-deck .ke-h3{color:var(--ke-white)}
+.ke-deck .ke-contact-url{color:var(--ke-lime)}
+.ke-deck > section + section{padding-top:0}
+
+/* section label (deck running header: uppercase name + folio) */
+.ke-label{display:flex;gap:16px;align-items:center;margin-bottom:clamp(24px,2.4vw,40px);font-size:14px;letter-spacing:.08em;text-transform:uppercase;text-box:trim-both cap alphabetic}
+.ke-label span{opacity:.6}.ke-label b{font-weight:600}
+
+/* who we are (duotone band) */
+.ke-band{position:relative;display:flex;color:var(--ke-white)}
+.ke-band .ke-wrap{position:relative;padding-top:clamp(64px,8vw,128px);padding-bottom:clamp(64px,8vw,128px);display:flex;flex-direction:column;gap:clamp(32px,4vw,64px)}
+.ke-band .ke-label{margin-bottom:0}
+.ke-band-quote{color:var(--ke-lime);font-weight:700;font-size:clamp(28px,3.75vw,72px);line-height:1.1;letter-spacing:-0.03em;margin:0}
+.ke-band .ke-lead{color:var(--ke-white);max-width:none}
+
+/* about (white): text + navy-card bento */
+.ke-about{display:grid;grid-template-columns:1fr 1.4fr;gap:10px}
+.ke-about-text{display:flex;flex-direction:column;gap:clamp(20px,2.4vw,40px);padding:0 clamp(0px,2vw,40px) clamp(24px,3vw,48px) 0}
+.ke-about-text .ke-label{margin-bottom:0}
+.ke-about-mission{min-height:clamp(220px,20vw,320px)}
+.ke-about-goal,.ke-about-history{min-height:clamp(240px,22vw,360px)}
+.ke-about .ke-lead{max-width:none}
+
+/* glass grids and lists */
+.ke-grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.ke-rows{display:flex;flex-direction:column;gap:10px}
+.ke-rows-head{display:flex;gap:16px;align-items:center;padding-bottom:clamp(8px,1vw,20px)}
+.ke-stats{display:grid;grid-template-columns:2fr 1fr;gap:10px;align-items:start}
+.ke-stats-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.ke-stats-grid > *{min-height:clamp(160px,14vw,240px)}
+
+/* split (mission): deck text half + duotone photo half */
+.ke-split{display:grid;grid-template-columns:1fr 1fr;min-height:clamp(480px,50vw,900px)}
+.ke-split-text{padding:var(--web-section) var(--web-gutter);display:flex;flex-direction:column;justify-content:center;gap:clamp(24px,2.6vw,40px)}
+.ke-split-text .ke-label{margin-bottom:0}
+.ke-split-photo{position:relative;min-height:320px}
+
+/* releases */
+.ke-releases{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--web-gap-lg)}
+.ke-release{display:flex;flex-direction:column;gap:12px}
+.ke-release-art{aspect-ratio:1;border-radius:10%;overflow:hidden;position:relative}
+.ke-release-art > div{width:100% !important;height:100% !important}
+.ke-light{background:var(--ke-white)}
+.ke-light .ke-h1,.ke-light .ke-lead,.ke-light .ke-label{color:var(--ke-oxford-blue)}
+.ke-release b{font-size:18px}.ke-release span{font-size:14px;color:var(--text-muted)}
+.ke-listen{display:flex;justify-content:center;margin-top:clamp(32px,4vw,56px)}
+
+/* contacts (deck contact slide) */
+.ke-contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:clamp(32px,4vw,56px)}
+.ke-contact-url{display:inline-block;margin-top:clamp(32px,4vw,56px);color:var(--ke-lime);font-size:clamp(28px,3vw,48px);letter-spacing:-0.03em}
+
+/* footer */
+.ke-footer{background:var(--ke-oxford-blue);color:var(--ke-white);position:relative;overflow:hidden;padding:clamp(48px,6vw,96px) 0 32px}
+.ke-footer-pattern{position:absolute;inset:0;background:url(../../assets/patterns/pattern-2-navy.svg) 0 0 / 115.056px 57.528px repeat}
+.ke-footer .ke-wrap{position:relative;display:flex;flex-direction:column;gap:48px}
+.ke-footer-top{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.ke-footer-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px;opacity:.6}
+.ke-socials{display:flex;gap:16px;color:var(--ke-lime)}
+
+/* ≤1280 */
+@media (max-width:1280px){
+  .ke-grid-4{grid-template-columns:repeat(2,1fr)}
+}
+/* ≤1024 */
+@media (max-width:1024px){
+  .ke-nav,.ke-header-actions .ke-handle{display:none !important}
+  .ke-burger{display:inline-flex}
+  .ke-mobile-nav.open{display:flex;flex-direction:column;gap:20px;position:fixed;inset:var(--web-header-h) 0 0 0;background:var(--ke-white);padding:32px var(--web-gutter);font-weight:700;font-size:28px;z-index:9}
+  .ke-stats{grid-template-columns:1fr}
+  .ke-about{grid-template-columns:1fr}
+  .ke-releases{grid-template-columns:repeat(2,1fr)}
+}
+/* ≤768 */
+@media (max-width:768px){
+  .ke-split{grid-template-columns:1fr}
+  .ke-split-photo{order:-1;min-height:360px}
+  .ke-grid-4{grid-template-columns:1fr}
+  .ke-stats-grid{grid-template-columns:1fr}
+  .ke-stats-grid > *{min-height:0}
+  .ke-contact-grid{grid-template-columns:1fr}
+  .ke-header-actions .ke-cta{display:none !important}
+}
+/* ≤480 */
+@media (max-width:480px){
+  .ke-releases{grid-template-columns:1fr 1fr;gap:16px}
+}
